@@ -65,7 +65,7 @@ jobs:
         env:
           GEMINI_API_KEY2: ${{ secrets.GEMINI_API_KEY_S }}
         run: |
-          set -u
+          set +e -u    # a part that fails must not end the run before its words are saved: every failure here is handled by hand
           T=$GITHUB_WORKSPACE/rec; L=$T/classes/_runs/$(date -u +%Y-%m-%d-%H%M)-$GITHUB_RUN_ID; mkdir -p "$L"
           git -C "$T" config user.name 'github-actions[bot]'; git -C "$T" config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           clean() { sed -i -E 's#projects/[0-9]+#projects/...#g' "$L"/* 2>/dev/null; if [ -n "${GEMINI_API_KEY2:-}" ] && grep -rqF -- "$GEMINI_API_KEY2" "$L"; then rm -rf "$L"; echo 'the key was in the words: they are not kept'; exit 1; fi; }

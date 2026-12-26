@@ -3,3 +3,8 @@ notation: {'secs': 239, 'words': 482, 'boards': 6, 'tied': 33, 'lines': 19, 'lau
 back: {'secs': 212, 'words': 444, 'boards': 5, 'tied': 30, 'lines': 12, 'laughs': 1}
 The voice said no: 404 {"error":{"message":"The voice was not found or the caller does not have permission to access it.","code":"not_found"}}
 == ended with 1
+== turns parts
+turns: {'secs': 193, 'words': 398, 'boards': 5, 'tied': 37, 'lines': 12, 'laughs': 0}
+parts: {'secs': 222, 'words': 460, 'boards': 5, 'tied': 41, 'lines': 13, 'laughs': 1}
+The voice said no: 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 12h45m17s or upgrade your tier at https://aistudio.google.com/rate-limit.","code":"too_many_requests"}}
+== ended with 3

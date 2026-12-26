@@ -1,0 +1,2 @@
+MISSING: the environment variable GEMINI_API_KEY2 (the environment called Default has it)
+NOT READY

@@ -63,7 +63,7 @@ jobs:
       - name: Set up, record, save
         if: steps.day.outputs.spent == '0'
         env:
-          GEMINI_API_KEY2: ${{ secrets.GEMINI_API_KEY2 }}
+          GEMINI_API_KEY2: ${{ secrets.GEMINI_API_KEY2 || secrets.GEMINI_API_KEY_S }}
         run: |
           set +e -u    # a part that fails must not end the run before its words are saved: every failure here is handled by hand
           T=$GITHUB_WORKSPACE/rec; L=$T/classes/_runs/$(date -u +%Y-%m-%d-%H%M)-$GITHUB_RUN_ID; mkdir -p "$L"

@@ -8,3 +8,7 @@ turns: {'secs': 193, 'words': 398, 'boards': 5, 'tied': 37, 'lines': 12, 'laughs
 parts: {'secs': 222, 'words': 460, 'boards': 5, 'tied': 41, 'lines': 13, 'laughs': 1}
 The voice said no: 404 {"error":{"message":"The voice was not found or the caller does not have permission to access it.","code":"not_found"}}
 == ended with 1
+== journeys
+journeys: {'secs': 234, 'words': 485, 'boards': 5, 'tied': 49, 'lines': 21, 'laughs': 0}
+The voice said no: 404 {"error":{"message":"The voice was not found or the caller does not have permission to access it.","code":"not_found"}}
+== ended with 1

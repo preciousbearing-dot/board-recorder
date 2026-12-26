@@ -18,8 +18,8 @@
  ["[clear, sure of it] So when it is more than one eight zero, take the half turn away. {300−180|Three zero zero, minus one eight zero}, {=120|is one two zero}.",["k","300−180=120","m"]],
  ["[warm, organised] So, {under 180°: add|under one eight zero, add}. {over 180°: take away|Over one eight zero, take away}. And the two always differ by one eight zero.",["t","under 180°: add","m"],["t","over 180°: take away","m"]]
 ]},
-{"t":"The sailors’ way back","s":[
- ["[a little secret, pleased] And {#|the sailors' way back} is even sweeter. A town is on {N 35° W|north, thirty five degrees, west} from a village.",["t","N 35° W"]],
+{"t":"Turning a compass bearing","s":[
+ ["[a little secret, pleased] And {#|turning a compass bearing} round is even sweeter. A town is on {N 35° W|north, thirty five degrees, west} from a village.",["t","N 35° W"]],
  ["[convincing] Turning round makes north into south, and west into east. But the angle does not move at all. So the village is on {S 35° E|south, thirty five degrees, east} from the town.",["t","S 35° E","m"]],
  ["[careful, checking it] Let us prove it in three figures. North thirty five west is {360−35|three six zero, minus thirty five}, {=325|three two five}. Turn round, {325−180|three two five, minus one eight zero}, {=145|one four five}. And that is south thirty five east.",["k","360−35=325"],["k","325−180=145","m"]]
 ]},

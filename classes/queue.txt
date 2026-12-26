@@ -1,0 +1,2 @@
+# The batch being recorded now: one topic a line, then its parts in their order. Finished parts are skipped by themselves.
+bearings notation back turns parts journeys

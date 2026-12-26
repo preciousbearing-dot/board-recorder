@@ -1,0 +1,130 @@
+# Records Amani's classes for StudyFolio with the kit in preciousbearing-dot/studyfolio (docs/classes/kit/CLASS.md), and keeps only what the kit calls finished.
+# This public repository holds one batch at a time: the words are written and checked in studyfolio-topics, copied here into classes/<topic>/<part>.json,
+# and classes/queue.txt says which parts, in order. Finished classes are copied back to studyfolio-topics, then taken out of here.
+# Every run writes the kit's own words into classes/_runs/<time>/: setup.txt (READY or what is missing), one file per topic, status.txt, and the
+# report of any part that is NOT YET. A part that is NOT YET keeps none of its new sound. The key comes from the secret and is never written.
+# Only push, a manual start and the daily timer start it: no pull_request trigger, so a fork never gets the secret.
+name: Record classes
+
+on:
+  push:
+    branches: [claude/project-thread-duvk7w]
+    paths: ['classes/**', '!classes/_runs/**', '.github/workflows/record.yml']
+  workflow_dispatch:
+  schedule:
+    - cron: '30 8 * * *'    # the voice's day begins at midnight in California: 08:00 UTC in winter, 07:00 in summer
+
+concurrency:
+  group: record-classes
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+env:
+  BRANCH: claude/project-thread-duvk7w    
+
+jobs:
+  record:
+    if: github.repository == 'preciousbearing-dot/board-recorder'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: '${{ env.BRANCH }}', path: rec, fetch-depth: 0 }
+      - uses: actions/checkout@v4
+        with: { repository: preciousbearing-dot/studyfolio, ref: claude/gifted-ride-4ncsrp, path: studyfolio, persist-credentials: false }
+
+      - name: Is the day's allowance used up?
+        id: day
+        run: |
+          f=rec/classes/_runs/allowance.txt; today=$(TZ=America/Los_Angeles date +%F)
+          if [ -f "$f" ] && [ "$(cut -d' ' -f1 "$f")" = "$today" ]; then echo "The allowance of $today is used up: nothing is recorded until it is new."; echo spent=1 >> "$GITHUB_OUTPUT"; else echo spent=0 >> "$GITHUB_OUTPUT"; fi
+
+      - uses: actions/setup-node@v4
+        if: steps.day.outputs.spent == '0'
+        with: { node-version: 22 }
+      - uses: actions/setup-python@v5
+        if: steps.day.outputs.spent == '0'
+        with: { python-version: '3.12' }
+      - name: ffmpeg and the browser that draws the boards
+        if: steps.day.outputs.spent == '0'
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install --quiet playwright==1.66.0 pillow==12.0.0
+          python3 -m playwright install --with-deps chromium > /dev/null
+      - uses: actions/cache/restore@v4
+        if: steps.day.outputs.spent == '0'
+        with: { path: ~/.cache/huggingface, key: listening-model-small-en }
+      - uses: actions/cache/restore@v4
+        if: steps.day.outputs.spent == '0'
+        with: { path: ~/klass-work, key: 'klass-work-${{ github.run_id }}', restore-keys: klass-work- }
+
+      - name: Set up, record, save
+        if: steps.day.outputs.spent == '0'
+        env:
+          GEMINI_API_KEY2: ${{ secrets.GEMINI_API_KEY_S }}
+        run: |
+          set -u
+          T=$GITHUB_WORKSPACE/rec; L=$T/classes/_runs/$(date -u +%Y-%m-%d-%H%M)-$GITHUB_RUN_ID; mkdir -p "$L"
+          git -C "$T" config user.name 'github-actions[bot]'; git -C "$T" config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          clean() { sed -i -E 's#projects/[0-9]+#projects/...#g' "$L"/* 2>/dev/null; if [ -n "${GEMINI_API_KEY2:-}" ] && grep -rqF -- "$GEMINI_API_KEY2" "$L"; then rm -rf "$L"; echo 'the key was in the words: they are not kept'; exit 1; fi; }
+          save() {
+            clean; git -C "$T" add classes/_runs; git -C "$T" diff --cached --quiet && return 0
+            git -C "$T" commit -q -m "$1"
+            for i in 1 2 3 4; do git -C "$T" pull -q --no-rebase --no-edit origin "$BRANCH" && git -C "$T" push -q origin "HEAD:$BRANCH" && return 0; sleep $((i * 15)); done
+            echo 'could not push'; exit 1
+          }
+          cd "$GITHUB_WORKSPACE/studyfolio"
+          bash tools/voice/setup.sh > "$L/setup.txt" 2>&1; tail -3 "$L/setup.txt"
+          if [ "$(tail -1 "$L/setup.txt")" != READY ]; then save 'Classes: the kit is not ready'; exit 1; fi
+          . tools/pw_env.sh
+          # the groups to record: the parts of the queue that are not finished, in its order, two or three together, at most 1250 words
+          python3 - "$T" > "$L/groups.txt" 2> "$L/groups.err" <<'PY'
+          import json, os, sys
+          sys.path.insert(0, 'tools/voice'); import klass, record as r
+          T = sys.argv[1]; q = [l.split() for l in open(f'{T}/classes/queue.txt') if l.strip() and not l.startswith('#')]
+          for topic, *parts in q:
+              C = f'{T}/classes/{topic}'; S = r.node('say', C); g, n = [], 0
+              for p in parts:
+                  if p not in S or klass.finished(C, p, S[p]['sign']): continue
+                  w = sum(len(t['words']) for t in S[p]['turns'])
+                  if g and (n + w > 1250 or len(g) == 3): print(topic, *g); g, n = [], 0
+                  g.append(p); n += w
+              if g: print(topic, *g)
+          PY
+          cat "$L/groups.txt"
+          while read -r topic parts; do
+            C=$T/classes/$topic; W=$HOME/klass-work/$topic; mkdir -p "$W"
+            echo "== $parts" >> "$L/$topic.txt"; python3 tools/voice/klass.py record "$C" "$W" $parts < /dev/null >> "$L/$topic.txt" 2>&1; code=$?; echo "== ended with $code" >> "$L/$topic.txt"; tail -4 "$L/$topic.txt"
+            done=''
+            for p in $parts; do
+              if python3 -c "import sys;sys.path.insert(0,'tools/voice');import klass,record as r;S=r.node('say',sys.argv[1]);sys.exit(0 if klass.finished(sys.argv[1],sys.argv[2],S[sys.argv[2]]['sign']) else 1)" "$C" "$p" < /dev/null; then
+                git -C "$T" add "classes/$topic/$p.ogg" "classes/$topic/$p.take.json" "classes/$topic/$p.report.json"; done="$done $p"
+              else
+                [ -f "$C/$p.report.json" ] && cp "$C/$p.report.json" "$L/$topic-$p.report.json"
+                for x in ogg take.json report.json; do git -C "$T" checkout -q -- "classes/$topic/$p.$x" 2>/dev/null || rm -f "$C/$p.$x"; done
+              fi
+            done
+            save "Classes: $topic, recorded:${done:- none finished} (of $parts)"
+            if [ $code = 3 ]; then echo "$(TZ=America/Los_Angeles date +%F) used up at $(date -u +%H:%M) UTC" > "$T/classes/_runs/allowance.txt"; break; fi
+            [ $code -le 1 ] || break
+          done < "$L/groups.txt"
+          # what the kit says of every part of the batch (klass.py status needs the topic packs, which are not here)
+          python3 - "$T" > "$L/status.txt" 2>&1 <<'PY'
+          import sys
+          sys.path.insert(0, 'tools/voice'); import klass, record as r
+          T = sys.argv[1]; q = [l.split() for l in open(f'{T}/classes/queue.txt') if l.strip() and not l.startswith('#')]
+          for topic, *parts in q:
+              C = f'{T}/classes/{topic}'; S = r.node('say', C)
+              print(f'{topic}:', ' '.join(f"{p}={'finished' if p in S and klass.finished(C, p, S[p]['sign']) else 'not yet'}" for p in parts))
+          PY
+          save 'Classes: what the kit says after this run'
+
+      - uses: actions/cache/save@v4
+        if: always() && steps.day.outputs.spent == '0'
+        with: { path: ~/klass-work, key: 'klass-work-${{ github.run_id }}' }
+      - uses: actions/cache/save@v4
+        if: always() && steps.day.outputs.spent == '0'
+        continue-on-error: true
+        with: { path: ~/.cache/huggingface, key: listening-model-small-en }

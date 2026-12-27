@@ -8,7 +8,7 @@ name: Record classes
 
 on:
   push:
-    branches: [claude/project-thread-duvk7w]
+    branches: [claude/project-thread-swozhj]
     paths: ['classes/**', '!classes/_runs/**', '.github/workflows/record.yml']
   workflow_dispatch:
   schedule:
@@ -22,7 +22,7 @@ permissions:
   contents: write
 
 env:
-  BRANCH: claude/project-thread-duvk7w    
+  BRANCH: claude/project-thread-swozhj
 
 jobs:
   record:
@@ -108,6 +108,7 @@ jobs:
             done
             save "Classes: $topic, recorded:${done:- none finished} (of $parts)"
             if [ $code = 3 ]; then echo "$(TZ=America/Los_Angeles date +%F) used up at $(date -u +%H:%M) UTC" > "$T/classes/_runs/allowance.txt"; break; fi
+            if grep -q 'The voice said no: 404' "$L/$topic.txt"; then echo "$(date -u +%F' '%H:%M) UTC: the voice said 404 voice not found; stopped, nothing about the voice changed" > "$L/stopped-404.txt"; save 'Classes: stopped, the voice said 404'; break; fi
             [ $code -le 1 ] || break
           done < "$L/groups.txt"
           # what the kit says of every part of the batch (klass.py status needs the topic packs, which are not here)

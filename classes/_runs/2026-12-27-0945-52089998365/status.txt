@@ -1,0 +1,1 @@
+bearings: notation=finished back=finished turns=not yet parts=not yet

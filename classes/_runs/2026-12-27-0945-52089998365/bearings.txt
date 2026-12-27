@@ -15,3 +15,10 @@ back: 172 s, 6 waits together 1.5 s, the longest 0.46; laughs heard 1; 657 KB
 back: 172 s, 98.9% of the words heard, the pen at most 0.00 s behind: PASSED
    LOOK  106 s: "eight zero take the half turn away three zero zero" was heard as "eight zero take the turning way three zero zero"
 == ended with 0
+== turns parts
+turns: {'secs': 193, 'words': 398, 'boards': 5, 'tied': 37, 'lines': 12, 'laughs': 0}
+parts: {'secs': 222, 'words': 460, 'boards': 5, 'tied': 41, 'lines': 13, 'laughs': 1}
+turns+parts: 1 of 39 sentences must be said again
+   not heard: eight  |  Do it from Q. The way back to P, forty plus one eight zero, is two two zero. Then two two 
+The voice said no: 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 22h11m50s or upgrade your tier at https://aistudio.google.com/rate-limit.","code":"too_many_requests"}}
+== ended with 3

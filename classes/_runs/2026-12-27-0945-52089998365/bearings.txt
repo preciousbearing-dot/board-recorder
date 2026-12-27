@@ -1,0 +1,17 @@
+== notation back
+notation: {'secs': 239, 'words': 482, 'boards': 6, 'tied': 33, 'lines': 19, 'laughs': 0}
+back: {'secs': 212, 'words': 444, 'boards': 5, 'tied': 30, 'lines': 12, 'laughs': 1}
+notation+back: 2 of 44 sentences must be said again
+   not heard: q  |  From north, turn with the clock, one two five degrees. Then walk ten kilometres, and we re
+   not heard: eight  |  Why so big? Because going back, we face the exact opposite way. Turning round is half a tu
+fix92767622a 22 s of speech in 8 s, tokens 552
+said again: 2 sentences, 1 still not right
+   not heard: eight  |  Why so big? Because going back, we face the exact opposite way. Turning round is half a tu
+fix50000053b 10 s of speech in 5 s, tokens 262
+said again: 1 sentences, 0 still not right
+notation: 194 s, 8 waits together 2.9 s, the longest 0.70; laughs heard 0; 735 KB
+notation: 194 s, 98.8% of the words heard, the pen at most 0.11 s behind: PASSED
+back: 172 s, 6 waits together 1.5 s, the longest 0.46; laughs heard 1; 657 KB
+back: 172 s, 98.9% of the words heard, the pen at most 0.00 s behind: PASSED
+   LOOK  106 s: "eight zero take the half turn away three zero zero" was heard as "eight zero take the turning way three zero zero"
+== ended with 0

@@ -50,3 +50,37 @@ Traceback (most recent call last):
            ^^^^^^^^^^^^^^^^^^^^
 ValueError: attempt to get argmin of an empty sequence
 == ended with 1
+== turns parts
+turns: {'secs': 193, 'words': 398, 'boards': 5, 'tied': 37, 'lines': 12, 'laughs': 0}
+parts: {'secs': 222, 'words': 460, 'boards': 5, 'tied': 41, 'lines': 13, 'laughs': 1}
+turns+parts 314 s of speech in 46 s, tokens 7860
+turns+parts: 6 of 39 sentences must be said again
+   not heard: eight  |  Do it from Q. The way back to P, forty plus one eight zero, is two two zero. Then two two 
+   not heard: eight zero eight zero one zero  |  And it agrees with the turn. A straight road is one eight zero. She turned seventy, so the
+   not heard: six zero eight zero  |  The difference is three zero zero minus zero two zero, two eight zero. But that is the lon
+   not heard: five zero  |  And when the way goes down, hanging from south? Twelve kilometres on one five zero is sout
+   not heard: zero five zero four zero  |  Now our ship from last time, and home in a straight line. Eight kilometres on zero five ze
+   not heard: zero eight  |  Fifty plus thirty six point eight seven is eighty six point eight seven. So C is on zero e
+fix55128960a 63 s of speech in 18 s, tokens 1579
+said again: 6 sentences, 5 still not right
+   not heard: eight zero  |  Do it from Q. The way back to P, forty plus one eight zero, is two two zero. Then two two 
+   not heard: eight zero eight zero one zero  |  And it agrees with the turn. A straight road is one eight zero. She turned seventy, so the
+   not heard: six zero eight zero  |  The difference is three zero zero minus zero two zero, two eight zero. But that is the lon
+   not heard: five zero  |  And when the way goes down, hanging from south? Twelve kilometres on one five zero is sout
+   not heard: zero eight  |  Fifty plus thirty six point eight seven is eighty six point eight seven. So C is on zero e
+fix149811b 45 s of speech in 14 s, tokens 1128
+said again: 5 sentences, 5 still not right
+   not heard: eight zero  |  Do it from Q. The way back to P, forty plus one eight zero, is two two zero. Then two two 
+   not heard: eight zero eight  |  And it agrees with the turn. A straight road is one eight zero. She turned seventy, so the
+   not heard: six zero eight zero  |  The difference is three zero zero minus zero two zero, two eight zero. But that is the lon
+   not heard: five zero  |  And when the way goes down, hanging from south? Twelve kilometres on one five zero is sout
+   not heard: zero eight  |  Fifty plus thirty six point eight seven is eighty six point eight seven. So C is on zero e
+fix149811c 48 s of speech in 14 s, tokens 1211
+said again: 5 sentences, 4 still not right
+   not heard: eight zero eight zero one zero  |  And it agrees with the turn. A straight road is one eight zero. She turned seventy, so the
+   not heard: six zero eight zero  |  The difference is three zero zero minus zero two zero, two eight zero. But that is the lon
+   not heard: five zero  |  And when the way goes down, hanging from south? Twelve kilometres on one five zero is sout
+   not heard: zero eight  |  Fifty plus thirty six point eight seven is eighty six point eight seven. So C is on zero e
+turns: a sentence was wrong three times. Say it in other words, then record again
+parts: a sentence was wrong three times. Say it in other words, then record again
+== ended with 1

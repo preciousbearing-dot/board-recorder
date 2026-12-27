@@ -1,0 +1,52 @@
+== notation back
+notation: {'secs': 239, 'words': 482, 'boards': 6, 'tied': 33, 'lines': 19, 'laughs': 0}
+back: {'secs': 212, 'words': 444, 'boards': 5, 'tied': 30, 'lines': 12, 'laughs': 1}
+notation+back 359 s of speech in 50 s, tokens 8987
+notation+back: 7 of 44 sentences must be said again
+   not heard: one  |  But a bearing turns from north. The clock goes past east, and stops forty before south. On
+   not heard: five zero  |  Now the other way round. They give you two five zero degrees, and they want the sailors' w
+   not heard: five zero five zero eight zero  |  Two five zero is past south, but not yet west. So start from south. How far past it? Two f
+   not heard: q  |  From north, turn with the clock, one two five degrees. Then walk ten kilometres, and we re
+   not heard: eight  |  Why so big? Because going back, we face the exact opposite way. Turning round is half a tu
+   not heard: two  |  And see the railway lines at work. Start from Q's south pole, turn with the clock to P, an
+   not heard: eight zero  |  So hold this. The way back is the bearing plus or minus one eight zero, always measured fr
+fix7970875a 70 s of speech in 20 s, tokens 1748
+said again: 7 sentences, 4 still not right
+   not heard: eight zero  |  But a bearing turns from north. The clock goes past east, and stops forty before south. On
+   not heard: five zero  |  Now the other way round. They give you two five zero degrees, and they want the sailors' w
+   not heard: five zero five zero eight zero  |  Two five zero is past south, but not yet west. So start from south. How far past it? Two f
+   not heard: two  |  From north, turn with the clock, one two five degrees. Then walk ten kilometres, and we re
+fix66144389b 36 s of speech in 11 s, tokens 893
+said again: 4 sentences, 3 still not right
+   not heard: eight zero four zero  |  But a bearing turns from north. The clock goes past east, and stops forty before south. On
+   not heard: five zero  |  Now the other way round. They give you two five zero degrees, and they want the sailors' w
+   not heard: five zero five zero eight zero  |  Two five zero is past south, but not yet west. So start from south. How far past it? Two f
+fix47716916c 30 s of speech in 9 s, tokens 762
+said again: 3 sentences, 2 still not right
+   not heard: five zero  |  Now the other way round. They give you two five zero degrees, and they want the sailors' w
+   not heard: five zero  |  Two five zero is past south, but not yet west. So start from south. How far past it? Two f
+notation: a sentence was wrong three times. Say it in other words, then record again
+Traceback (most recent call last):
+  File "/home/runner/work/board-recorder/board-recorder/studyfolio/tools/voice/klass.py", line 251, in <module>
+    else: sys.exit(record(a, rest[0], rest[1:], cmd == 'words'))
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/board-recorder/board-recorder/studyfolio/tools/voice/klass.py", line 209, in record
+    good, bad = finish(p)
+                ^^^^^^^^^
+  File "/home/runner/work/board-recorder/board-recorder/studyfolio/tools/voice/klass.py", line 205, in finish
+    weave(les, work, W, names, fixes, p, T); r.cut(les, W, [p]); J = r.load(f'{les}/{p}.take.json'); J['hold'] = silences(les, p); r.save(J, f'{les}/{p}.take.json'); return report(les, p, r.node('marks', les)[p])
+                                             ^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/board-recorder/board-recorder/studyfolio/tools/voice/record.py", line 123, in cut
+    for i in range(len(A)): on.append(max(onset(i), on[-1] + 0.02 if on else 0))
+                                          ^^^^^^^^
+  File "/home/runner/work/board-recorder/board-recorder/studyfolio/tools/voice/record.py", line 103, in onset
+    t = at[i][0]; lo = max((at[i - 1][0] + at[i - 1][1]) / 2 if i else 0, t - .25); hi = min(t + .2, at[i][1]); p = int(lo * 100); q = max(p + 1, int(hi * 100)); return (p + int(np.argmin(e[p:q]))) / 100 if p < len(e) else t
+                                                                                                                                                                                  ^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 1452, in argmin
+    return _wrapfunc(a, 'argmin', axis=axis, out=out, **kwds)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/numpy/_core/fromnumeric.py", line 54, in _wrapfunc
+    return bound(*args, **kwds)
+           ^^^^^^^^^^^^^^^^^^^^
+ValueError: attempt to get argmin of an empty sequence
+== ended with 1

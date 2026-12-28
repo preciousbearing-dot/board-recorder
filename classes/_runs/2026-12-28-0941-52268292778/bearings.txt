@@ -1,0 +1,13 @@
+== turns parts
+turns: {'secs': 193, 'words': 398, 'boards': 5, 'tied': 37, 'lines': 12, 'laughs': 0}
+parts: {'secs': 222, 'words': 460, 'boards': 5, 'tied': 41, 'lines': 13, 'laughs': 1}
+turns+parts: 1 of 39 sentences must be said again
+   not heard: eight  |  Do it from Q. The way back to P, forty plus one eight zero, is two two zero. Then two two 
+fix71669098a 11 s of speech in 6 s, tokens 263
+said again: 1 sentences, 0 still not right
+turns: 140 s, 15 waits together 3.0 s, the longest 0.37; laughs heard 0; 533 KB
+turns: 140 s, 99.5% of the words heard, the pen at most 0.25 s behind: PASSED
+   LOOK  board 4: the pen is 0.5 s before "three" at 122 s
+parts: 194 s, 23 waits together 12.5 s, the longest 2.80; laughs heard 1; 717 KB
+parts: 194 s, 99.8% of the words heard, the pen at most 0.00 s behind: PASSED
+== ended with 0

@@ -1,0 +1,12 @@
+{
+ "sign": "cumoey",
+ "bytes": 546166,
+ "secs": 140,
+ "heard": 0.995,
+ "marks": 45,
+ "late": 0.25,
+ "fix": [],
+ "look": [
+  "board 4: the pen is 0.5 s before \"three\" at 122 s"
+ ]
+}

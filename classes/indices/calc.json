@@ -1,0 +1,26 @@
+[
+{"t":"How many videos?","s":[
+ ["[curious, a real problem] A real question, {#|how many videos}? Your phone has {6.4×10^10|six point four times ten to the ten} bytes free. A short video takes {2.5×10^8|two point five times ten to the eight}.",["w","6.4×10^10"],["w","2.5×10^8"]],
+ ["[confident, a promise] Typing all those zeros into a calculator is asking for trouble. With our laws, it takes seconds. Hold the question, we answer it at the end."]
+]},
+{"t":"Numbers, then powers","s":[
+ ["[strategic, explaining a clever move] To multiply, put {#|numbers, then powers}, together. {(3×10^4)×(5×10^6)|Three times ten to the four, times five times ten to the six}.",["w","(3×10^4)×(5×10^6)"]],
+ ["[clear, saying it as she writes it] {=3×5×10^4×10^6|Three times five, times ten to the four, times ten to the six}. {=15×10^10|Fifteen times ten to the ten}.",["w","=3×5×10^4×10^6"],["w","=15×10^10"]],
+ ["[careful, making sure she sees it] But fifteen is too big for standard form. Ten times smaller, power one bigger. {=1.5×10^11|One point five times ten to the eleven}.",["w","=1.5×10^11","m"]],
+ ["[shaking her head, amused] Never multiply the indices here. {10^24|Ten to the twenty four}? {|No!} Multiplying powers adds the indices.",["w","10^24"],["x","10^24","p"]]
+]},
+{"t":"Dividing works the same","s":[
+ ["[quick and light] And {#|dividing works the same}. {(8.4×10^5)÷(2.1×10^(-3))|Eight point four times ten to the five, divided by two point one times ten to the minus three}.",["w","(8.4×10^5)÷(2.1×10^(-3))"]],
+ ["[clear, saying it as she writes it] {=(8.4÷2.1)×10^(5-(-3))|Eight point four divided by two point one, times ten to the five minus minus three}. {=4×10^8|Four times ten to the eight}.",["w","=(8.4÷2.1)×10^(5-(-3))"],["w","=4×10^8","m"],["i","basic.signs.3"]]
+]},
+{"t":"Same power first","s":[
+ ["[serious, honest] Adding is different. The laws do not help, so make the {#|same power first}. {3.2×10^5+4.5×10^4|Three point two times ten to the five, plus four point five times ten to the four}.",["w","3.2×10^5+4.5×10^4"]],
+ ["[step by step, calm] Write the first one with ten to the four. {=32×10^4+4.5×10^4|Thirty two times ten to the four, plus four point five times ten to the four}.",["w","=32×10^4+4.5×10^4"]],
+ ["[happy, certain] Now add, like thirty two hundreds and four and a half hundreds. {=36.5×10^4|Thirty six point five times ten to the four}, {=3.65×10^5|three point six five times ten to the five}.",["w","=36.5×10^4"],["w","=3.65×10^5","m"]]
+]},
+{"t":"Back to the phone","s":[
+ ["[pleased, coming back to the question] Now {#|back to the phone}. Divide the numbers, take away the powers. {(6.4÷2.5)×10^(10-8)|Six point four divided by two point five, times ten to the ten minus eight}.",["w","(6.4÷2.5)×10^(10-8)"]],
+ ["[happy, landing it] {=2.56×10^2|Two point five six times ten squared}. That is {=256|two hundred and fifty six} videos. Enough for the whole term!",["w","=2.56×10^2"],["w","=256","m"]],
+ ["[warm, sure of herself] So hold this. {× ÷: apart|Multiply and divide the numbers and the powers apart.} {+ −: same power first|Add only with the same power}. Next time, the whole topic in one class, and the answer to our paper.",["t","× ÷: apart","m"],["t","+ −: same power first","v"]]
+]}
+]

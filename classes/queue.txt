@@ -1,2 +1,2 @@
 # The batch being recorded now: one topic a line, then its parts in their order. Finished parts are skipped by themselves.
-bearings notation back turns parts
+indices power zero neg roots frac bases equations sums hidden base pairs standard calc all

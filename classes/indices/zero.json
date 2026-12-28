@@ -1,0 +1,29 @@
+[
+{"t":"The riddle, opened","s":[
+ ["[playful, rubbing her hands] So, {#|the riddle, opened}. {x^3÷x^3|x cubed, divided by x cubed}. Most people say zero is left. Let us see.",["w","x^3÷x^3"]],
+ ["[convincing, step by step] Anything divided by itself is one. Eight over eight, one. So {=1|this is one}.",["w","=1","m"]],
+ ["[clear, saying it as she writes it] But our law says take away the indices. {x^3÷x^3|x cubed, divided by x cubed}, {=x^(3-3)|is x to the power three minus three}, {=x^0|x to the power zero}.",["w","x^3÷x^3=x^(3-3)"],["w","=x^0"]],
+ ["[landing it, proud] The same division cannot give two different answers. So {x^0=1|x to the power zero is one}!",["w","x^0=1","m"]]
+]},
+{"t":"Down the stairs","s":[
+ ["[lively, a second proof] Not convinced? Then walk {#|down the stairs} with me. {2^4=16|Two to the power four, sixteen}. {2^3=8|Two cubed, eight}. {2^2=4|Two squared, four}. {2^1=2|Two to the power one, two}.",["w","2^4=16"],["w","2^3=8"],["w","2^2=4"],["w","2^1=2"]],
+ ["[curious, leaning in] Every step down, we divide by two. So one more step down? Half of two. {2^0=1|Two to the power zero, one.}",["w","2^0=1","m"]],
+ ["[honest, explaining] You cannot multiply a number by itself zero times. So the power zero has no meaning of its own. It is one, because only one keeps every law true. And zero itself is left out, because nobody can divide by zero."]
+]},
+{"t":"What does the zero touch?","s":[
+ ["[serious but kind] Now the question that saves marks. {#|What does the zero touch?} {3x^0|Three x to the power zero}.",["w","3x^0"]],
+ ["[step by step, calm] The zero sits on the x alone. So the x becomes one, and the three stays. {=3×1|Three times one}, {=3|three}.",["w","=3×1"],["w","=3","m"]],
+ ["[clear, saying it as she writes it] But {(3x)^0|three x in a bracket, to the power zero}. Now the whole bracket is touched. {=1|One}.",["w","(3x)^0=1","m"]],
+ ["[teasing, testing her friend] So tell me. {5a^0+(5a)^0|Five a to the power zero, plus five a in a bracket, to the power zero}. Five times one, plus one. {=6|Six.}",["w","5a^0+(5a)^0=6","m"]]
+]},
+{"t":"Where exams hide it","s":[
+ ["[lowering her voice, an exam secret] And this is {#|where exams hide it}. {6m^5n^2|Six m to the power five, n squared}, {2m^5n|all over two m to the power five n}.",["w","(6m^5n^2)/(2m^5n)"]],
+ ["[quick and light, working at the side] {6÷2=3|Six divided by two is three}. For m, {5-5=0|five minus five is zero}. For n, {2-1=1|two minus one is one}.",["k","6÷2=3"],["k","5-5=0"],["k","2-1=1"]],
+ ["[happy, certain] So {=3m^0n|three, m to the power zero, n}. And m to the power zero is one, so the m is gone. {=3n|Three n.}",["w","=3m^0n"],["w","=3n","m"]]
+]},
+{"t":"Hold these","s":[
+ ["[warm, sure of herself] So {#|hold these}. And please, never write {9^0=0|nine to the power zero is zero}. {|It is one!}",["w","9^0=0"],["x","9^0=0","p"]],
+ ["[warm, sure of herself] {power zero: 1|Any base but zero, to the power zero, is one}. {only what it touches|But only what the zero touches.}",["t","power zero: 1","m"],["t","only what it touches","v"]],
+ ["[smiling, sending her on] And the stairs do not end at zero. Next time we go one step lower, below the ground floor."]
+]}
+]

@@ -1,0 +1,22 @@
+[
+{"t":"Every road is blocked","s":[
+ ["[curious, a puzzle between friends] Try this one, and you will find {#|every road is blocked}. {4^x-6×2^x+8=0|Four to the x, minus six times two to the x, plus eight, equals zero}.",["w","4^x-6×2^x+8=0"]],
+ ["[honest, thinking aloud] One power on each side? There are three terms. Take out a common power? The eight has none. So what now? <laugh> Do not worry. This one is a quadratic equation in disguise."]
+]},
+{"t":"Take off the disguise","s":[
+ ["[lively, a detective] So, {#|take off the disguise}. Four is two squared. So we can write {4^x=(2^x)^2|four to the x as two to the x, all squared}.",["k","4^x=(2^x)^2","v"]],
+ ["[serious but kind] It is not four times two to the x. Try x equals three. {4^3=64|Four cubed is sixty four}, but {4×2^3=32|four times two cubed is only thirty two}.",["k","4^3=64"],["k","4×2^3=32","p"]],
+ ["[clear, saying it as she writes it] So the whole thing is about one thing, two to the x. {(2^x)^2-6×2^x+8=0|Two to the x squared, minus six times two to the x, plus eight, equals zero}.",["w","(2^x)^2-6×2^x+8=0"]],
+ ["[convincing] Call two to the x y, just for a moment. It is {y^2-6y+8=0|y squared, minus six y, plus eight, equals zero}. You know this one! Two and four multiply to eight and add to six.",["k","y^2-6y+8=0"]],
+ ["[clear, saying it as she writes it] So {(2^x-2)(2^x-4)=0|two to the x minus two, times two to the x minus four, equals zero}.",["w","(2^x-2)(2^x-4)=0"]],
+ ["[happy, certain] {2^x=2 or 2^x=4|Two to the x is two, or two to the x is four}. So {x=1 or x=2|x is one, or x is two}.",["w","2^x=2 or 2^x=4"],["w","x=1 or x=2","m"]],
+ ["[proving it, satisfied] Check it. When x is one, {4-12+8=0|four, minus twelve, plus eight, is zero}. {|It works.}",["k","4-12+8=0"],["v","x=1 or x=2","m"]]
+]},
+{"t":"A root that cannot be","s":[
+ ["[lowering her voice, a warning between friends] Now {#|a root that cannot be}. {4^x-2^x-2=0|Four to the x, minus two to the x, minus two, equals zero}.",["w","4^x-2^x-2=0"]],
+ ["[quick, sure of it] Same disguise. {(2^x-2)(2^x+1)=0|Two to the x minus two, times two to the x plus one, equals zero}. So {2^x=2 or 2^x=-1|two to the x is two, or two to the x is minus one}.",["w","(2^x-2)(2^x+1)=0"],["w","2^x=2 or 2^x=-1"]],
+ ["[serious but kind] But two to any power is always positive. It gets big, it gets small, but it never reaches zero, and never goes below. So {|minus one is refused}.",["x","or [2^x=-1]","p"]],
+ ["[happy, landing it] So only {x=1|x is one}. And write why you refused the other one, because that reason earns marks.",["w","x=1","m"]],
+ ["[warm, sure of herself] So hold this. {one power is the other squared|If one power is the square of another}, call it y, solve, and {refuse a negative power|refuse any power that comes out negative}. Next time, the unknown is the base itself.",["t","one power is the other squared"],["t","refuse a negative power","p"]]
+]}
+]

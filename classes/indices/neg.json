@@ -1,0 +1,29 @@
+[
+{"t":"Below the ground floor","s":[
+ ["[lively, picking up from last time] Back on our stairs, and today we go {#|below the ground floor}. {2^2=4|Two squared, four}. {2^1=2|Two to the power one, two}. {2^0=1|Two to the power zero, one}.",["w","2^2=4"],["w","2^1=2"],["w","2^0=1"]],
+ ["[curious, step by step] One step down, divide by two again. {2^(-1)=1/2|Two to the power minus one, a half}. {2^(-2)=1/4|Two to the power minus two, a quarter}. {2^(-3)=1/8|Two to the power minus three, one over eight}.",["w","2^(-1)=1/2"],["w","2^(-2)=1/4"],["w","2^(-3)=1/8","m"]],
+ ["[amazed, pointing out a pattern] {|Look at them.} The answers got small, but none of them went negative. Hold that.",["u","2^(-3)=1/8","v"]]
+]},
+{"t":"Cancel and see","s":[
+ ["[convincing] Now a proof, so you do not just believe me. {#|Cancel and see}. {2^2÷2^5|Two squared, divided by two to the power five}.",["w","2^2÷2^5"]],
+ ["[step by step, building it up] Two twos on top, five below. The two on top cancel two below, and three twos are left at the bottom. {=1/2^3|One over two cubed}.",["w","=1/2^3"]],
+ ["[clear, saying it as she writes it] But our law takes away. {2^(2-5)|Two to the power two minus five}, {=2^(-3)|two to the power minus three}. The same division, so the same number.",["w","2^(2-5)=2^(-3)"]],
+ ["[landing it, proud] So the minus does not make it negative. It sends the power to the bottom. {a^(-n)=1/a^n|A to the power minus n, is one over a to the power n}.",["w","a^(-n)=1/a^n","m"]],
+ ["[teasing, testing her friend] So {5^(-2)|five to the power minus two}? Not minus twenty five o. {=1/25|One over twenty five}.",["w","5^(-2)=1/25","m"]]
+]},
+{"t":"A fraction turns over","s":[
+ ["[pleased, a neat trick] And with a fraction, {#|a fraction turns over}. {(2/3)^(-2)|Two over three, to the power minus two}.",["w","(2/3)^(-2)"]],
+ ["[clear, step by step] The minus turns it upside down, and the power becomes plus. {=(3/2)^2|Three over two, squared}, {=9/4|nine over four}.",["w","=(3/2)^2"],["w","=9/4","m"]]
+]},
+{"t":"Two minuses, two jobs","s":[
+ ["[careful, a little secretive] Now see {#|two minuses, two jobs}. {(-2)^(-3)|Minus two, to the power minus three}.",["w","(-2)^(-3)"]],
+ ["[clear, step by step] The minus in the index sends the power down. {=1/((-2)^3)|One over minus two cubed}. The minus in the base stays, and three is odd. {=-1/8|Minus one over eight}.",["w","=1/((-2)^3)"],["w","=-1/8","m"],["i","basic.signs.3"]],
+ ["[warm, sure of herself] The one in the index turns over. The one in the base gives the sign. Each one does its own work."]
+]},
+{"t":"Only what it touches","s":[
+ ["[lowering her voice, a warning between friends] And again, {#|only what it touches} moves. {3x^(-2)|Three x to the power minus two}.",["w","3x^(-2)"]],
+ ["[shaking her head, amused] Many people send everything down, {1/(3x^2)|one over three x squared}. {|No.} The minus two belongs to the x alone. So only the x goes down. {=3/x^2|Three over x squared}.",["w","1/(3x^2)"],["x","1/(3x^2)","p"],["w","=3/x^2","m"]],
+ ["[warm, organised] So hold this. A minus in the index {turns over, never negative|turns the power over, and it never makes the answer negative}.",["t","turns over, never negative","m"]],
+ ["[smiling, sending her on] Next time, the index becomes a fraction, a half. And it turns into something you already know very well."]
+]}
+]

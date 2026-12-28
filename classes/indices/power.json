@@ -1,0 +1,36 @@
+[
+{"t":"Which is bigger?","s":[
+ ["[playful, making a bet] Keep last time's riddle in your pocket, we will open it soon. First, a bet. {#|Which is bigger?} {(2^3)^2|Two cubed, all squared}, or {2^(3^2)|two to the power three squared}?",["w","(2^3)^2"],["w","2^(3^2)"]],
+ ["[quick and light, working at the side] The first one. Two cubed is eight, and {8^2=64|eight squared is sixty four}.",["k","8^2=64"]],
+ ["[quick and light, working at the side] The second one. Three squared is nine, so it is {2^9=512|two to the power nine, five hundred and twelve}.",["k","2^9=512"]],
+ ["[amazed, letting it land] Same three numbers, and one is eight times bigger! <laugh> {|A bracket is not decoration.} It tells you what is raised to what.",["o","(2^3)^2","v"]]
+]},
+{"t":"Write it out","s":[
+ ["[convincing, step by step] So what does a bracket with a power do? {#|Write it out.} {(2^3)^2|Two cubed, all squared}, is {=2^3×2^3|two cubed, times two cubed}.",["w","(2^3)^2=2^3×2^3"]],
+ ["[clear, saying it as she writes it] Same base, so we add. {=2^(3+3)|Two to the power three plus three}, {=2^6|two to the power six}.",["w","=2^(3+3)"],["w","=2^6","m"]],
+ ["[landing it, proud] Three was added two times, and that is three times two. So we multiply the indices. {(a^m)^n|A to the power m, all to the power n}, {=a^(mn)|is a to the power m n}.",["w","(a^m)^n=a^(mn)","m"]],
+ ["[clear, saying it as she writes it] Try it. {(x^4)^3|x to the power four, all cubed}. {=x^(4×3)|x to the power four times three}, {=x^12|x to the power twelve}.",["w","(x^4)^3=x^(4×3)"],["w","=x^12","m"]]
+]},
+{"t":"A number joins in","s":[
+ ["[curious, leaning in] Now {#|a number joins in}. {(2x)^3|Two x, all cubed}. Write it out, {=2x×2x×2x|two x, times two x, times two x}.",["w","(2x)^3=2x×2x×2x"]],
+ ["[step by step, building it up] Bring the twos together, and the x's together. {=2×2×2×x×x×x|Two times two times two, times x times x times x}. {=8x^3|Eight x cubed}.",["w","=2×2×2×x×x×x"],["w","=8x^3","m"]],
+ ["[warm, sure of herself] So the power goes to every factor inside, the number too. {(3a^2b)^4|Three a squared b, all to the power four}.",["w","(3a^2b)^4"]],
+ ["[quick and light, working at the side] {3^4=81|Three to the power four is eighty one}. {2×4=8|Two times four is eight}. And b gets the four.",["k","3^4=81"],["k","2×4=8"]],
+ ["[happy, certain] {=81a^8b^4|Eighty one, a to the power eight, b to the power four}.",["w","=81a^8b^4","m"]]
+]},
+{"t":"When a minus is inside","s":[
+ ["[careful, a little secretive] And {#|when a minus is inside}? {(-2x^3)^5|Minus two x cubed, all to the power five}.",["w","(-2x^3)^5"]],
+ ["[clear, step by step] Five is odd, so one minus has no partner, and the minus stays. {(-2)^5=-32|Minus two to the power five is minus thirty two}. And {3×5=15|three times five is fifteen}.",["k","(-2)^5=-32"],["k","3×5=15"],["i","basic.signs.3"]],
+ ["[happy, certain] So {=-32x^15|minus thirty two, x to the power fifteen}.",["w","=-32x^15","m"]]
+]},
+{"t":"Two slips","s":[
+ ["[lowering her voice, a warning between friends] Now {#|two slips}. Somebody writes {(2x^3)^2=2x^6|two x cubed, all squared, is two x to the power six}.",["w","(2x^3)^2=2x^6"]],
+ ["[shaking her head, amused] {|No.} The two is inside, so it is squared too. {(2x^3)^2=4x^6|Two x cubed, all squared, is four x to the power six.}",["x","(2x^3)^2=2x^6","p"],["w","(2x^3)^2=4x^6","m"]],
+ ["[serious but kind] The second one is worse. These laws are for things multiplied, never for things added. Try two and three. {(2+3)^2=25|Two plus three, squared, is twenty five}. But {4+9=13|four plus nine is only thirteen}.",["k","(2+3)^2=25"],["k","4+9=13","p"]],
+ ["[warm, sure of herself] So {multiplied: yes; added: no|multiplied inside, yes. Added inside, never}.",["t","multiplied: yes; added: no","p"]]
+]},
+{"t":"Hold these","s":[
+ ["[warm, organised] So {#|hold these}. {power of a power: multiply|A power of a power, multiply the indices}. {bracket: every factor|A bracket, every factor inside gets the power.}",["t","power of a power: multiply","m"],["t","bracket: every factor","v"]],
+ ["[smiling, sending her on] Now take that riddle out of your pocket. x cubed divided by x cubed. Next time, we find out what is left."]
+]}
+]

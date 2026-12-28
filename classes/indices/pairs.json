@@ -1,0 +1,24 @@
+[
+{"t":"Two secret numbers","s":[
+ ["[playful, a guessing game] I am thinking of {#|two secret numbers}, x and y. {2^x×2^y=32|Two to the x times two to the y is thirty two}. And {2^x÷2^y=2|two to the x divided by two to the y is two}.",["w","2^x×2^y=32"],["w","2^x÷2^y=2"]],
+ ["[teasing] Try a few pairs in your head. Got them? <laugh> Let us catch them properly."]
+]},
+{"t":"Indices only","s":[
+ ["[strategic, step by step] First, turn each one into {#|indices only}. Multiply, so add. {2^(x+y)=2^5|Two to the x plus y equals two to the five}. So {x+y=5|x plus y is five}.",["w","2^(x+y)=2^5"],["w","x+y=5","v"]],
+ ["[clear, saying it as she writes it] Divide, so take away. {2^(x-y)=2^1|Two to the x minus y equals two to the one}. So {x-y=1|x minus y is one}.",["w","2^(x-y)=2^1"],["w","x-y=1","v"]],
+ ["[convincing] Now they are two plain equations. See {|the plus y} and {|the minus y}? Add the two equations, and y goes away.",["p","x+[y]","v","x+y=5"],["p","x-[y]","v","x-y=1"]],
+ ["[quick, sure of it] {2x=6|Two x is six}, so {x=3|x is three}. Put it back, {3+y=5|three plus y is five}, and {y=2|y is two}.",["w","2x=6"],["w","x=3"],["k","3+y=5"],["w","y=2"]],
+ ["[happy, landing it] So {x=3, y=2|x is three, and y is two}. They are a pair, so keep them together!",["w","x=3, y=2","m"]]
+]},
+{"t":"Different bases again","s":[
+ ["[clear, saying it as she writes it] Now {#|different bases again}. {3^x×9^y=81|Three to the x, times nine to the y, equals eighty one}. And {2^x÷4^y=1|two to the x, divided by four to the y, equals one}.",["w","3^x×9^y=81"],["w","2^x÷4^y=1"]],
+ ["[step by step, calm] Nine to the y is three to the two y, and eighty one is three to the four. So {x+2y=4|x plus two y is four}.",["w","x+2y=4","v"]],
+ ["[step by step, calm] Four to the y is two to the two y, and one is two to the zero. So {x-2y=0|x minus two y is zero}.",["w","x-2y=0","v"]],
+ ["[quick, sure of it] Add them. {2x=4|Two x is four}, {x=2|x is two}. Then {2+2y=4|two plus two y is four}, so {y=1|y is one}.",["w","2x=4"],["w","x=2"],["k","2+2y=4"],["w","y=1"]],
+ ["[proving it, satisfied] Check both. {9×9=81|Nine times nine is eighty one}. {4÷4=1|Four divided by four is one}. {x=2, y=1|x two, y one.}",["k","9×9=81"],["k","4÷4=1"],["w","x=2, y=1","m"]]
+]},
+{"t":"Hold this","s":[
+ ["[serious but kind] So {#|hold this}, and the slip. When powers multiply, the indices add. So two to the x times two to the y gives {x + y, never xy|x plus y, never x times y}. {indices first|Indices first}, then two plain equations.",["t","x + y, never xy","p"],["t","indices first","m"]],
+ ["[smiling, sending her on] Next time, numbers so big and so small that we need a new way to write them."]
+]}
+]

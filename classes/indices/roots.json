@@ -1,0 +1,25 @@
+[
+{"t":"Half a time?","s":[
+ ["[curious, a puzzle between friends] A strange question, bestie. Can you multiply a number {#|half a time}? Look. {9^(1/2)|Nine to the power a half}. Nine times itself, half a time? That makes no sense!",["w","9^(1/2)"]],
+ ["[confident, a plan] So we do what we did for zero. We let the laws decide, because they have never failed us. Multiply it by itself. {9^(1/2)×9^(1/2)|Nine to the half, times nine to the half}.",["w","9^(1/2)×9^(1/2)"]],
+ ["[step by step, building it up] Same base, so add. A half and a half make one. {=9^1|Nine to the power one}, {=9|nine}.",["w","=9^1"],["w","=9","m"]],
+ ["[landing it, proud] So nine to the half is a number which, times itself, gives nine. That is three! {9^(1/2)=√9=3|Nine to the half is root nine, three}.",["w","9^(1/2)=√9=3","m"]]
+]},
+{"t":"The bottom picks the root","s":[
+ ["[clear, sure of herself] So {#|the bottom picks the root}. Two at the bottom, the square root. {a^(1/2)=√a|A to the half is root a}.",["w","a^(1/2)=√a","v"]],
+ ["[quick and light] Three at the bottom, the cube root. {8^(1/3)|Eight to the power a third}. Which number, three times, gives eight? {2×2×2|Two times two times two} {=8|is eight}. So {=2|two}.",["w","8^(1/3)"],["k","2×2×2=8"],["w","=2","m"]],
+ ["[strategic, a way that always works] Four at the bottom? {81^(1/4)|Eighty one to the power a quarter}. If you cannot see it, write the base as a power. {=(3^4)^(1/4)|Three to the power four, all to the quarter}.",["w","81^(1/4)=(3^4)^(1/4)"]],
+ ["[happy, certain] Now multiply the indices. {4×1/4=1|Four times a quarter is one}. {=3|Three.}",["k","4×1/4=1"],["w","=3","m"]]
+]},
+{"t":"Fractions and minuses","s":[
+ ["[clear, saying it as she writes it] Now {#|fractions and minuses}. {(16/49)^(1/2)|Sixteen over forty nine, to the half}. The power goes to the top and the bottom. {=4/7|Four over seven}.",["w","(16/49)^(1/2)=4/7","m"]],
+ ["[teasing, testing her friend] And with a minus too. {125^(-1/3)|One hundred and twenty five, to the power minus a third}.",["w","125^(-1/3)"]],
+ ["[step by step, calm] One job at a time. The minus turns it over, {=(1/125)^(1/3)|one over one hundred and twenty five, to the third}. Then the cube root. {5×5×5=125|Five times five times five is one hundred and twenty five}. {=1/5|One over five}.",["w","=(1/125)^(1/3)"],["k","5×5×5=125"],["w","=1/5","m"]]
+]},
+{"t":"Not a multiplication","s":[
+ ["[shaking her head, amused] And please, this is {#|not a multiplication}. Somebody writes {9^(1/2)=9/2|nine to the half is nine over two}. {|No!} The half asks for a root.",["w","9^(1/2)=9/2"],["x","9^(1/2)=9/2","p"]],
+ ["[clever, sharing how she checks] To check a root, go backwards. Is root twenty five five? {5^2=25|Five squared is twenty five}. Yes. Is the cube root of eight two? {2^3=8|Two cubed is eight}. Yes.",["k","5^2=25"],["k","2^3=8"]],
+ ["[warm, sure of herself] So hold this. {bottom: which root|The bottom of the fraction says which root.}",["t","bottom: which root","m"]],
+ ["[smiling, sending her on] Next time the top of the fraction is not one. Two friends will quarrel about how to do it, and both of them are right."]
+]}
+]

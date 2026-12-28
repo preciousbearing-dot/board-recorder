@@ -1,0 +1,26 @@
+[
+{"t":"A rumour spreads","s":[
+ ["[telling a story, amused] {#|A rumour spreads}. Monday morning, Bisi hears there is no school on Friday. In the first hour, she tells {hour 1: 3|three friends}.",["t","hour 1: 3"]],
+ ["[lively, building it up] Next hour, each of them tells three new people. {hour 2: 9|Nine.} Next hour, {hour 3: 27|twenty seven}. In which hour do two hundred and forty three new people hear it?",["t","hour 2: 9"],["t","hour 3: 27"]],
+ ["[clear, saying it as she writes it] In hour n it is three to the n. So {3^n=243|three to the n equals two hundred and forty three}.",["w","3^n=243"]],
+ ["[happy, certain] Two hundred and forty three is three to the power five. {3^n=3^5|Three to the n equals three to the five}. So {n=5|n is five}. And the rumour is not even true! <laugh>",["w","3^n=3^5"],["w","n=5","m"]]
+]},
+{"t":"Same base, same index","s":[
+ ["[convincing] Why can we do that? Powers of three keep growing, three, nine, twenty seven, eighty one. They never come back. So, {#|same base, same index}: {same base: same index|the indices must be equal}.",["t","same base: same index","m"]],
+ ["[clear, saying it as she writes it] Try one. {2^(x-1)=16|Two to the x minus one equals sixteen}. Sixteen is two to the four. {2^(x-1)=2^4|Two to the x minus one equals two to the four}.",["w","2^(x-1)=16"],["w","2^(x-1)=2^4"]],
+ ["[quick, sure of it] So {x-1=4|x minus one is four}, and {x=5|x is five}.",["w","x-1=4"],["w","x=5","m"],["i","basic.move.1"]],
+ ["[shaking her head, amused] And please, do not divide the base out. {3^x=81|Three to the x is eighty one}, so {x=27|x is twenty seven}? {|No!} Eighty one is three to the four, so x is four.",["w","3^x=81"],["w","x=27"],["x","x=27","p"]]
+]},
+{"t":"Neither is a power of the other","s":[
+ ["[strategic, the harder kind] Now {#|neither is a power of the other}. {9^(x+1)=27^x|Nine to the x plus one equals twenty seven to the x}.",["w","9^(x+1)=27^x"]],
+ ["[step by step, calm] But both are powers of three. {3^(2(x+1))=3^(3x)|Three to the two, into x plus one, equals three to the three x}. The two multiplies the whole bracket.",["w","3^(2(x+1))=3^(3x)"],["i","basic.brackets.1"]],
+ ["[clear, saying it as she writes it] Same base, same index. {2x+2=3x|Two x plus two equals three x}. So {x=2|x is two}.",["w","2x+2=3x"],["w","x=2","m"]],
+ ["[proving it, satisfied] Check it. {9^3=729|Nine cubed is seven hundred and twenty nine}. {27^2=729|Twenty seven squared, seven hundred and twenty nine}. {|Correct!}",["k","9^3=729"],["k","27^2=729"],["v","27^2=729","m"]]
+]},
+{"t":"A fraction on one side","s":[
+ ["[teasing, testing her friend] And {#|a fraction on one side}. {4^x=1/8|Four to the x equals one over eight}.",["w","4^x=1/8"]],
+ ["[clear, step by step] Both are powers of two, and one over eight is two to the minus three. {2^(2x)=2^(-3)|Two to the two x equals two to the minus three}.",["w","2^(2x)=2^(-3)"]],
+ ["[happy, certain] {2x=-3|Two x is minus three}, so {x=-3/2|x is minus three over two}. A minus and a fraction, and it is still correct.",["w","2x=-3"],["w","x=-3/2","m"],["i","basic.move.2"]],
+ ["[warm, sure of herself] So hold this. {one base, then equal indices|One base on both sides, then the indices are equal.} Next time, powers come with plus signs between them, and that needs a new trick.",["t","one base, then equal indices","m"]]
+]}
+]

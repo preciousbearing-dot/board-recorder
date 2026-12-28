@@ -1,0 +1,24 @@
+[
+{"t":"A square plot","s":[
+ ["[telling a story] {#|A square plot} of land has {area: 196 square metres|an area of one hundred and ninety six square metres}. How long is each side?",["t","area: 196 square metres"]],
+ ["[quick, sure of it] If the side is x, then {x^2=196|x squared is one hundred and ninety six}. So {x=14|x is fourteen}. You just undid a power, with a root, without even thinking!",["w","x^2=196"],["w","x=14","m"]],
+ ["[curious, leaning in] Today the unknown is the base, and the index is known. So comparing indices will not help. We must undo the index."]
+]},
+{"t":"Turn the index over","s":[
+ ["[strategic, explaining a clever move] The trick is to {#|turn the index over}. {x^(3/2)=27|x to the power three over two, equals twenty seven}.",["w","x^(3/2)=27"]],
+ ["[convincing, step by step] Raise both sides to two over three. On the left, {3/2×2/3=1|three over two, times two over three, is one}. So only x is left.",["k","3/2×2/3=1"]],
+ ["[clear, saying it as she writes it] And the right side gets the same power. {x=27^(2/3)|x is twenty seven to the two thirds}. Root first, three, then square it. {=9|Nine}.",["w","x=27^(2/3)"],["w","=9","m"]],
+ ["[shaking her head, amused] Not {27×2/3=18|twenty seven times two thirds, eighteen}. {|No!} The turned index is a power, not something to multiply by.",["k","27×2/3=18"],["x","27×2/3=18","p"]]
+]},
+{"t":"The minus stays","s":[
+ ["[careful, a little secretive] And with a minus, {#|the minus stays}. {x^(-1/2)=1/5|x to the power minus a half, equals one over five}.",["w","x^(-1/2)=1/5"]],
+ ["[clear, step by step] Turn minus a half over, and it is minus two. {x=(1/5)^(-2)|x is one over five, to the minus two}. The minus turns the fraction over. {=5^2|Five squared}, {=25|twenty five}.",["w","x=(1/5)^(-2)"],["w","=5^2"],["w","=25","m"]],
+ ["[strategic, a warning] And if a number stands in front, move it first. {2x^(3/4)=54|Two x to the three quarters, equals fifty four}. Divide by two, {x^(3/4)=27|x to the three quarters is twenty seven}.",["w","2x^(3/4)=54"],["w","x^(3/4)=27"]],
+ ["[happy, certain] Then {x=27^(4/3)|x is twenty seven to the four thirds}. The cube root is three, and {=3^4|three to the four}, {=81|is eighty one}.",["w","x=27^(4/3)"],["w","=3^4"],["w","=81","m"]]
+]},
+{"t":"Two answers","s":[
+ ["[pointing out a pattern, clever] One last thing. With a whole even index, there are {#|two answers}. {x^4=81|x to the power four, equals eighty one}.",["w","x^4=81"]],
+ ["[quick, sure of it] Three to the four is eighty one. But minus three to the four is eighty one too, because four is even. {x=3 or x=-3|x is three, or minus three}.",["w","x=3 or x=-3","m"],["i","basic.signs.3"]],
+ ["[warm, sure of herself] So hold this. {turn the index over|To find the base, turn the index over}, and the minus stays with it. Next time, two equations with powers, and two unknowns.",["t","turn the index over","m"]]
+]}
+]

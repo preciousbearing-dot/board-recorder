@@ -1,0 +1,26 @@
+[
+{"t":"Kemi or Musa?","s":[
+ ["[playful, telling a small story] Two friends, and you will judge, {#|Kemi or Musa}? They are asked for {8^(2/3)|eight to the power two over three}.",["w","8^(2/3)"]],
+ ["[lively, acting it out] Kemi takes the cube root first. {8^(1/3)|The cube root of eight} {=2|is two}. Then she squares it, {2^2|two squared} {=4|is four}.",["k","8^(1/3)=2"],["k","2^2=4"]],
+ ["[lively, acting it out] Musa squares first. {8^2|Eight squared} {=64|is sixty four}. Then {64^(1/3)|the cube root of sixty four} {=4|is four}. <laugh> Both of them are right!",["k","8^2=64"],["k","64^(1/3)=4"]],
+ ["[convincing] Why? Two thirds is a third, times two. A power of a power multiplies, so you can split it either way. {a^(m/n)=(a^(1/n))^m|A to the m over n, is a to the one over n, all to the power m}.",["w","a^(m/n)=(a^(1/n))^m","m"]]
+]},
+{"t":"Root first","s":[
+ ["[strategic, a clever friend] But listen. Always take the {#|root first}. {243^(3/5)|Two hundred and forty three, to the power three over five}.",["w","243^(3/5)"]],
+ ["[step by step, building it up] The bottom five, the fifth root. {3×3×3×3×3|Three times three times three times three times three} {=243|is two hundred and forty three}. So {=3^3|three cubed}, {=27|twenty seven}.",["k","3×3×3×3×3=243"],["w","=3^3"],["w","=27","m"]],
+ ["[amused, a little shocked] Musa's way, he must first find two hundred and forty three cubed. That is more than fourteen million! And then its fifth root. No, my friend. Root first, the numbers stay small."]
+]},
+{"t":"Three jobs","s":[
+ ["[clear, saying it as she writes it] Now one index with {#|three jobs}. {16^(-3/4)|Sixteen to the power minus three over four}.",["w","16^(-3/4)"]],
+ ["[step by step, calm] The minus turns it over. {=1/16^(3/4)|One over sixteen to the three quarters}. The four takes the fourth root. {2×2×2×2|Two times two times two times two} {=16|is sixteen}, so the root is two. The three cubes it.",["w","=1/16^(3/4)"],["k","2×2×2×2=16"]],
+ ["[happy, certain] {=1/2^3|One over two cubed}, {=1/8|one over eight}. Small and positive, as it should be.",["w","=1/2^3"],["w","=1/8","m"]]
+]},
+{"t":"Letters too","s":[
+ ["[clear, saying it as she writes it] The laws do not change for {#|letters too}. {(8x^6)^(2/3)|Eight x to the power six, all to the two thirds}.",["w","(8x^6)^(2/3)"]],
+ ["[quick and light, working at the side] Every factor gets the power. For the eight, root first, {8^(2/3)|eight to the two thirds} {=4|is four}. For the x, {6×2/3=4|six times two thirds is four}.",["k","8^(2/3)=4"],["k","6×2/3=4"]],
+ ["[happy, certain] {=4x^4|Four x to the power four}.",["w","=4x^4","m"]],
+ ["[serious but kind] The slip is to leave the eight alone, and write {8x^4|eight x to the power four}. {|No.} It is inside the bracket, so it gets the power too.",["w","8x^4"],["x","8x^4","p"]],
+ ["[warm, organised] So hold this. {bottom: root; top: power|The bottom takes a root, the top raises a power}, and the root comes first.",["t","bottom: root; top: power","m"]],
+ ["[smiling, sending her on] Next time, two different bases in one equation. We will make them the same, and then they talk."]
+]}
+]

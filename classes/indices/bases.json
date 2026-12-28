@@ -1,0 +1,29 @@
+[
+{"t":"Which is bigger?","s":[
+ ["[playful, making a bet] Another bet, bestie. {#|Which is bigger?} {4^5|Four to the power five}, or {32^2|thirty two squared}?",["w","4^5"],["w","32^2"]],
+ ["[amazed, letting it land] Neither! Both are one thousand and twenty four. <laugh> And it is no accident. Four is two squared, and thirty two is two to the power five. Look underneath."],
+ ["[clear, saying it as she writes it] {(2^2)^5|Two squared, to the power five}, {=2^10|two to the power ten}. And {(2^5)^2|two to the power five, squared}, {=2^10|two to the power ten}. The same number in two clothes.",["w","(2^2)^5=2^10"],["w","(2^5)^2=2^10","m"]]
+]},
+{"t":"Look underneath","s":[
+ ["[strategic, explaining a clever move] So when the bases are different, {#|look underneath}. Most exam numbers are made of two, three and five. {8^2×4^3|Eight squared, times four cubed}.",["w","8^2×4^3"]],
+ ["[step by step, building it up] Eight is two cubed. Four is two squared. {=(2^3)^2×(2^2)^3|Two cubed squared, times two squared cubed}.",["w","=(2^3)^2×(2^2)^3"]],
+ ["[quick, sure of it] Power of a power, multiply. {=2^6×2^6|Two to the six, times two to the six}. Now the bases are the same, so add. {=2^12|Two to the power twelve}.",["w","=2^6×2^6"],["w","=2^12","m"]],
+ ["[shaking her head, amused] And never multiply the bases. {2^3×4^2=8^5|Two cubed times four squared is eight to the five}? {|No!} That is far too big.",["w","2^3×4^2=8^5"],["x","2^3×4^2=8^5","p"]]
+]},
+{"t":"Two primes at once","s":[
+ ["[clear, saying it as she writes it] And {#|two primes at once}? {6^2×3^3|Six squared, times three cubed}, {2×9^2|all over two times nine squared}.",["w","(6^2×3^3)/(2×9^2)"]],
+ ["[step by step, building it up] Six is two times three, so six squared is two squared times three squared. Nine squared is three to the four. {=(2^2×3^2×3^3)/(2×3^4)|Two squared, three squared, three cubed, over two, three to the four}.",["w","=(2^2×3^2×3^3)/(2×3^4)"]],
+ ["[quick, sure of it] Each prime counts by itself. The twos, {2-1=1|two minus one is one}. The threes, {2+3-4=1|two plus three minus four is one}. {=2×3|Two times three}, {=6|six}.",["k","2-1=1"],["k","2+3-4=1"],["w","=2×3"],["w","=6","m"]]
+]},
+{"t":"When n is in the index","s":[
+ ["[calm, confident] Do not fear it {#|when n is in the index}. The method does not change. {9^n×3^(n+1)|Nine to the n, times three to the n plus one}, {27^n|all over twenty seven to the n}.",["w","(9^n×3^(n+1))/27^n"]],
+ ["[clear, step by step] Nine is three squared, so {9^n=3^(2n)|nine to the n is three to the two n}. Twenty seven is three cubed, so {27^n=3^(3n)|twenty seven to the n is three to the three n}.",["k","9^n=3^(2n)"],["k","27^n=3^(3n)"]],
+ ["[clear, saying it as she writes it] One base now. Add on top, take away below. {=3^(2n+n+1-3n)|Three to the power two n, plus n, plus one, minus three n}.",["w","=3^(2n+n+1-3n)"]],
+ ["[happy, certain] The n's cancel, and the one is left. {=3^1|Three to the one}, {=3|three}. The letters were only visiting!",["w","=3^1"],["w","=3","m"]],
+ ["[clever, sharing how she checks] To check, put n equals one. {9×9÷27=3|Nine times nine, divided by twenty seven, is three}. It agrees.",["k","9×9÷27=3"]]
+]},
+{"t":"Hold this","s":[
+ ["[warm, sure of herself] So {#|hold this}. {one base first|Make one base first, then let the laws work.}",["t","one base first","m"]],
+ ["[smiling, sending her on] Next time, the unknown climbs into the power, and we still catch it."]
+]}
+]

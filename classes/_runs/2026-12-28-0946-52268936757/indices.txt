@@ -21,3 +21,26 @@ neg: 141 s, 7 waits together 3.9 s, the longest 1.01; laughs heard 0; 529 KB
 neg: 141 s, 99.7% of the words heard, the pen at most 0.31 s behind: NOT YET
    FIX   35 s: "two s" is said twice, or is not in the text
 == ended with 1
+== roots frac bases
+roots: {'secs': 172, 'words': 358, 'boards': 4, 'tied': 40, 'lines': 21, 'laughs': 0}
+frac: {'secs': 171, 'words': 357, 'boards': 4, 'tied': 44, 'lines': 21, 'laughs': 1}
+   LOOK  board 1 step 2: she says "the cube root of eight" while "8^(1/3)" is written: is it the same?
+   LOOK  board 1 step 3: she says "the cube root of sixty four" while "64^(1/3)" is written: is it the same?
+bases: {'secs': 185, 'words': 379, 'boards': 5, 'tied': 48, 'lines': 23, 'laughs': 1}
+   LOOK  board 2: "2^3×4^2=8^5" does not follow from "=2^12" (The two sides of this line are not equal.). Right only when it begins something new or is a slip shown on purpose
+roots+frac+bases 402 s of speech in 50 s, tokens 10043
+roots+frac+bases: 3 of 48 sentences must be said again
+   not heard: eight  |  Three at the bottom, the cube root. Eight to the power a third. Which number, three times,
+   not heard: root root  |  Kemi takes the cube root first. The cube root of eight is two. Then she squares it, two sq
+   not heard: of a  |  Why? Two thirds is a third, times two. A power of a power multiplies, so you can split it 
+fix7183088a 29 s of speech in 9 s, tokens 729
+said again: 3 sentences, 0 still not right
+roots: 130 s, 8 waits together 3.4 s, the longest 0.94; laughs heard 0; 490 KB
+roots: 130 s, 98.3% of the words heard, the pen at most 0.00 s behind: PASSED
+   LOOK  50 s: "number three times gives eight two times two" was heard as "number three times gives it two two times two"
+   LOOK  57 s: "four at the bottom eighty one to the" was heard as "four at the bottom its one to the"
+frac: 129 s, 7 waits together 1.9 s, the longest 1.00; laughs heard 0; 488 KB
+frac: 129 s, 100.0% of the words heard, the pen at most 0.00 s behind: PASSED
+bases: 154 s, 5 waits together 2.4 s, the longest 1.06; laughs heard 1; 574 KB
+bases: 154 s, 99.5% of the words heard, the pen at most 0.00 s behind: PASSED
+== ended with 0

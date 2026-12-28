@@ -1,0 +1,13 @@
+{
+ "sign": "12ezb7d",
+ "bytes": 502763,
+ "secs": 130,
+ "heard": 0.983,
+ "marks": 29,
+ "late": 0,
+ "fix": [],
+ "look": [
+  "50 s: \"number three times gives eight two times two\" was heard as \"number three times gives it two two times two\"",
+  "57 s: \"four at the bottom eighty one to the\" was heard as \"four at the bottom its one to the\""
+ ]
+}

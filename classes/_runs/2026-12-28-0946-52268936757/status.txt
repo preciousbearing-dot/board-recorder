@@ -1,0 +1,1 @@
+indices: power=finished zero=finished neg=not yet roots=finished frac=finished bases=finished equations=finished sums=finished hidden=finished base=not yet pairs=not yet standard=not yet calc=not yet all=not yet

@@ -1,0 +1,12 @@
+{
+ "sign": "z45itx",
+ "bytes": 655234,
+ "secs": 170,
+ "heard": 0.982,
+ "marks": 40,
+ "late": 0,
+ "fix": [],
+ "look": [
+  "board 3: the pen is 0.5 s before \"two\" at 69 s"
+ ]
+}

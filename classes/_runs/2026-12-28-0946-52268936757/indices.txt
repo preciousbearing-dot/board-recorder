@@ -1,0 +1,23 @@
+== power zero neg
+power: {'secs': 217, 'words': 441, 'boards': 6, 'tied': 54, 'lines': 28, 'laughs': 1}
+   LOOK  board 5: "(2x^3)^2=4x^6" does not follow from "(2x^3)^2=2x^6" (This line has an answer that the line above does not have.). Right only when it begins something new or is a slip shown on purpose
+   LOOK  true for some values only, so each must be an equation and never a law or a simplification: (2x^3)^2=2x^6
+zero: {'secs': 178, 'words': 363, 'boards': 5, 'tied': 45, 'lines': 24, 'laughs': 0}
+neg: {'secs': 179, 'words': 368, 'boards': 5, 'tied': 41, 'lines': 21, 'laughs': 0}
+   LOOK  board 5: "=3/x^2" does not follow from "1/(3x^2)" (This is not equal to what is above it.). Right only when it begins something new or is a slip shown on purpose
+power+zero+neg 436 s of speech in 54 s, tokens 10896
+power+zero+neg: 0 of 56 sentences must be said again
+power: 170 s, 9 waits together 3.8 s, the longest 0.77; laughs heard 1; 639 KB
+power: 170 s, 98.2% of the words heard, the pen at most 0.00 s behind: PASSED
+   LOOK  board 3: the pen is 0.5 s before "two" at 69 s
+zero: 141 s, 6 waits together 3.2 s, the longest 0.91; laughs heard 0; 527 KB
+zero: 141 s, 99.4% of the words heard, the pen at most 0.00 s behind: PASSED
+neg: 139 s, 7 waits together 3.9 s, the longest 1.01; laughs heard 0; 522 KB
+neg: 139 s, 99.2% of the words heard, the pen at most 0.00 s behind: NOT YET
+   FIX   35 s: "two s" is said twice, or is not in the text
+fix98909444a 11 s of speech in 5 s, tokens 266
+said again: 1 sentences, 0 still not right
+neg: 141 s, 7 waits together 3.9 s, the longest 1.01; laughs heard 0; 529 KB
+neg: 141 s, 99.7% of the words heard, the pen at most 0.31 s behind: NOT YET
+   FIX   35 s: "two s" is said twice, or is not in the text
+== ended with 1

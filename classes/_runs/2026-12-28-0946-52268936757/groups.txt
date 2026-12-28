@@ -1,0 +1,5 @@
+indices power zero neg
+indices roots frac bases
+indices equations sums hidden
+indices base pairs standard
+indices calc all

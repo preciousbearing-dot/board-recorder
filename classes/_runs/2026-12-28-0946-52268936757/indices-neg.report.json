@@ -1,0 +1,12 @@
+{
+ "sign": "1gh60sx",
+ "bytes": 542608,
+ "secs": 141,
+ "heard": 0.997,
+ "marks": 30,
+ "late": 0.31,
+ "fix": [
+  "35 s: \"two s\" is said twice, or is not in the text"
+ ],
+ "look": []
+}

@@ -61,3 +61,26 @@ sums: 138 s, 99.7% of the words heard, the pen at most 0.00 s behind: PASSED
 hidden: 119 s, 4 waits together 2.5 s, the longest 1.16; laughs heard 0; 450 KB
 hidden: 119 s, 99.4% of the words heard, the pen at most 0.00 s behind: PASSED
 == ended with 0
+== base pairs standard
+base: {'secs': 158, 'words': 328, 'boards': 4, 'tied': 41, 'lines': 20, 'laughs': 0}
+   LOOK  board 1: "x=14" does not follow from "x^2=196" (An answer from the line above is missing. For a length, that can be right.). Right only when it begins something new or is a slip shown on purpose
+   LOOK  board 3: "2x^(3/4)=54" does not follow from "=25" (This line does not follow from the line above.). Right only when it begins something new or is a slip shown on purpose
+pairs: {'secs': 154, 'words': 324, 'boards': 4, 'tied': 50, 'lines': 24, 'laughs': 1}
+standard: {'secs': 168, 'words': 361, 'boards': 4, 'tied': 40, 'lines': 16, 'laughs': 1}
+   LOOK  board 3: "0.00042=4.2×10^4" does not follow from "=3.5×10^(-7)" (The two sides of this line are not equal.). Right only when it begins something new or is a slip shown on purpose
+base+pairs+standard 370 s of speech in 51 s, tokens 9262
+base+pairs+standard: 4 of 40 sentences must be said again
+   not heard: zero  |  Can you read that at a glance? Me, I have to count the digits in threes. <laugh> And tiny 
+   not heard: thousand  |  So count the jumps. Three hundred and seventy five million, three hundred thousand. Put th
+   not heard: thousand  |  Less than one, so the power is minus. Zero point zero zero zero four two is four point two
+   not heard: thousand  |  And back, and mend it. Six point zero two times ten to the five. Five jumps to the right, 
+fix69572462a 46 s of speech in 14 s, tokens 1159
+said again: 4 sentences, 2 still not right
+   not heard: thousand  |  So count the jumps. Three hundred and seventy five million, three hundred thousand. Put th
+   not heard: thousand  |  Less than one, so the power is minus. Zero point zero zero zero four two is four point two
+fix13286351b 27 s of speech in 9 s, tokens 677
+said again: 2 sentences, 2 still not right
+   not heard: thousand far it  |  So count the jumps. Three hundred and seventy five million, three hundred thousand. Put th
+   not heard: thousand  |  Less than one, so the power is minus. Zero point zero zero zero four two is four point two
+The voice said no: 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 21h52m30s or upgrade your tier at https://aistudio.google.com/rate-limit.","code":"too_many_requests"}}
+== ended with 3

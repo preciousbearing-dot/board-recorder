@@ -1,0 +1,26 @@
+== neg base pairs
+neg: {'secs': 179, 'words': 368, 'boards': 5, 'tied': 41, 'lines': 21, 'laughs': 0}
+   LOOK  board 5: "=3/x^2" does not follow from "1/(3x^2)" (This is not equal to what is above it.). Right only when it begins something new or is a slip shown on purpose
+base: {'secs': 158, 'words': 328, 'boards': 4, 'tied': 41, 'lines': 20, 'laughs': 0}
+   LOOK  board 1: "x=14" does not follow from "x^2=196" (An answer from the line above is missing. For a length, that can be right.). Right only when it begins something new or is a slip shown on purpose
+   LOOK  board 3: "2x^(3/4)=54" does not follow from "=25" (This line does not follow from the line above.). Right only when it begins something new or is a slip shown on purpose
+pairs: {'secs': 154, 'words': 324, 'boards': 4, 'tied': 50, 'lines': 24, 'laughs': 1}
+power+zero+neg: 0 of 56 sentences must be said again
+base+pairs+standard: 1 of 40 sentences must be said again
+   not heard: zero  |  Can you read that at a glance? Me, I have to count the digits in threes. <laugh> And tiny 
+fix28339930a 16 s of speech in 6 s, tokens 397
+said again: 1 sentences, 1 still not right
+   not heard: zero  |  Can you read that at a glance? Me, I have to count the digits in threes. <laugh> And tiny 
+fix28339930b 18 s of speech in 6 s, tokens 442
+said again: 1 sentences, 1 still not right
+   not heard: zero  |  Can you read that at a glance? Me, I have to count the digits in threes. <laugh> And tiny 
+fix28339930c 16 s of speech in 6 s, tokens 399
+said again: 1 sentences, 1 still not right
+   not heard: zero  |  Can you read that at a glance? Me, I have to count the digits in threes. <laugh> And tiny 
+neg: 139 s, 7 waits together 3.9 s, the longest 1.01; laughs heard 0; 522 KB
+neg: 139 s, 99.2% of the words heard, the pen at most 0.00 s behind: PASSED
+base: 125 s, 3 waits together 0.9 s, the longest 0.48; laughs heard 0; 472 KB
+base: 125 s, 99.1% of the words heard, the pen at most 0.24 s behind: PASSED
+pairs: 118 s, 4 waits together 1.9 s, the longest 1.16; laughs heard 1; 440 KB
+pairs: 118 s, 100.0% of the words heard, the pen at most 0.00 s behind: PASSED
+== ended with 0

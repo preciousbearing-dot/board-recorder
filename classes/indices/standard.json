@@ -10,7 +10,7 @@
 ]},
 {"t":"Count the jumps","s":[
  ["[clear, saying it as she writes it] So {#|count the jumps}. {375300000|Three hundred and seventy five million, three hundred thousand}. Put the point after the three, and count how far it jumps. Eight places.",["w","375300000"]],
- ["[happy, certain] {=3.753×10^8|Three point seven five three, times ten to the eight}. A big number, so a plus power.",["w","=3.753×10^8","m"]],
+ ["[happy, certain] So we write {=3.753×10^8|three point seven five three, times ten to the eight}. A big number, so a plus power.",["w","=3.753×10^8","m"]],
  ["[clear, saying it as she writes it] Now a small one. {0.00000035|Zero point zero zero zero zero zero zero three five}. The point jumps seven places to the right, to stand after the three. {=3.5×10^(-7)|Three point five, times ten to the minus seven}.",["w","0.00000035"],["w","=3.5×10^(-7)","m"]],
  ["[serious but kind] Less than one, so the power is minus. {0.00042=4.2×10^4|Zero point zero zero zero four two is four point two times ten to the four}? {|No!} That one is forty two thousand.",["w","0.00042=4.2×10^4"],["x","0.00042=4.2×10^4","p"]]
 ]},

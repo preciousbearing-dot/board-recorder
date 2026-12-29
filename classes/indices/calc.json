@@ -16,7 +16,7 @@
 {"t":"Same power first","s":[
  ["[serious, honest] Adding is different. The laws do not help, so make the {#|same power first}. {3.2×10^5+4.5×10^4|Three point two times ten to the five, plus four point five times ten to the four}.",["w","3.2×10^5+4.5×10^4"]],
  ["[step by step, calm] Write the first one with ten to the four. {=32×10^4+4.5×10^4|Thirty two times ten to the four, plus four point five times ten to the four}.",["w","=32×10^4+4.5×10^4"]],
- ["[happy, certain] Now add, like thirty two hundreds and four and a half hundreds. {=36.5×10^4|Thirty six point five times ten to the four}, {=3.65×10^5|three point six five times ten to the five}.",["w","=36.5×10^4"],["w","=3.65×10^5","m"]]
+ ["[happy, certain] Now the powers match, so I only add the numbers in front. {=36.5×10^4|Thirty six point five times ten to the four}, {=3.65×10^5|three point six five times ten to the five}.",["w","=36.5×10^4"],["w","=3.65×10^5","m"]]
 ]},
 {"t":"Back to the phone","s":[
  ["[pleased, coming back to the question] Now {#|back to the phone}. Divide the numbers, take away the powers. {(6.4÷2.5)×10^(10-8)|Six point four divided by two point five, times ten to the ten minus eight}.",["w","(6.4÷2.5)×10^(10-8)"]],

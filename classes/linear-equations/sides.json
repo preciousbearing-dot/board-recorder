@@ -1,0 +1,31 @@
+[
+{"t":"Boxes on both sides","s":[
+ ["[bright, keeping her promise] I told you they were coming. {#|Boxes on both sides}. Four boxes and one weight here. One box and ten weights there. And it is level.", ["f", {"w": 326, "h": 232, "parts": {"scene": {"way": [[0, 0], [326, 232]]}}}]],
+ ["[clear, saying it as she writes it] {4x+1|Four x plus one}, {=x+10|equals x plus ten}.", ["w", "4x+1=x+10"]],
+ ["[plotting, then sure] The trouble is that x is sitting in two places. So lift one box from each side. Go on. It comes back level, because the boxes all weigh the same."],
+ ["[clear, saying it as she writes it] {3x+1|Three x plus one}, {=10|equals ten}. Ah, we know this one!", ["w", "3x+1=10"]],
+ ["[quick, enjoying it] One weight off both sides. Then share both by three. {x|x} {=3|is three}.", ["w", "x=3", "m"]]
+]},
+{"t":"Keep x positive","s":[
+ ["[settling in, the teacher now] Now on paper, with one piece of advice: {#|keep x positive}. {4-3x|Four minus three x}, {=2x-11|equals two x minus eleven}.", ["w", "4-3x=2x-11"]],
+ ["[thinking aloud, strategic] The right side has more x's. Two is more than minus three. So gather them there. Add three x to both sides. {4|Four} {=5x-11|equals five x minus eleven}.", ["w", "4=5x-11"]],
+ ["[quick, step by step] Add eleven to both sides. {15|Fifteen} {=5x|equals five x}. So {x|x} {=3|is three}.", ["w", "15=5x"], ["w", "x=3", "m"]],
+ ["[careful, making sure] Test each side alone. Left, {4-9=-5|four minus nine is minus five}. Right, {6-11=-5|six minus eleven is minus five}. They agree, so I am happy.", ["k", "4-9=-5"], ["k", "6-11=-5"]]
+]},
+{"t":"The minus outside","s":[
+ ["[lowering her voice, a warning] Brackets now, and one troublemaker: {#|the minus outside}. {4-2(x+1)|Four minus two, into x plus one}, {=3x-8|equals three x minus eight}.", ["w", "4-2(x+1)=3x-8"], ["i", "basic.brackets.1"]],
+ ["[slowing down, serious but kind] Many people open it like this. {4-2x+2|Four minus two x, plus two}. {|No.} The minus two multiplies the one as well.", ["w", "4-2x+2", "p"], ["x", "4-2x+2", "p"]],
+ ["[clear, saying it as she writes it] So {4-2x-2|four minus two x, minus two}, {=3x-8|equals three x minus eight}.", ["w", "4-2x-2=3x-8"]],
+ ["[quick, sure of it] Tidy the left. {2-2x|Two minus two x}, {=3x-8|equals three x minus eight}. Bring the x's to the right and the numbers to the left. {10|Ten} {=5x|equals five x}. {x|x} {=2|is two}.", ["w", "2-2x=3x-8"], ["w", "10=5x"], ["w", "x=2", "m"]]
+]},
+{"t":"Two brackets","s":[
+ ["[teasing, testing her friend] If one bracket is fine, then {#|two brackets} will not worry you. {5(2x-1)|Five into two x minus one}, {-3(x-4)|minus three into x minus four}, {=21|equals twenty one}.", ["w", "5(2x-1)-3(x-4)=21"]],
+ ["[pointing at the danger] The first one is friendly. The second has minus three outside and a minus four inside. Minus times minus, so that is plus twelve."],
+ ["[clear, saying it as she writes it] {10x-5|Ten x minus five}, {-3x+12|minus three x plus twelve}, {=21|equals twenty one}.", ["w", "10x-5-3x+12=21"]],
+ ["[quick, happy] Collect. {7x+7|Seven x plus seven}, {=21|equals twenty one}. {7x|Seven x} {=14|is fourteen}, and {x|x} {=2|is two}.", ["w", "7x+7=21"], ["w", "7x=14"], ["w", "x=2", "m"]]
+]},
+{"t":"The order of work","s":[
+ ["[landing it, proud] So this is {#|the order of work}. {brackets first|Open the brackets first}. {x on one side|Put x on one side}, the side where it stays positive. {numbers on the other|The numbers go to the other.}", ["t", "brackets first", "m"], ["t", "x on one side"], ["t", "numbers on the other"]],
+ ["[smiling, sending her on] Next time somebody puts fractions in the equation. One move, and they all disappear."]
+]}
+]

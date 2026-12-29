@@ -1,0 +1,27 @@
+[
+{"t":"The pot lid","s":[
+ ["[chatty, a small story] My aunty wants a lid for her pot. She knows the area she needs, but the shop only asks how wide. So here is {#|the pot lid}. {A|A} {=πr^2|equals pi r squared}. She needs r.", ["w", "A=πr^2"]],
+ ["[thinking aloud] What was done to r? It was squared, then multiplied by pi. Undo the last thing first. {A/π|A over pi} {=r^2|equals r squared}.", ["w", "A/π=r^2"]],
+ ["[clear, the new move] And what undoes a square? {|A square root.} {r|r} {=√(A/π)|equals the square root of A over pi}.", ["o", "r^2", "v"], ["w", "r=√(A/π)", "m"], ["i", "basic.roots.1"]],
+ ["[light, amused] Normally a square root gives plus or minus. But nobody sells a lid of minus nine centimetres. A length is positive, so we keep the plus."]
+]},
+{"t":"Alone first","s":[
+ ["[serious but kind] The rule for this whole class is two words. {#|Alone first}. {v^2|v squared}, {=u^2+2as|equals u squared, plus two a s}. We want u.", ["w", "v^2=u^2+2as"]],
+ ["[clear, step by step] Is u squared alone? No, two a s is with it. Send it over. {v^2-2as|v squared minus two a s}, {=u^2|equals u squared}.", ["w", "v^2-2as=u^2"]],
+ ["[quick, sure of it] Now it is alone, so root both sides. {u|u} {=√(v^2-2as)|equals the root of v squared minus two a s}. One long root over everything.", ["w", "u=√(v^2-2as)", "m"]]
+]},
+{"t":"Do not break the root","s":[
+ ["[suspicious, testing her friend] Why one long root? Because you must {#|not break the root}. Is the root of nine plus sixteen the same as root nine plus root sixteen?"],
+ ["[quick and light, working at the side] Together, {√(9+16)=5|the root of nine plus sixteen is five}. Broken, {3+4=7|three plus four is seven}. Five is not seven. {never break it|So never break it.}", ["w", "√(9+16)=5", "m"], ["w", "3+4=7", "p"], ["t", "never break it", "p"]]
+]},
+{"t":"The swing","s":[
+ ["[picturing it, slower] Tie a stone to a string and let it swing. The time of {#|the swing} depends on the length, l. {T|T} {=2π√(l/g)|equals two pi, root l over g}.", ["w", "T=2π√(l/g)"]],
+ ["[calm, leading her friend] We want l, and it is hiding under the root. Alone first. Two pi is multiplying the root, so divide. {T/(2π)|T over two pi}, {=√(l/g)|equals root l over g}.", ["w", "T/(2π)=√(l/g)"]],
+ ["[clear, the new move] What undoes a root? Squaring. And square the whole side, the two pi as well. {T^2/(4π^2)|T squared over four pi squared}, {=l/g|equals l over g}.", ["w", "T^2/(4π^2)=l/g"]],
+ ["[happy, certain] Last, times g. {l|l} {=(gT^2)/(4π^2)|equals g T squared, over four pi squared}. Now you can tell how long a string is with only a watch. Is that not something?", ["w", "l=(gT^2)/(4π^2)", "m"]]
+]},
+{"t":"Two undoers","s":[
+ ["[landing it, proud] So remember {#|two undoers}. {square: root it|A square is undone by a root.} {root: square it|A root is undone by a square.} But {alone first|get it alone first}, always.", ["t", "square: root it", "m"], ["t", "root: square it", "m"], ["t", "alone first", "v"]],
+ ["[smiling, sending her on] We have moved letters about for three classes. Next time we finally give them numbers."]
+]}
+]

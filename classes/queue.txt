@@ -1,2 +1,3 @@
 # The batch being recorded now: one topic a line, then its parts in their order. Finished parts are skipped by themselves.
 indices power zero neg roots frac bases equations sums hidden base pairs standard calc all
+linear-equations sides fractions words subject twice roots substitute all

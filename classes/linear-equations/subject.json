@@ -1,0 +1,29 @@
+[
+{"t":"Which letter is boss?","s":[
+ ["[mysterious, then clear] In every formula, one letter stands alone and the others work for it. So, {#|which letter is boss?} {v|v} {=u+at|equals u plus a t}. Here it is v.", ["w", "v=u+at"]],
+ ["[picturing it] This one gives the speed of a car. But suppose I already know the speeds, and what I want is the time. I need t to be the boss. That is called {making t the subject|making t the subject}.", ["t", "making t the subject", "v"]],
+ ["[convincing, a small secret] And it is not a new topic. It is the same balance. What was done to t? It was multiplied by a, then u was added. So undo the last thing first."],
+ ["[clear, saying it as she writes it] Take u from both sides. {v-u|v minus u}, {=at|equals a t}. Then divide by a. {t|t} {=(v-u)/a|equals v minus u, all over a}.", ["w", "v-u=at"], ["w", "t=(v-u)/a", "m"]]
+]},
+{"t":"All of it","s":[
+ ["[serious but kind] I said all over a. {#|All of it}. Some people write {t|t} {=v-u/a|equals v minus u over a}, and only the u is divided.", ["w", "t=v-u/a", "p"]],
+ ["[curious, testing it] How can I know who is right? Use numbers. Let u be two, a be three and t be four. Then {2+3×4=14|two plus three times four is fourteen}. That is v.", ["k", "2+3×4=14"]],
+ ["[clear, working at the side] Now go back. {(14-2)/3=4|Fourteen minus two, over three, is four}. We got our four. The other one gives thirteen and a third. {|So out it goes.}", ["k", "(14-2)/3=4", "m"], ["x", "t=v-u/a", "p"]],
+ ["[sharing how she checks] Remember this trick. {test it with numbers|Any new formula, test it with numbers} that you picked yourself. It costs you half a minute.", ["t", "test it with numbers", "v"]]
+]},
+{"t":"With a bracket","s":[
+ ["[light, moving on] Now one {#|with a bracket}. The perimeter of a rectangle. {P|P} {=2(l+w)|equals two into l plus w}. I want w.", ["w", "P=2(l+w)"]],
+ ["[thinking aloud] What was done to w last? The whole bracket was multiplied by two. So the two goes first, and we divide. {P/2|P over two} {=l+w|equals l plus w}.", ["w", "P/2=l+w"]],
+ ["[quick, sure of it] Then take away l. {w|w} {=P/2-l|equals P over two, minus l}. Do not take the two away. It was multiplying, so only dividing can undo it.", ["w", "w=P/2-l", "m"]]
+]},
+{"t":"Too hot in Kano","s":[
+ ["[playful, fanning herself] Now a formula with a job. Your cousin abroad only understands Fahrenheit, and you want to say it is {#|too hot in Kano}. {C|C} {=(5(F-32))/9|equals five into F minus thirty two, over nine}.", ["w", "C=(5(F-32))/9"]],
+ ["[organised, step by step] We want F. Peel it from the outside. It is over nine, so times nine. {9C|Nine C} {=5(F-32)|is five into F minus thirty two}.", ["w", "9C=5(F-32)"]],
+ ["[clear, saying it as she writes it] Then divide by five. {(9C)/5|Nine C over five} {=F-32|equals F minus thirty two}. And add thirty two. {F|F} {=(9C)/5+32|equals nine C over five, plus thirty two}.", ["w", "(9C)/5=F-32"], ["w", "F=(9C)/5+32", "m"]],
+ ["[delighted, testing it] Forty degrees in Kano. {(9×40)/5=72|Nine times forty, over five, is seventy two}. {72+32=104|Seventy two plus thirty two is one hundred and four}. Go and tell your cousin!", ["k", "(9×40)/5=72"], ["k", "72+32=104"]]
+]},
+{"t":"Peel it like an onion","s":[
+ ["[landing it, proud] So {#|peel it like an onion}. {last thing, first|The last thing done is the first thing undone}, and you do it to both sides. {then test|Then test it with numbers.}", ["t", "last thing, first", "m"], ["t", "then test"]],
+ ["[teasing, a warning coming] But what if the letter you want is in two places at once? Which one do you peel? That is the next class."]
+]}
+]

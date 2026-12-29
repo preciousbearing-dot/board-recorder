@@ -1,0 +1,31 @@
+[
+{"t":"Make them disappear","s":[
+ ["[showing off a trick] Watch my hands. I am going to {#|make them disappear}. {x/2|x over two}, {+x/3|plus x over three}, {=10|equals ten}.", ["w", "x/2+x/3=10"]],
+ ["[curious, leading her friend] The bottoms are two and three. What number can both of them divide? Six. So multiply by six. Everything. This one, this one, and the ten too."],
+ ["[clear, step by step] Six times x over two is {3x|three x}. Six times x over three, {+2x|plus two x}. And six tens, {=60|equals sixty}. Where are the fractions? Gone!", ["w", "3x+2x=60"], ["i", "basic.frac.1"]],
+ ["[quick, sure of it] {5x|Five x} {=60|is sixty}. {x|x} {=12|is twelve}. And {6+4=10|six plus four is ten}, so it checks.", ["w", "5x=60"], ["w", "x=12", "m"], ["k", "6+4=10"]]
+]},
+{"t":"The ten was forgotten","s":[
+ ["[telling on somebody, amused] Now the slip I see every week. {#|The ten was forgotten}. {3x+2x|Three x plus two x}, {=10|equals ten}.", ["w", "3x+2x=10", "p"]],
+ ["[serious but kind] {|No.} The left side became six times bigger, and the right side was left behind. That balance has fallen on the floor. {every term|Every term gets the six}, even the one with no fraction.", ["x", "3x+2x=10", "p"], ["t", "every term", "m"]]
+]},
+{"t":"Keep the top together","s":[
+ ["[careful, a little strict] When a top has two terms, {#|keep the top together}. {(x+1)/3|x plus one, over three}, {-(x-2)/4|minus x minus two, over four}, {=2|equals two}.", ["w", "(x+1)/3-(x-2)/4=2"]],
+ ["[thinking aloud] Three and four both go into twelve. Twelve over three is four. Twelve over four is three. And I leave each top inside a bracket."],
+ ["[clear, saying it as she writes it] {4(x+1)|Four into x plus one}, {-3(x-2)|minus three into x minus two}, {=24|equals twenty four}.", ["w", "4(x+1)-3(x-2)=24"]],
+ ["[slowing down at the danger] Now open. {4x+4|Four x plus four}, {-3x|minus three x}, and here, minus three times minus two is {+6|plus six}. {=24|Equals twenty four}.", ["w", "4x+4-3x+6=24"]],
+ ["[quick, happy] {x+10|x plus ten} {=24|is twenty four}. {x|x} {=14|is fourteen}. Without that bracket, the plus six would have been a minus, and the whole answer goes with it.", ["w", "x+10=24"], ["w", "x=14", "m"]]
+]},
+{"t":"When x is below","s":[
+ ["[surprised, looking closer] What about {#|when x is below}? {6/(x-1)|Six over x minus one}, {=2|equals two}.", ["w", "6/(x-1)=2"]],
+ ["[calm, sure of herself] Same move. The bottom is x minus one, so multiply both sides by it. {6|Six} {=2(x-1)|equals two into x minus one}.", ["w", "6=2(x-1)"]],
+ ["[quick, step by step] {6|Six} {=2x-2|equals two x minus two}. {8|Eight} {=2x|equals two x}. And {x|x} {=4|is four}.", ["w", "6=2x-2"], ["w", "8=2x"], ["w", "x=4", "m"]],
+ ["[honest, one small rule] Only make sure the bottom is not zero. Four minus one is three, so we are safe."]
+]},
+{"t":"Decimals too","s":[
+ ["[light, nearly laughing] And {#|decimals too}. {0.3x+1.2|Zero point three x, plus one point two}, {=0.5x-0.4|equals zero point five x, minus zero point four}.", ["w", "0.3x+1.2=0.5x-0.4"]],
+ ["[clear, saying it as she writes it] Multiply every term by ten, and the points are gone. {3x+12|Three x plus twelve}, {=5x-4|equals five x minus four}.", ["w", "3x+12=5x-4"]],
+ ["[quick, sure of it] Keep x positive, as always. {16|Sixteen} {=2x|equals two x}. {x|x} {=8|is eight}.", ["w", "16=2x"], ["w", "x=8", "m"]],
+ ["[warm, with a hook] You can solve almost anything now, if somebody hands you the equation. But what if they only hand you a story? That is next."]
+]}
+]

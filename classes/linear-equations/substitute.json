@@ -1,0 +1,28 @@
+[
+{"t":"Give every letter its number","s":[
+ ["[relieved, stretching] At last, numbers! A formula is only a promise until you {#|give every letter its number}. That is called {substitution|substitution}.", ["t", "substitution", "v"]],
+ ["[clear, step by step] {v|v} {=u+at|equals u plus a t}. Let u be five, a be two and t be seven. {v|v} {=5+2×7|equals five, plus two times seven}.", ["w", "v=u+at"], ["w", "v=5+2×7"]],
+ ["[quick, a gentle nudge] Careful, it is not seven times seven. Times comes before plus. {v|v} {=5+14|equals five plus fourteen}, {=19|and that is nineteen}.", ["w", "v=5+14=19", "m"], ["i", "basic.order.1"]]
+]},
+{"t":"Every number in a coat","s":[
+ ["[motherly, half joking] When a number is negative, never send it out bare. {#|Every number in a coat}, and the coat is a bracket."],
+ ["[clear, saying it as she writes it] {E|E} {=x^2-3y|equals x squared minus three y}. Let x be minus two and y be minus four.", ["w", "E=x^2-3y"]],
+ ["[clear, step by step] {E|E} {=(-2)^2|equals minus two, all squared}, {-3×(-4)|minus three times minus four}.", ["w", "E=(-2)^2-3×(-4)"]],
+ ["[quick, sure of it] Minus two times minus two is plus four. And minus three times minus four is plus twelve. {E|E} {=4+12|equals four plus twelve}, {=16|sixteen}.", ["w", "E=4+12=16", "m"], ["i", "basic.signs.3"]],
+ ["[serious but kind] Without its coat, somebody writes {-2^2=-4|minus two squared is minus four}, and gets eight instead of sixteen. One small bracket, half the answer!", ["k", "-2^2=-4", "p"]]
+]},
+{"t":"Not the boss","s":[
+ ["[curious, a new problem] What if the letter you want is {#|not the boss}? {v^2|v squared}, {=u^2+2as|equals u squared, plus two a s}. I know v is ten, u is six and a is four. I want s.", ["w", "v^2=u^2+2as"]],
+ ["[strategic, choosing] You could change the subject first. But with this many numbers, I just put them in. {10^2|Ten squared}, {=6^2+2×4×s|equals six squared, plus two times four times s}.", ["w", "10^2=6^2+2×4×s"]],
+ ["[quick, enjoying it] {100|One hundred} {=36+8s|equals thirty six plus eight s}. {64|Sixty four} {=8s|equals eight s}. {s|s} {=8|is eight}. Just an ordinary equation in the end.", ["w", "100=36+8s"], ["w", "64=8s"], ["w", "s=8", "m"]]
+]},
+{"t":"Turn it over at the end","s":[
+ ["[friendly, an old face] You remember this one, where we {#|turn it over at the end}. {1/f|One over f}, {=1/u+1/v|equals one over u, plus one over v}. Now u is twelve and f is four.", ["w", "1/f=1/u+1/v"]],
+ ["[clear, step by step] So {1/v|one over v} {=1/4-1/12|is one quarter minus one twelfth}. Three twelfths take away one twelfth is two twelfths. {1/v|One over v} {=1/6|is one sixth}.", ["w", "1/v=1/4-1/12"], ["w", "1/v=1/6"], ["i", "basic.frac.1"]],
+ ["[stopping her friend, light] And do not run away with one sixth! That is one over v. We want v. So turn it over. {v|v} {=6|is six}.", ["w", "v=6", "m"]]
+]},
+{"t":"Is it sensible?","s":[
+ ["[warm, sure of herself] Before you leave any answer, ask it one question. {#|Is it sensible?} A length of minus three? A man who is nine metres tall? Go back, and look first at the signs."],
+ ["[landing it, proud] So, {brackets round the numbers|brackets round the numbers}, {then the usual order|then the usual order}, and one last look. Next time we put this whole topic in one bag.", ["t", "brackets round the numbers", "m"], ["t", "then the usual order", "m"]]
+]}
+]

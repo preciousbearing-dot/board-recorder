@@ -1,0 +1,28 @@
+[
+{"t": "The balance", "s": [
+  ["[inviting, a small secret to share] Okay, look at {#|the balance}. Two closed boxes and three small weights on this side. Eleven weights on that side. And see, it is level.", ["f", {"w": 326, "h": 232, "parts": {"scene": {"way": [[0, 0], [326, 232]]}}}]],
+  ["[curious, thinking aloud] Each box hides the same number, and nobody will tell us what it is. So we call it x. {2x+3|Two x plus three}, {=11|equals eleven}.", ["w", "2x+3=11"]],
+  ["[playful, up to something] I want the boxes alone. So let me take three weights off this side. Only this side. Watch."],
+  ["[caught out, half laughing] Ah! You see that? It tipped. The eleven is too heavy now, so the two sides are not equal any more. I was not fair."],
+  ["[putting it right, gentle] So the other side must lose three too. Wait for it. Level again! What you do to one side, you do to the other, and it stays true."],
+  ["[clear, saying it as she writes it] So now we have {2x|two x}, {=8|equals eight}.", ["w", "2x=8"]],
+  ["[quick, enjoying it] Two boxes weigh eight. Share both sides by two. One box here, four weights there. {x|x} {=4|is four}.", ["w", "x=4", "m"]],
+  ["[excited, the reveal] Shall we open the box and see? Come on, come on. Four! It was four all along."]
+]},
+{"t": "Without the balance", "s": [
+  ["[settling in, the teacher now] That is all an equation is. Now the same thing on paper, {#|without the balance}. {3x+4|Three x plus four}, {=19|equals nineteen}.", ["w", "3x+4=19"]],
+  ["[asking, then answering herself] What happened to x? It was multiplied by three, and after that, four was added. So we undo the last thing first. Take four from both sides. {3x|Three x}, {=15|equals fifteen}.", ["w", "3x=15"]],
+  ["[sure of herself] Then divide both sides by three, and {x|x} {=5|is five}.", ["w", "x=5", "m"]],
+  ["[careful, a little strict] And please, do not just trust it. Put five back in the very first line. {3×5+4|Three times five, plus four}, {=19|is nineteen}. Good. Now I trust it.", ["k", "3×5+4=19"]]
+]},
+{"t": "The one that bites", "s": [
+  ["[teasing, a warning coming] Now this is {#|the one that bites}. {7-2x|Seven minus two x}, {=13|equals thirteen}.", ["w", "7-2x=13"]],
+  ["[calm, step by step] Seven is in the way, so take seven from both sides. {-2x|Minus two x}, {=6|equals six}.", ["w", "-2x=6"]],
+  ["[slowing down, serious but kind] Here many people write three and move on. But the number with x is minus two, sign and all. So {x|x} {=6/(-2)|is six over minus two}, {=-3|and that is minus three}.", ["w", "x=6/(-2)=-3", "p"]],
+  ["[light, amused] A box that weighs minus three? No balance can show you that one. But the rule does not mind. Same thing, both sides."]
+]},
+{"t": "What to hold", "s": [
+  ["[landing it, proud] So this is {#|what to hold}. Whatever you do to one side, {both sides, always|do it to both sides, always}. {last thing, first|Undo the last thing first}. And when you have your answer, {check in the first line|check it in the first line}.", ["t", "both sides, always", "m"], ["t", "last thing, first"], ["t", "check in the first line"]],
+  ["[warm, with a promise] Next time there will be boxes on both sides at once. Do not worry. You already know what the balance will do."]
+]}
+]

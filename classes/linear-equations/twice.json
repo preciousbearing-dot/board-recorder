@@ -1,0 +1,29 @@
+[
+{"t":"In two places at once","s":[
+ ["[puzzled, playing detective] Somebody is {#|in two places at once}. {ax+b|a x plus b}, {=cx+d|equals c x plus d}. I want x, and x is on both sides.", ["w", "ax+b=cx+d"]],
+ ["[remembering, pleased] But we have met this. Boxes on both sides! Only that the numbers are letters now. So bring the x's together. {ax-cx|a x minus c x}, {=d-b|equals d minus b}.", ["w", "ax-cx=d-b"]],
+ ["[slowing down, the key step] With numbers I would say five x minus two x is three x. With letters I cannot. So I take x out. {x(a-c)|x into a minus c}, {=d-b|equals d minus b}.", ["w", "x(a-c)=d-b", "v"], ["i", "basic.factors.1"]],
+ ["[happy, certain] Now there is only one x. Divide by the bracket. {x|x} {=(d-b)/(a-c)|equals d minus b, over a minus c}.", ["w", "x=(d-b)/(a-c)", "m"]],
+ ["[landing it] That is the whole trick. {together, then take out|Bring them together, then take it out.}", ["t", "together, then take out", "m"]]
+]},
+{"t":"Hiding in the money","s":[
+ ["[down to business] You save some money, and the bank adds interest. P is what you put in, A is what you take out. Look at P, {#|hiding in the money}. {A|A} {=P+(PRT)/100|equals P, plus P R T over one hundred}. P is there twice.", ["w", "A=P+(PRT)/100"]],
+ ["[quick, step by step] Clear the fraction first. Everything times one hundred. {100A|One hundred A} {=100P+PRT|equals one hundred P, plus P R T}.", ["w", "100A=100P+PRT"]],
+ ["[clear, saying it as she writes it] Take out P. {100A|One hundred A} {=P(100+RT)|equals P into one hundred plus R T}. And divide. {P|P} {=(100A)/(100+RT)|equals one hundred A, over one hundred plus R T}.", ["w", "100A=P(100+RT)"], ["w", "P=(100A)/(100+RT)", "m"]]
+]},
+{"t":"Under a fraction","s":[
+ ["[impressed, respectful] Now the one WAEC itself gives as an example. The letter is {#|under a fraction}. {1/f|One over f}, {=1/u+1/v|equals one over u, plus one over v}. Find v.", ["w", "1/f=1/u+1/v"]],
+ ["[calm, step by step] First, get its fraction alone. {1/v|One over v}, {=1/f-1/u|equals one over f, minus one over u}.", ["w", "1/v=1/f-1/u"]],
+ ["[stopping her friend, firm] Now stop. The hand wants to turn everything over and write {v|v} {=f-u|equals f minus u}. {|Please, no.} You may turn over one fraction. You may not turn over a sum, piece by piece.", ["w", "v=f-u", "p"], ["x", "v=f-u", "p"]],
+ ["[clear, the key step] So make the right side one fraction first. The bottom is u f. {1/v|One over v}, {=(u-f)/(uf)|equals u minus f, over u f}.", ["w", "1/v=(u-f)/(uf)"], ["i", "basic.frac.1"]],
+ ["[happy, letting it go] Now both sides are one fraction each. Turn them over. {v|v} {=(uf)/(u-f)|equals u f, over u minus f}.", ["w", "v=(uf)/(u-f)", "m"]]
+]},
+{"t":"Does it work?","s":[
+ ["[careful, making sure] So {#|does it work?} Let u be six and f be four. {(6×4)/(6-4)|Six times four, over six minus four}, {=12|is twelve}. So v is twelve.", ["w", "(6×4)/(6-4)=12"]],
+ ["[quick and light, working at the side] Put it in the first line. {1/6+1/12|One sixth plus one twelfth}, {=1/4|is one quarter}. And f was four. Yes!", ["w", "1/6+1/12=1/4", "m"]]
+]},
+{"t":"Two moves to hold","s":[
+ ["[warm, organised] So you go home with {#|two moves to hold}. {twice: take it out|If it is there twice, take it out.} {below: one fraction, turn over|If it is below, make one fraction, then turn over.}", ["t", "twice: take it out", "m"], ["t", "below: one fraction, turn over", "m"]],
+ ["[smiling, sending her on] Next, the letter hides under a square root. It thinks we will not find it."]
+]}
+]

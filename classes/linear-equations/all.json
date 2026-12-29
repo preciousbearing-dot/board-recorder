@@ -1,0 +1,26 @@
+[
+{"t":"Where did the salary go?","s":[
+ ["[dramatic, then laughing] Month end! A man spends a third of his salary on rent and a quarter on food. Fifty thousand naira is left. {#|Where did the salary go?} <laugh>"],
+ ["[clear, step by step] Name it. The salary is x. Rent, food, and what is left make the whole. {x/3+x/4|x over three, plus x over four}, {+50000|plus fifty thousand}, {=x|equals x}.", ["w", "x/3+x/4+50000=x"]],
+ ["[quick, sure of it] Times twelve, every term, and the fifty thousand too. {4x+3x|Four x plus three x}, {+600000|plus six hundred thousand}, {=12x|equals twelve x}.", ["w", "4x+3x+600000=12x"]],
+ ["[happy, certain] {600000|Six hundred thousand} {=5x|equals five x}. So {x|x} {=120000|is one hundred and twenty thousand}. Rent forty, food thirty, and fifty left. It is all there.", ["w", "600000=5x"], ["w", "x=120000", "m"]]
+]},
+{"t":"Two jobs in one","s":[
+ ["[organised, moving on] The exam likes {#|two jobs in one}: change the subject, then find it. {1/f|One over f}, {=1/u+1/v|equals one over u, plus one over v}. Find u, when f is ten and v is fifteen.", ["w", "1/f=1/u+1/v"]],
+ ["[clear, saying it as she writes it] Its fraction alone. {1/u|One over u}, {=1/f-1/v|equals one over f, minus one over v}. Then one fraction. {1/u|One over u}, {=(v-f)/(fv)|equals v minus f, over f v}.", ["w", "1/u=1/f-1/v"], ["w", "1/u=(v-f)/(fv)"]],
+ ["[quick, sure of it] Turn over. {u|u} {=(fv)/(v-f)|equals f v, over v minus f}. Now the numbers. {150/5=30|One hundred and fifty over five is thirty}. So {u=30|u is thirty}.", ["w", "u=(fv)/(v-f)"], ["k", "150/5=30"], ["w", "u=30", "m"]]
+]},
+{"t":"Which way do I go?","s":[
+ ["[warm, organised] You will open the paper and ask yourself, {#|which way do I go?} So look at what is there. {brackets: open|Brackets? Open them.} {fractions: LCM|Fractions? Multiply every term by the L C M.} {x twice: together|x in two places? Bring them together.}", ["t", "brackets: open"], ["t", "fractions: LCM"], ["t", "x twice: together"]],
+ ["[steady, one after the other] {a story: name it|A story? Name the unknown.} {a formula: last thing, first|A formula? Undo the last thing first.} {square or root: alone first|A square or a root? Get it alone first.}", ["t", "a story: name it"], ["t", "a formula: last thing, first"], ["t", "square or root: alone first"]]
+]},
+{"t":"Three marks to keep","s":[
+ ["[serious but kind] And {#|three marks to keep}, because people drop them on the floor. One. The minus outside a bracket. {-2(x+1)|Minus two into x plus one}, {=-2x-2|is minus two x, minus two}. The minus two reaches both of them.", ["w", "-2(x+1)=-2x-2", "m"]],
+ ["[slowing down, pointing] Two. The long line. {t|t} {=(v-u)/a|equals v minus u, all over a}. The line goes under the v and the u, not only the u.", ["w", "t=(v-u)/a", "m"]],
+ ["[quick, remembering] Three. The coat. {(-2)^2|Minus two, all squared}, {=4|is four}, when it wears its bracket.", ["w", "(-2)^2=4", "m"]]
+]},
+{"t":"One idea, all along","s":[
+ ["[soft, looking back] Think of how we began. Two closed boxes, three small weights, and a balance. Everything after that was {#|one idea, all along}. {both sides, always|Do it to both sides, always.}", ["t", "both sides, always", "m"]],
+ ["[proud, sending her off] And you never have to ask anybody if you are right. {check the first line|Put it back in the first line} and it will tell you itself. Now go and take the test. I am waiting here to hear about it.", ["t", "check the first line", "v"]]
+]}
+]

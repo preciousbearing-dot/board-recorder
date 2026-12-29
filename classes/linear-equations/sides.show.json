@@ -1,0 +1,58 @@
+[
+ {
+  "board": 1,
+  "live": "balance",
+  "data": {
+   "l": [
+    4,
+    1
+   ],
+   "r": [
+    1,
+    10
+   ],
+   "x": 3
+  },
+  "say": "A brass balance: four boxes marked x and one weight on the left, one box and ten weights on the right. One box leaves each side, then one weight, and it stays level.",
+  "acts": [
+   [
+    "so lift one box",
+    "take",
+    "l",
+    "x",
+    1
+   ],
+   [
+    "from each side",
+    "take",
+    "r",
+    "x",
+    1
+   ],
+   [
+    "it comes back level",
+    "hold",
+    0.8
+   ],
+   [
+    "one weight off",
+    "take",
+    "l",
+    "1",
+    1
+   ],
+   [
+    "both sides",
+    "take",
+    "r",
+    "1",
+    1
+   ],
+   [
+    "share both by three",
+    "share",
+    3
+   ]
+  ]
+ }
+]

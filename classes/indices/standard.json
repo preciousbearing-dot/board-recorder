@@ -1,7 +1,7 @@
 [
 {"t":"Half a billion seconds","s":[
  ["[curious, a surprise] If you are sixteen, how many seconds have you lived? About {#|half a billion seconds}. {504576000|Five hundred and four million, five hundred and seventy six thousand.}",["w","504576000"]],
- ["[honest, amused] Can you read that at a glance? Me, I have to count the digits in threes. <laugh> And tiny numbers are worse. One millimetre is {0.000001 km|zero point zero zero zero zero zero one kilometres}. Count those zeros, and one day you will miscount.",["w","0.000001 km"]]
+ ["[honest, amused] Can you read that at a glance? Me, I have to count the digits in threes. <laugh> And tiny numbers are worse. One millimetre is {0.000001 km|this many kilometres}. Look at all those zeros! One day you will miscount.",["w","0.000001 km"]]
 ]},
 {"t":"Powers of ten","s":[
  ["[clear, step by step] So we use the {#|powers of ten}. Every step up multiplies by ten. {10^3=1000|Ten cubed, one thousand}. Every step down divides by ten. {10^(-3)=0.001|Ten to the minus three, zero point zero zero one}.",["w","10^3=1000"],["w","10^(-3)=0.001"]],

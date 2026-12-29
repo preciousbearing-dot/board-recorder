@@ -1,7 +1,7 @@
 [
 {"t":"The paper again","s":[
  ["[warm, remembering the first day] Bestie, remember {#|the paper again}? We folded it, and it doubled every time. Now the real question. How many folds make the pile one hundred kilometres tall?"],
- ["[strategic, step by step] The sheet is nought point one millimetres. After n folds, {0.1×2^n|nought point one times two to the n}. {100 km = 10^8 mm|And one hundred kilometres is ten to the eight millimetres.}",["w","0.1×2^n"],["t","100 km = 10^8 mm"]],
+ ["[strategic, step by step] The sheet is nought point one millimetres. After n folds, {0.1×2^n|nought point one times two to the n}. {100 km=10^8 mm|And one hundred kilometres is ten to the eight millimetres.}",["w","0.1×2^n"],["w","100 km=10^8 mm"]],
  ["[clever, sharing a key] Here is the key. {2^10=1024|Two to the ten is one thousand and twenty four}, just over a thousand. So {2^30=(2^10)^3|two to the thirty is two to the ten, all cubed}.",["k","2^10=1024"],["w","2^30=(2^10)^3"]],
  ["[amazed, letting it land] So after thirty folds the pile is about {≈1.07×10^8 mm|one point zero seven times ten to the eight millimetres}. One hundred and seven kilometres! From a sheet of paper. <laugh>",["w","≈1.07×10^8 mm","m"]]
 ]},
@@ -20,7 +20,7 @@
  ["[clear, counting them off] {unknown in the power: one base|The unknown in the power? One base on both sides.} {a hidden square: call it y|One power the square of another? Call it y.}",["t","unknown in the power: one base"],["t","a hidden square: call it y"]]
 ]},
 {"t":"Where marks go missing","s":[
- ["[honest, looking out for her friend] Let me tell you {#|where marks go missing}. {2^(−3) is not −8|Two to the minus three is not minus eight.} {−3^2 = −9|Minus three squared, with no bracket, is minus nine.}",["t","2^(−3) is not −8","p"],["t","−3^2 = −9","p"]],
+ ["[honest, looking out for her friend] Let me tell you {#|where marks go missing}. {2^(-3)≠-8|Two to the minus three is not minus eight.} {-3^2=-9|Minus three squared, with no bracket, is minus nine.}",["w","2^(-3)≠-8","p"],["w","-3^2=-9","p"]],
  ["[serious but kind] {the bracket: every factor|The number inside the bracket gets the power too.} And never compare indices until the bases are the same.",["t","the bracket: every factor","p"]]
 ]},
 {"t":"What you can do now","s":[

@@ -2,7 +2,7 @@
 {"t":"Boxes on both sides","s":[
  ["[bright, keeping her promise] I told you they were coming. {#|Boxes on both sides}. Four boxes and one weight here. One box and ten weights there. And it is level.", ["f", {"w": 326, "h": 232, "parts": {"scene": {"way": [[0, 0], [326, 232]]}}}]],
  ["[clear, saying it as she writes it] {4x+1|Four x plus one}, {=x+10|equals x plus ten}.", ["w", "4x+1=x+10"]],
- ["[plotting, then sure] The trouble is that x is sitting in two places. So lift one box from each side. Go on. It comes back level, because the boxes all weigh the same."],
+ ["[plotting, then sure] The trouble is that x is sitting in two places. So lift one box from each side. Go on. It comes back level, because every box weighs the same."],
  ["[clear, saying it as she writes it] {3x+1|Three x plus one}, {=10|equals ten}. Ah, we know this one!", ["w", "3x+1=10"]],
  ["[quick, enjoying it] One weight off both sides. Then share both by three. {x|x} {=3|is three}.", ["w", "x=3", "m"]]
 ]},

@@ -1,0 +1,14 @@
+{
+ "sign": "1ujn4aj",
+ "bytes": 565188,
+ "secs": 146,
+ "heard": 0.997,
+ "marks": 22,
+ "late": 0.66,
+ "fix": [
+  "board 3: the pen is 0.7 s behind \"three\" at 66 s"
+ ],
+ "look": [
+  "76 s: \"seven five three times ten to the eight\" was heard as \"seven five three times one zero to the eight\""
+ ]
+}

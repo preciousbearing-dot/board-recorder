@@ -1,0 +1,14 @@
+{
+ "sign": "162k4n9",
+ "bytes": 591516,
+ "secs": 155,
+ "heard": 0.973,
+ "marks": 30,
+ "late": 0,
+ "fix": [],
+ "look": [
+  "37 s: \"one point zero seven times ten to the\" was heard as \"one point zero seven x ten to the\"",
+  "54 s: \"the root is easy sixteen times ten to\" was heard as \"the root is easy one six times ten to\"",
+  "board 4: the pen is 0.5 s before \"the\" at 107 s"
+ ]
+}

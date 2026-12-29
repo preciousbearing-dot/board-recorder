@@ -24,3 +24,46 @@ base: 125 s, 99.1% of the words heard, the pen at most 0.24 s behind: PASSED
 pairs: 118 s, 4 waits together 1.9 s, the longest 1.16; laughs heard 1; 440 KB
 pairs: 118 s, 100.0% of the words heard, the pen at most 0.00 s behind: PASSED
 == ended with 0
+== standard calc all
+standard: {'secs': 168, 'words': 361, 'boards': 4, 'tied': 40, 'lines': 16, 'laughs': 1}
+   LOOK  board 3: "0.00042=4.2×10^4" does not follow from "=3.5×10^(-7)" (The two sides of this line are not equal.). Right only when it begins something new or is a slip shown on purpose
+calc: {'secs': 163, 'words': 345, 'boards': 5, 'tied': 57, 'lines': 19, 'laughs': 0}
+   LOOK  board 3 step 2: "divided by two point one times ten to the" was said a moment ago (board 3 step 1). Say it once, unless it must be heard twice
+   LOOK  board 4 step 2: "plus four point five times ten to the four" was said a moment ago (board 4 step 1). Say it once, unless it must be heard twice
+all: {'secs': 181, 'words': 374, 'boards': 6, 'tied': 50, 'lines': 24, 'laughs': 1}
+base+pairs+standard: 1 of 40 sentences must be said again
+   not heard: zero  |  Can you read that at a glance? Me, I have to count the digits in threes. <laugh> And tiny 
+calc+all 268 s of speech in 42 s, tokens 6698
+calc+all: 3 of 30 sentences must be said again
+   not heard: times  |  But fifteen is too big for standard form. Ten times smaller, power one bigger. One point f
+   not heard: times  |  Now add, like thirty two hundreds and four and a half hundreds. Thirty six point five time
+   not heard: sixteen  |  Write the decimal so the root is easy. Sixteen times ten to the minus four, all to the thr
+fix9068067a 40 s of speech in 12 s, tokens 1010
+said again: 4 sentences, 2 still not right
+   not heard: zero  |  Can you read that at a glance? Me, I have to count the digits in threes. <laugh> And tiny 
+   not heard: thirty  |  Now add, like thirty two hundreds and four and a half hundreds. Thirty six point five time
+fix86054560b 31 s of speech in 9 s, tokens 769
+said again: 2 sentences, 1 still not right
+   not heard: thirty  |  Now add, like thirty two hundreds and four and a half hundreds. Thirty six point five time
+fix93816525c 12 s of speech in 5 s, tokens 291
+said again: 1 sentences, 1 still not right
+   not heard: thirty  |  Now add, like thirty two hundreds and four and a half hundreds. Thirty six point five time
+standard: 140 s, 5 waits together 3.5 s, the longest 1.20; laughs heard 1; 528 KB
+standard: 140 s, 99.2% of the words heard, the pen at most 0.00 s behind: NOT YET
+   FIX   83 s: "small one zero point zero zero zero zero zero" was heard as "small one zero point zero zero zero"
+   LOOK  76 s: "seven five three times ten to the eight" was heard as "seven five three times one zero to the eight"
+   LOOK  board 3: the pen is 0.7 s before "three" at 66 s
+   LOOK  board 3: the pen is 0.7 s before "zero" at 97 s
+calc: a sentence was wrong three times. Say it in other words, then record again
+all: 155 s, 10 waits together 8.1 s, the longest 2.27; laughs heard 1; 577 KB
+all: 155 s, 97.3% of the words heard, the pen at most 0.00 s behind: PASSED
+   LOOK  37 s: "one point zero seven times ten to the" was heard as "one point zero seven x ten to the"
+   LOOK  54 s: "the root is easy sixteen times ten to" was heard as "the root is easy one six times ten to"
+   LOOK  board 4: the pen is 0.5 s before "the" at 107 s
+fix36751422d 19 s of speech in 6 s, tokens 472
+said again: 1 sentences, 0 still not right
+standard: 146 s, 5 waits together 3.5 s, the longest 1.20; laughs heard 1; 551 KB
+standard: 146 s, 99.7% of the words heard, the pen at most 0.66 s behind: NOT YET
+   FIX   board 3: the pen is 0.7 s behind "three" at 66 s
+   LOOK  76 s: "seven five three times ten to the eight" was heard as "seven five three times one zero to the eight"
+== ended with 1

@@ -1,0 +1,21 @@
+== standard calc
+standard: {'secs': 169, 'words': 364, 'boards': 4, 'tied': 40, 'lines': 16, 'laughs': 1}
+   LOOK  board 3: "0.00042=4.2×10^4" does not follow from "=3.5×10^(-7)" (The two sides of this line are not equal.). Right only when it begins something new or is a slip shown on purpose
+calc: {'secs': 163, 'words': 345, 'boards': 5, 'tied': 57, 'lines': 19, 'laughs': 0}
+   LOOK  board 3 step 2: "divided by two point one times ten to the" was said a moment ago (board 3 step 1). Say it once, unless it must be heard twice
+   LOOK  board 4 step 2: "plus four point five times ten to the four" was said a moment ago (board 4 step 1). Say it once, unless it must be heard twice
+standard+calc 252 s of speech in 40 s, tokens 6309
+standard+calc: 2 of 26 sentences must be said again
+   not heard: zero  |  Can you read that at a glance? Me, I have to count the digits in threes. <laugh> And tiny 
+   not heard: far it  |  So count the jumps. Three hundred and seventy five million, three hundred thousand. Put th
+fix95527579a 27 s of speech in 9 s, tokens 665
+said again: 2 sentences, 1 still not right
+   not heard: zero  |  Can you read that at a glance? Me, I have to count the digits in threes. <laugh> And tiny 
+said again: 1 sentences, 1 still not right
+   not heard: zero  |  Can you read that at a glance? Me, I have to count the digits in threes. <laugh> And tiny 
+said again: 1 sentences, 1 still not right
+   not heard: zero  |  Can you read that at a glance? Me, I have to count the digits in threes. <laugh> And tiny 
+standard: a sentence was wrong three times. Say it in other words, then record again
+calc: 122 s, 5 waits together 3.6 s, the longest 1.49; laughs heard 0; 461 KB
+calc: 122 s, 100.0% of the words heard, the pen at most 0.00 s behind: PASSED
+== ended with 1

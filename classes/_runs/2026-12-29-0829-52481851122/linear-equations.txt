@@ -1,0 +1,26 @@
+== sides fractions words
+sides: {'secs': 185, 'words': 378, 'boards': 5, 'tied': 40, 'lines': 23, 'laughs': 0}
+   LOOK  true for some values only, so each must be an equation and never a law or a simplification: 4x+1=x+10   4-3x=2x-11   4=5x-11   15=5x   4-2(x+1)=3x-8   4-2x-2=3x-8   2-2x=3x-8   10=5x
+fractions: {'secs': 191, 'words': 390, 'boards': 5, 'tied': 38, 'lines': 21, 'laughs': 0}
+   LOOK  true for some values only, so each must be an equation and never a law or a simplification: 6=2(x-1)   6=2x-2   8=2x   0.3x+1.2=0.5x-0.4   3x+12=5x-4   16=2x
+words: {'secs': 208, 'words': 430, 'boards': 5, 'tied': 32, 'lines': 21, 'laughs': 0}
+   LOOK  board 5: "x-7=12" does not follow from "7-x=12" (This line does not follow from the line above.). Right only when it begins something new or is a slip shown on purpose
+   LOOK  true for some values only, so each must be an equation and never a law or a simplification: 4x+5=3(x+5)   4x+5=3x+15
+## sides (not recorded: times are guessed)
+board 1: i told you they were coming boxes on both sides four boxes and one weight here one box and ten weights there and it is level four x plus one equals x plus ten the trouble is that x is sitting in two places so « 1 box taken off the left; 3x + 1 against x + 10 stands on it; it tips down on the right » lift one box « 1 box taken off the right; 3x + 1 = 10 stands on it; it comes back level » from each side go on (silent 0.8 s) it comes back level because the boxes all weigh the same three x plus one equals ten ah we know this one one « 1 one taken off the left; 3x against 10 stands on it; it tips down on the right » weight off « 1 one taken off the right; 3x = 9 stands on it; it comes back level » both sides then share « both sides are shared by 3; x = 3 stands on it; it stays level » both by three x is three
+
+sides+fractions+words 465 s of speech in 56 s, tokens 11622
+sides+fractions+words: 5 of 56 sentences must be said again
+   not heard: all weigh  |  The trouble is that x is sitting in two places. So lift one box from each side. Go on. It 
+   not heard: eight  |  Keep x positive, as always. Sixteen equals two x. x is eight.
+   not heard: eighteen  |  Ada has eighteen hundred naira more than Bola. Together they have nine thousand. How much 
+   not heard: eighteen eighteen  |  Bola has less, so I name Bola's money. Bola has x. And Ada has that and eighteen hundred m
+   not heard: eighteen  |  Now, what is equal? Together, nine thousand. x, plus x plus eighteen hundred, equals nine 
+fix19861653a 46 s of speech in 14 s, tokens 1158
+said again: 5 sentences, 4 still not right
+   not heard: all weigh  |  The trouble is that x is sitting in two places. So lift one box from each side. Go on. It 
+   not heard: eighteen  |  Ada has eighteen hundred naira more than Bola. Together they have nine thousand. How much 
+   not heard: eighteen eighteen  |  Bola has less, so I name Bola's money. Bola has x. And Ada has that and eighteen hundred m
+   not heard: eighteen  |  Now, what is equal? Together, nine thousand. x, plus x plus eighteen hundred, equals nine 
+The voice said no: 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 23h24m5s or upgrade your tier at https://aistudio.google.com/rate-limit.","code":"too_many_requests"}}
+== ended with 3

@@ -1,0 +1,29 @@
+[
+{"t":"When will it double?","s":[
+ ["[storytelling, leaning in] Mrs Okafor puts some money into a savings plan. Every year it grows by one tenth, so every year it is multiplied by one point one. And she asks you one thing. {#|When will it double?}"],
+ ["[thinking aloud] One year, times one point one. Two years, times one point one again. After n years, we need {1.1^n|one point one to the n} {=2|to be two}.", ["w", "1.1^n=2"]],
+ ["[honest, a little stuck] In Indices, we would write both sides with one base. But two is no power of one point one that anybody knows. The door is locked. This topic is the key, and in the last class, we will go back and answer her."]
+]},
+{"t":"Ask for the power","s":[
+ ["[light, starting easy] Today, we {#|ask for the power}. Begin with something you know. {2^5|Two to the five} {=32|is thirty two}. There, I gave you the power, and you gave me the number. Now we turn it round.", ["w", "2^5=32"]],
+ ["[playful, asking] To what power must I raise two, to get thirty two? Five! And that five has a second name. {logarithm|A logarithm}.", ["t", "logarithm", "v"]],
+ ["[clear, saying it as she writes it] We write it like this. {log_2(32)|Log to the base two of thirty two} {=5|is five}. The small two sits low, because it is the base.", ["w", "log_2(32)=5", "m"]],
+ ["[warm, making it small] So a logarithm is not a strange new thing. It is an index. The same five, seen from the other side."]
+]},
+{"t":"One fact, two ways","s":[
+ ["[steady, this is the heart of it] So here is {#|one fact, two ways}. First, the way you know. {a^k|a to the k} {=y|is y}. And {log_a(y)|log to the base a of y} {=k|is k}. Each one says exactly what the other says.", ["w", "a^k=y"], ["w", "log_a(y)=k"]],
+ ["[pointing it out] Watch where everybody goes. The base stays the base. And the log? {|The log is the index.}", ["o", "k", "v", "a^k=y"]],
+ ["[testing her friend] Your turn. {5^3|Five cubed} {=125|is one hundred and twenty five}. Say it in log form, before I write it. {log_5(125)|Log to the base five of one hundred and twenty five} {=3|is three}.", ["w", "5^3=125"], ["w", "log_5(125)=3", "m"]]
+]},
+{"t":"Who is the base?","s":[
+ ["[teasing, spotting trouble] Always ask, {#|who is the base?} Somebody reads {log_3(9)=2|log to the base three of nine is two}, and turns it round like this. {2^3=9|Two cubed is nine}. Hmm.", ["w", "log_3(9)=2"], ["w", "2^3=9", "p"]],
+ ["[laughing kindly] Two cubed is eight! <laugh> {|So that one goes.} They raised the wrong person.", ["x", "2^3=9", "p"]],
+ ["[clear, putting it right] The base is the small one, sitting low. Three. {3^2|Three squared} {=9|is nine}. Now it is true.", ["w", "3^2=9", "m"]]
+]},
+{"t":"No log of zero","s":[
+ ["[curious, a new question] Does every number have a log? No. There is {#|no log of zero}, and none of a negative number. Raise a positive base to any power you like. What comes out is always positive."],
+ ["[light, clearing it up] But the log itself may be negative. And when no base is written, it is ten. {log(100)=2|Log one hundred is two}. {log(0.01)=-2|Log of nought point nought one is minus two}.", ["w", "log(100)=2"], ["w", "log(0.01)=-2"]],
+ ["[landing it, proud] So when a log stands in front of you, ask it one question. {what power of the base?|What power of the base gives this number?}", ["t", "what power of the base?", "m"]],
+ ["[teasing, a riddle to take home] Next class I will ask you for log to the base eight of four. Four is smaller than eight. Think about it."]
+]}
+]

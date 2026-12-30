@@ -1,0 +1,28 @@
+[
+{"t":"The missing key","s":[
+ ["[holding up a calculator] Take your calculator, and find me the key for log base two. Go on. I will wait. ... You found log, for base ten. But base two is {#|the missing key}. So how do we get {log_2(10)|log base two of ten}?", ["w", "log_2(10)"]],
+ ["[calm, the old habit] Call it y. {2^y=10|Two to the y is ten}. Now take the log, base ten, of both sides. The power comes down. {ylog(2)=log(10)|y log two is log ten}.", ["w", "2^y=10"], ["w", "ylog(2)=log(10)"]],
+ ["[clear, finishing] Divide by log two. {y=(log(10))/(log(2))|y is log ten over log two}. One over nought point three nought one. {≈3.32|About three point three two}.", ["w", "y=(log(10))/(log(2))"], ["w", "≈3.32", "m"]],
+ ["[checking] Two cubed is eight, and two to the four is sixteen. Ten sits between them, nearer to eight. It fits."]
+]},
+{"t":"Number on top","s":[
+ ["[steady, this one matters] So here is the rule. {#|Number on top}, base below. {log_a(b)|Log base a of b} {=(log(b))/(log(a))|is log b over log a}. The base was sitting low already, so it stays low.", ["w", "log_a(b)=(log(b))/(log(a))", "v"]],
+ ["[a clever extra] And the new base need not be ten. Choose the one that makes life sweet. {log_8(32)|Log base eight of thirty two}. Both are powers of two, so take base two.", ["w", "log_8(32)"]],
+ ["[quick, working] {=(log_2(32))/(log_2(8))|Log base two of thirty two, over log base two of eight}. {=5/3|Five over three}. No calculator at all.", ["w", "=(log_2(32))/(log_2(8))"], ["w", "=5/3", "m"]]
+]},
+{"t":"The middle one vanishes","s":[
+ ["[like a magician] Now watch, because {#|the middle one vanishes}. Keep your eye on the three. {log_2(3)×log_3(8)|Log base two of three, times log base three of eight}. Change them both.", ["w", "log_2(3)×log_3(8)"]],
+ ["[clear, saying it as she writes it] {=(log(3))/(log(2))|Log three over log two}, {×(log(8))/(log(3))|times log eight over log three}. Log three on top, log three below. Gone! {=(log(8))/(log(2))|Log eight over log two}.", ["w", "=(log(3))/(log(2))×(log(8))/(log(3))"], ["w", "=(log(8))/(log(2))"]],
+ ["[landing it] And that is log base two of eight. {=3|Three}.", ["w", "=3", "m"]]
+]},
+{"t":"Swap, and turn over","s":[
+ ["[light, a small one] A little present, called {#|swap, and turn over}. You know the first one already. {log_2(8)=3|Log base two of eight is three}. {log_8(2)=1/3|Log base eight of two is one over three}. Number and base change places, and the answer turns upside down.", ["w", "log_2(8)=3"], ["w", "log_8(2)=1/3", "m"]],
+ ["[pleased, it makes sense] Of course. Eight is two cubed. So two is the cube root of eight."]
+]},
+{"t":"Two bases, one equation","s":[
+ ["[organised] Last one. {#|Two bases, one equation.} Look carefully at the bases. {log_2(x)+log_4(x)=6|Log base two of x, plus log base four of x, is six}. Our laws want one base. So change the four.", ["w", "log_2(x)+log_4(x)=6"]],
+ ["[working at the side] {log_4(x)=(log_2(x))/2|Log base four of x is log base two of x, over two}, because log base two of four is two. So we have one of them, and a half of them.", ["k", "log_4(x)=(log_2(x))/2"]],
+ ["[clear, finishing] {3/2×log_2(x)=6|Three over two, times log base two of x, is six}. {log_2(x)=4|Log base two of x is four}. And {x=16|x is sixteen}.", ["w", "3/2×log_2(x)=6"], ["w", "log_2(x)=4"], ["w", "x=16", "m"]],
+ ["[warm, a hook] Four and two make six. It is true. So no base can lock you out now. Next, we go back to a question that Indices could not answer."]
+]}
+]

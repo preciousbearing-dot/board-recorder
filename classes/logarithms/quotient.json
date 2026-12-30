@@ -1,0 +1,28 @@
+[
+{"t":"Fifty and five","s":[
+ ["[picking up the question] Did you guess? Then take {#|fifty and five}, and tell me this. {log(50)|Log fifty}, {-log(5)|minus log five}. No tables. No calculator.", ["w", "log(50)-log(5)"]],
+ ["[enjoying it] If times turned into plus, then divide turns into minus. So it is {=log(50/5)|log of fifty over five}. {=log(10)|Log ten}. {=1|One}.", ["w", "=log(50/5)"], ["w", "=log(10)"], ["w", "=1", "m"]],
+ ["[amazed all over again] Two endless decimals, and between them, exactly one. Not nearly one. One."]
+]},
+{"t":"Why minus?","s":[
+ ["[honest] But please, do not take my word for it. {#|Why minus?} Same start as before. {x=a^m|x is a to the m}, {y=a^n|y is a to the n}.", ["w", "x=a^m"], ["w", "y=a^n"]],
+ ["[clear, saying it as she writes it] This time, divide. {x/y|x over y} {=a^(m-n)|is a to the m minus n}. Dividing takes the powers away.", ["w", "x/y=a^(m-n)"]],
+ ["[steady, this one matters] So {log_a(x/y)|log base a of x over y} {=log_a(x)|is log base a of x}, {-log_a(y)|minus log base a of y}. The top first, then take away the bottom.", ["w", "log_a(x/y)=log_a(x)-log_a(y)", "m"]]
+]},
+{"t":"One over something","s":[
+ ["[curious, looking back] Remember that a number below one has a negative log? Now you can see why. Take {#|one over something}. That is always below one. {log_5(1/25)|Log base five of one over twenty five}.", ["w", "log_5(1/25)"]],
+ ["[clear, step by step] The top take away the bottom. {=log_5(1)-log_5(25)|Log base five of one, minus log base five of twenty five}. Log of one is nought, always. {=0-2|Nought minus two}. {=-2|Minus two}.", ["w", "=log_5(1)-log_5(25)"], ["w", "=0-2"], ["w", "=-2", "m"]],
+ ["[pleased, it fits] It starts from nought and something is taken away. How could it be positive?"]
+]},
+{"t":"Work from the left","s":[
+ ["[organised] When there are three of them, {#|work from the left}. Like you read a sentence. {log(15)|Log fifteen}, {-log(3)|minus log three}, {+log(4)|plus log four}.", ["w", "log(15)-log(3)+log(4)"]],
+ ["[clear, working] Fifteen over three is five. {=log(5)+log(4)|Log five plus log four}. Then five times four. {=log(20)|Log twenty}.", ["w", "=log(5)+log(4)"], ["w", "=log(20)", "m"]],
+ ["[a gentle warning] The minus belongs to log three, and to nobody else. If you join three and four first, you divide by the four as well, and the answer is wrong."]
+]},
+{"t":"Over is not minus","s":[
+ ["[mischievous, a trap] Careful now, because {#|over is not minus}. Here is what I mean. {(log(100))/(log(10))|Log one hundred over log ten}. Somebody is in a hurry. {=log(10)|Log ten}, they say.", ["w", "(log(100))/(log(10))"], ["w", "=log(10)", "p"]],
+ ["[calm, checking] Work it out plainly. The top is two. The bottom is one. {=2/1|Two over one}. That is two, and log ten is only one. {|So this goes.}", ["w", "=2/1"], ["x", "=log(10)", "p"]],
+ ["[serious but kind] The law is for one log taken away from another. A log over a log is a different animal, and it has a class of its own."],
+ ["[landing it, with a hook] So keep it short. {minus outside, divide inside|Minus outside, divide inside.} And next time, I will bet you a plate of jollof rice. Come hungry.", ["t", "minus outside, divide inside", "m"]]
+]}
+]

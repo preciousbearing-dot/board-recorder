@@ -1,0 +1,28 @@
+[
+{"t":"Not a neat power","s":[
+ ["[remembering, a small challenge] Eight is a neat power of two. But five is {#|not a neat power}. In Indices I gave you {2^x=8|two to the x is eight}, and you laughed at me. Three! All right. Now try {2^x=5|two to the x is five}.", ["w", "2^x=8"], ["w", "2^x=5"]],
+ ["[guessing sensibly] Two squared is four. Two cubed is eight. So x is two point something. And that something is what logs are for."],
+ ["[clear, saying it as she writes it] Take logs of both sides, and the power comes down. {xlog(2)=log(5)|x log two is log five}. {x=(log(5))/(log(2))|x is log five over log two}.", ["w", "xlog(2)=log(5)"], ["w", "x=(log(5))/(log(2))"]],
+ ["[satisfied] Nought point six nine nine, over nought point three nought one. {x≈2.32|x is about two point three two}. Two point something, as we said.", ["w", "x≈2.32", "m"]]
+]},
+{"t":"The whole power","s":[
+ ["[careful] Now {#|the whole power} must come down, not half of it. {3^(x+1)=20|Three to the x plus one is twenty}. So put a bracket. {(x+1)log(3)=log(20)|x plus one, in a bracket, times log three, is log twenty}.", ["w", "3^(x+1)=20"], ["w", "(x+1)log(3)=log(20)"]],
+ ["[working, steady] Divide. {x+1=(log(20))/(log(3))|x plus one is log twenty over log three}. The calculator says two point seven three. {x+1≈2.73|x plus one is about two point seven three}. Take away one. {x≈1.73|x is about one point seven three}.", ["w", "x+1=(log(20))/(log(3))"], ["w", "x+1≈2.73"], ["w", "x≈1.73", "m"]]
+]},
+{"t":"A town that grows","s":[
+ ["[storytelling] Here is {#|a town that grows}. Fifty thousand people today, and three percent more every year. When will it pass eighty thousand? Three percent more means times one point nought three."],
+ ["[clear, setting it up] After n years, fifty thousand times one point nought three to the n. Divide by the fifty thousand first. {1.03^n=1.6|One point nought three to the n is one point six}.", ["w", "1.03^n=1.6"]],
+ ["[brisk] Logs. {n=(log(1.6))/(log(1.03))|n is log of one point six, over log of one point nought three}. That is {≈15.9|about fifteen point nine}.", ["w", "n=(log(1.6))/(log(1.03))"], ["w", "≈15.9"]],
+ ["[thinking about people, not numbers] So is it fifteen years? After fifteen years, the town is still short. It passes during the next one. {16 years|Sixteen years}. When something must be reached, go up.", ["t", "16 years", "m"]]
+]},
+{"t":"A car that shrinks","s":[
+ ["[a rueful smile] Money in the bank grows. {#|A car that shrinks} in value is the other story. It loses fifteen percent a year, so every year leaves {0.85|nought point eight five} of it. When is only a quarter left?", ["w", "0.85", "v"]],
+ ["[clear, step by step] {0.85^n=0.25|Nought point eight five to the n is nought point two five}. {n=(log(0.25))/(log(0.85))|n is log of nought point two five, over log of nought point eight five}.", ["w", "0.85^n=0.25"], ["w", "n=(log(0.25))/(log(0.85))"]],
+ ["[calming a worry] Both of these logs are negative, because both numbers are below one. Do not panic. Minus over minus is plus. {≈8.53|About eight point five three}. So, in the ninth year.", ["w", "≈8.53", "m"]]
+]},
+{"t":"Logs, then divide","s":[
+ ["[serious but kind] It is always {#|logs, then divide}. In that order, please. {1.03^n=1.6|One point nought three to the n is one point six}. {n=1.6/1.03|So n is one point six over one point nought three}? Dividing undoes times. It does not undo a power. {|Cross it out.}", ["w", "1.03^n=1.6"], ["w", "n=1.6/1.03", "p"], ["x", "n=1.6/1.03", "p"]],
+ ["[landing it] {logs of both sides|Logs of both sides}. {the power comes down|The power comes down}. {divide|Then divide.}", ["t", "logs of both sides"], ["t", "the power comes down"], ["t", "divide", "m"]],
+ ["[curious, a hook] But who worked out all these logs, before there were calculators? Next class, I will open the old book with you."]
+]}
+]

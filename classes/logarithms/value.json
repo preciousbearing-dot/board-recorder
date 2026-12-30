@@ -1,0 +1,29 @@
+[
+{"t":"Count the doublings","s":[
+ ["[playful, starting a game] Let us play. I say, log to the base two of one thousand and twenty four. And you {#|count the doublings} on your fingers. Two, four, eight, sixteen, thirty two, sixty four."],
+ ["[quick, building up] One hundred and twenty eight, two hundred and fifty six, five hundred and twelve, one thousand and twenty four. Ten doublings! {log_2(1024)|Log base two of one thousand and twenty four} {=10|is ten}.", ["w", "log_2(1024)=10"]],
+ ["[slowing down, the riddle returns] Lovely. Now the one I left you with. Log base eight of four. You cannot count your way there, because the first step already jumps past it. So we need a method."]
+]},
+{"t":"Call it x","s":[
+ ["[calm, sharing a habit] When you do not know a thing, give it a name. {#|Call it x.} {log_8(4)|Log base eight of four} {=x|is x}.", ["w", "log_8(4)=x"]],
+ ["[clear, saying it as she writes it] Now in index form. {8^x|Eight to the x} {=4|is four}. And you know this one! The unknown is in the power, as in Indices.", ["w", "8^x=4"]],
+ ["[organised, step by step] Eight and four are both powers of two. {2^(3x)|Two to the three x} {=2^2|equals two squared}. Same base, so {3x=2|three x is two}.", ["w", "2^(3x)=2^2"], ["w", "3x=2"]],
+ ["[pleased, testing it] {x=2/3|x is two thirds}. Is it true? The cube root of eight is two. Two squared is four. Yes, it is true.", ["w", "x=2/3", "m"]]
+]},
+{"t":"Smaller than one","s":[
+ ["[curious] What if the number is {#|smaller than one}? Let us try one. {log_2(1/16)|Log base two of one over sixteen}. Same habit. {=x|Call it x}.", ["w", "log_2(1/16)=x"]],
+ ["[clear, working] {2^x|Two to the x} {=1/16|is one over sixteen}. Sixteen is two to the four. So one over it is {2^x=2^(-4)|two to the minus four}.", ["w", "2^x=1/16"], ["w", "2^x=2^(-4)"]],
+ ["[landing it] {x=-4|x is minus four}. See, the number was not negative. Only its log is.", ["w", "x=-4", "m"]],
+ ["[painting the picture] Keep this feeling. With a base bigger than one, a number above one has a positive log. A number below one has a negative log. And one itself?"]
+]},
+{"t":"These are free","s":[
+ ["[delighted, giving a gift] {#|These are free.} {log_a(1)|Log base a of one} {=0|is nought}, whatever the base is, because a to the nought is one.", ["w", "log_a(1)=0"]],
+ ["[steady, one more] {log_a(a)|Log base a of a} {=1|is one}, because a to the one is a. And {log_a(a^n)|log base a of a to the n} {=n|is n}. The question answers itself.", ["w", "log_a(a)=1"], ["w", "log_a(a^n)=n"]],
+ ["[mischievous, a scary one] Now, this one frightens people. {7^(log_7(5))|Seven, to the power log base seven of five}. Read it slowly. That log is the power of seven that gives five. And here is seven, raised to it. So it {=5|is five}!", ["w", "7^(log_7(5))=5", "m"]]
+]},
+{"t":"Not a division","s":[
+ ["[serious but kind] One warning before you go. A log is {#|not a division}. {log_8(4)=4/8|Log base eight of four is four over eight}? {|No, please.} We found two thirds, and we tested it.", ["w", "log_8(4)=4/8", "p"], ["x", "log_8(4)=4/8", "p"]],
+ ["[landing it, sure] So, {call it x|call it x}. {write it in index form|Write it in index form}. {solve for the power|Then solve for the power.}", ["t", "call it x"], ["t", "write it in index form"], ["t", "solve for the power", "m"]],
+ ["[teasing, a hook] Next class, I will multiply two numbers without multiplying. Come and catch me."]
+]}
+]

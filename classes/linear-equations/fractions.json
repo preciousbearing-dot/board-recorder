@@ -6,7 +6,7 @@
  ["[quick, sure of it] {5x|Five x} {=60|is sixty}. {x|x} {=12|is twelve}. And {6+4=10|six plus four is ten}, so it checks.", ["w", "5x=60"], ["w", "x=12", "m"], ["k", "6+4=10"]]
 ]},
 {"t":"The ten was forgotten","s":[
- ["[telling on somebody, amused] Now the slip I see every week. {#|The ten was forgotten}. {3x+2x|Three x plus two x}, {=10|equals ten}.", ["w", "3x+2x=10", "p"]],
+ ["[telling on somebody, amused] Now the slip I see every week. {#|The ten was forgotten}. Look at what they write next. {3x+2x|Three x plus two x}, {=10|equals ten}.", ["w", "3x+2x=10", "p"]],
  ["[serious but kind] {|No.} The left side became six times bigger, and the right side was left behind. That balance has fallen on the floor. {every term|Every term gets the six}, even the one with no fraction.", ["x", "3x+2x=10", "p"], ["t", "every term", "m"]]
 ]},
 {"t":"Keep the top together","s":[

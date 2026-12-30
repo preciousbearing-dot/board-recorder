@@ -1,0 +1,26 @@
+[
+{"t":"Calculator in the drawer","s":[
+ ["[mock serious] All right. {#|Calculator in the drawer.} Now work this out for me. {34.56×2.83|Thirty four point five six, times two point eight three}. First, a guess. Thirty five times three is about one hundred and five.", ["w", "34.56×2.83"]],
+ ["[clear, reading from the book] The logs, from the table. {log(34.56)=1.5386|Log of thirty four point five six is one point five three eight six}. {log(2.83)=0.4518|Log of two point eight three is nought point four five one eight}.", ["w", "log(34.56)=1.5386"], ["w", "log(2.83)=0.4518"]],
+ ["[satisfied] To multiply, add. {1.9904|One point nine nine nought four}. Now the way back, the antilog. {≈97.8|About ninety seven point eight}. Close to our guess.", ["w", "1.9904"], ["w", "≈97.8", "m"]]
+]},
+{"t":"Four small rules","s":[
+ ["[organised, counting them off] Everything is in {#|four small rules}. {times: add|To multiply, add the logs}. {divide: take away|To divide, take away}. {power: multiply|For a power, multiply the log}. {root: divide|For a root, divide it}.", ["t", "times: add"], ["t", "divide: take away"], ["t", "power: multiply"], ["t", "root: divide"]],
+ ["[seeing it] Each sum becomes an easier sum. That is all that logs ever wanted to do for us."]
+]},
+{"t":"A small number, cubed","s":[
+ ["[ready for hats] Now {#|a small number, cubed}. We go below one. {0.635^3|Nought point six three five, cubed}. It is below one, so its log wears a hat. {log(0.635)=1̅.8028|Log of nought point six three five is bar one point eight nought two eight}.", ["w", "0.635^3"], ["w", "log(0.635)=1̅.8028"]],
+ ["[clear, working] Times three, each part alone. {-3+2.4084|Minus three, plus two point four nought eight four}. Two whole ones go over. {=1̅.4084|Bar one point four nought eight four}.", ["w", "-3+2.4084=1̅.4084"]],
+ ["[finishing] The antilog table gives two point five six. Bar one puts it below one. {≈0.256|About nought point two five six}.", ["w", "≈0.256", "m"]]
+]},
+{"t":"The cube root","s":[
+ ["[the big one, a little proud] And now, {#|the cube root} of nought point nought four seven eight. By hand, you would cry. With logs, you divide by three. {log(0.0478)=2̅.6794|Log of nought point nought four seven eight is bar two point six seven nine four}.", ["w", "log(0.0478)=2̅.6794"]],
+ ["[careful, remembering] But minus two does not divide by three. So we make it divide. {(-3+1.6794)÷3|Minus three, plus one point six seven nine four, divided by three}. {=1̅.5598|Bar one point five five nine eight}.", ["w", "(-3+1.6794)÷3"], ["w", "=1̅.5598"]],
+ ["[happy] And back again. {≈0.363|About nought point three six three}. Test it. Nought point three cubed is nought point nought two seven, and nought point four cubed is nought point nought six four. Ours sits between them.", ["w", "≈0.363", "m"]]
+]},
+{"t":"Add them, never multiply","s":[
+ ["[serious but kind] With the logs, {#|add them, never multiply}. I have seen this. {log(34.56)×log(2.83)|Log of thirty four point five six, times log of two point eight three}. {|No.} The numbers are multiplied, so the logs are added.", ["w", "log(34.56)×log(2.83)", "p"], ["x", "log(34.56)×log(2.83)", "p"]],
+ ["[landing it] And always guess first. A guess tells you at once when a point has gone to the wrong place. {guess, logs, antilog|Guess, logs, antilog.}", ["t", "guess, logs, antilog", "m"]],
+ ["[soft, a hook] One class is left. And somebody has been waiting since the first day. Mrs Okafor, and her savings."]
+]}
+]

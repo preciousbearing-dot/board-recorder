@@ -1,0 +1,27 @@
+[
+{"t":"Hide and seek","s":[
+ ["[playful, whispering] Three people are playing {#|hide and seek}. {log_2(8)=3|Log base two of eight is three}. The base, the number, and the log. When one of them hides, you have an equation.", ["w", "log_2(8)=3"]],
+ ["[sure of herself] And the same torch finds all three. {write it in index form|Write it in index form.} The base, raised to the log, gives the number. {2^3=8|Two cubed is eight}.", ["t", "write it in index form", "v"], ["w", "2^3=8"]]
+]},
+{"t":"The number is hiding","s":[
+ ["[light] First, {#|the number is hiding}. We know the other two. {log_2(x)=5|Log base two of x is five}. The base raised to the log. {x=2^5|x is two to the five}. That is {=32|thirty two}.", ["w", "log_2(x)=5"], ["w", "x=2^5=32", "m"]],
+ ["[a quick warning] Not five squared, please. The base is the one that gets raised. The small one."],
+ ["[clear, a bigger one] Now more is hiding there. {log_3(2x+1)=2|Log base three of two x plus one is two}. All of two x plus one is the number. {2x+1=3^2|Two x plus one is three squared}.", ["w", "log_3(2x+1)=2"], ["w", "2x+1=3^2"]],
+ ["[quick, finishing] That is nine. So two x is eight, and {x=4|x is four}.", ["w", "x=4", "m"]]
+]},
+{"t":"The base is hiding","s":[
+ ["[curious] Now {#|the base is hiding}. This one needs care. {log_x(81)=4|Log base x of eighty one is four}. Take the torch. {x^4=81|x to the four is eighty one}.", ["w", "log_x(81)=4"], ["w", "x^4=81"]],
+ ["[thinking, then careful] Three works. Three, nine, twenty seven, eighty one. But minus three works too! Four minus signs, and it comes out positive. So, two answers?"],
+ ["[firm and friendly] No. A base is never negative. We keep {x=3|x is three}, and we say why the other one is refused. {a base is positive|A base is positive.}", ["w", "x=3", "m"], ["t", "a base is positive"]]
+]},
+{"t":"The log is hiding","s":[
+ ["[relaxed, an old friend] And when {#|the log is hiding}? Then it is easy to find. {log_9(27)=x|Log base nine of twenty seven is x}. You have done this one before. {9^x=27|Nine to the x is twenty seven}.", ["w", "log_9(27)=x"], ["w", "9^x=27"]],
+ ["[clear, saying it as she writes it] Both are powers of three. {3^(2x)|Three to the two x} {=3^3|is three cubed}. So two x is three, and {x=3/2|x is three over two}.", ["w", "3^(2x)=3^3"], ["w", "x=3/2", "m"]]
+]},
+{"t":"A log inside a log","s":[
+ ["[mischievous] And here, somebody is hiding inside a box, inside a box. {#|A log inside a log.} Do not be afraid. {log_2(log_3(x))=1|Log base two, of log base three of x, is one}.", ["w", "log_2(log_3(x))=1"]],
+ ["[patient, one box at a time] Open the outer box first. Two to the one is two. So what is inside it, {log_3(x)=2|log base three of x, is two}. Now the inner box. {x=3^2|x is three squared}. Nine.", ["w", "log_3(x)=2"], ["w", "x=3^2", "m"]],
+ ["[landing it] One torch for all of them, index form. Then look at what you found. Is the base positive? Is the number positive?"],
+ ["[mysterious, a hook] You will need those questions. In the next class, an equation gives us two answers, and one of them is lying."]
+]}
+]

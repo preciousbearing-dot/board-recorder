@@ -1,0 +1,28 @@
+[
+{"t":"Built to collapse","s":[
+ ["[gossiping] I will tell you a secret. Some questions are {#|built to collapse}. They take a small, simple number, and dress it up until it looks terrible. {2log_3(6)|Two log base three of six}, {-log_3(4)|minus log base three of four}.", ["w", "2log_3(6)-log_3(4)"]],
+ ["[calm, undressing it] The two in front goes up. Six squared. {=log_3(36)-log_3(4)|Log base three of thirty six, minus log base three of four}.", ["w", "=log_3(36)-log_3(4)"]],
+ ["[building to it] Minus divides. {=log_3(9)|Log base three of nine}. And three squared is nine. {=2|Two}. All that agbada, for a two! <laugh>", ["w", "=log_3(9)"], ["w", "=2", "m"]]
+]},
+{"t":"Powers up first","s":[
+ ["[organised, counting on her fingers] The order is always the same. {#|Powers up first.} {plus: multiply|Then plus means multiply}, {minus: divide|minus means divide}. {one log is left|And work out the one log that is left.}", ["t", "plus: multiply"], ["t", "minus: divide"], ["t", "one log is left"]],
+ ["[giving the reason] Why first? Because the other two laws only know plain logs. A number standing in front is in their way."],
+ ["[inviting] Try this with me. {3log(2)+2log(5)-log(2)|Three log two, plus two log five, minus log two}. Up they go. Two cubed is eight, five squared is twenty five.", ["w", "3log(2)+2log(5)-log(2)"]],
+ ["[clear, saying it as she writes it] {=log((8×25)/2)|Log of eight times twenty five, over two}. {=log(100)|Log one hundred}. {=2|Two}. Again!", ["w", "=log((8×25)/2)"], ["w", "=log(100)"], ["w", "=2", "m"]]
+]},
+{"t":"Cooking with two and three","s":[
+ ["[playful, like a kitchen] Now we are {#|cooking with two and three}. That is all you have in the kitchen. {log(2)=0.301|Log two is nought point three nought one}. {log(3)=0.4771|Log three is nought point four seven seven one}.", ["k", "log(2)=0.301"], ["k", "log(3)=0.4771"]],
+ ["[thinking aloud] Make me {log(12)|log twelve}. Well, twelve is two squared times three. So {=2log(2)+log(3)|two log two, plus log three}.", ["w", "log(12)"], ["w", "=2log(2)+log(3)"]],
+ ["[quick, working] {=0.602+0.4771|Nought point six nought two, plus nought point four seven seven one}. {=1.0791|One point nought seven nine one}.", ["w", "=0.602+0.4771"], ["w", "=1.0791", "m"]],
+ ["[checking, sensible] Twelve is a bit more than ten. So its log is a bit more than one. It fits."]
+]},
+{"t":"Where is five hiding?","s":[
+ ["[like a riddle] Now log five, with only log two in the kitchen. {#|Where is five hiding?} Five is ten over two! {log(5)|Log five} {=log(10)-log(2)|is log ten minus log two}.", ["w", "log(5)=log(10)-log(2)"]],
+ ["[happy] And log ten is one. {=1-0.301|One minus nought point three nought one}. {=0.699|Nought point six nine nine}. Ten is always free, so always look for a ten.", ["w", "=1-0.301"], ["w", "=0.699", "m"]]
+]},
+{"t":"One over the other","s":[
+ ["[curious] And what about {#|one over the other}? I mean this. {(log(8))/(log(4))|Log eight over log four}. No law joins them. But bring the powers down. {=(3log(2))/(2log(2))|Three log two, over two log two}.", ["w", "(log(8))/(log(4))"], ["w", "=(3log(2))/(2log(2))"]],
+ ["[pleased] Log two goes away, top and bottom. {=3/2|Three over two}. Not log of two, please. Three over two.", ["w", "=3/2", "m"]],
+ ["[landing it, then a hook] So when it looks terrible, smile. It was built to collapse. Powers up, join, and one log is left. Next class, one number of the log goes missing, and we hunt for it."]
+]}
+]

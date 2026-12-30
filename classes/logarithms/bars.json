@@ -1,0 +1,23 @@
+[
+{"t":"Two people in one number","s":[
+ ["[storytelling, amused] There are {#|two people in one number} here. {2̅.4|Bar two point four}. The first one is in debt. He owes two. The second one has something in his pocket, nought point four. {=-2+0.4|Minus two, plus nought point four}.", ["w", "2̅.4=-2+0.4"]],
+ ["[giving the rule] Work with each of them alone. And at the end, the second one must always have something between nought and one in his pocket. {the part behind stays positive|The part behind the point stays positive.}", ["t", "the part behind stays positive", "v"]]
+]},
+{"t":"When the pocket is full","s":[
+ ["[clear] What happens {#|when the pocket is full}? Let us add. {1̅.4+1̅.8|Bar one point four, plus bar one point eight}. The pockets first. {0.4+0.8=1.2|Nought point four plus nought point eight is one point two}. Too much for a pocket!", ["w", "1̅.4+1̅.8"], ["k", "0.4+0.8=1.2"]],
+ ["[working it out] One whole goes over to the debts. The debts are minus one and minus one. And plus one comes to help. {-1-1+1=-1|Minus one, minus one, plus one, is minus one}. {=1̅.2|Bar one point two}.", ["k", "-1-1+1=-1"], ["w", "=1̅.2", "m"]]
+]},
+{"t":"Borrow a whole one","s":[
+ ["[steady] This time, he must {#|borrow a whole one}. You will see why. Take away. {2̅.3-1̅.7|Bar two point three, minus bar one point seven}. The debts first. Minus two, minus minus one. {-2+1=-1|Minus two plus one is minus one}.", ["w", "2̅.3-1̅.7"], ["k", "-2+1=-1"], ["i", "basic.signs.3"]],
+ ["[a small problem, then solved] The pockets. Nought point three minus nought point seven. Not enough! So he borrows. {1.3-0.7=0.6|One point three minus nought point seven is nought point six}. And the debt grows to minus two. {=2̅.6|Bar two point six}.", ["k", "1.3-0.7=0.6"], ["w", "=2̅.6", "m"]]
+]},
+{"t":"Times three","s":[
+ ["[quick and light] {#|Times three} is easy. {2̅.5×3|Bar two point five, times three}. Both of them get multiplied. {=-6+1.5|Minus six, plus one point five}. The pocket is too full again, so one goes over. {=5̅.5|Bar five point five}.", ["w", "2̅.5×3"], ["w", "=-6+1.5"], ["w", "=5̅.5", "m"]]
+]},
+{"t":"Make it divide","s":[
+ ["[slowing down, careful] Dividing is the one that catches people. First, {#|make it divide}. {3̅.4÷2|Bar three point four, divided by two}. Half of minus three is minus one and a half. That is no whole number, so no hat fits it.", ["w", "3̅.4÷2"]],
+ ["[clever, showing the move] Let him borrow one more. Now he owes four, and the pocket holds one point four. {=(-4+1.4)÷2|Minus four, plus one point four, divided by two}. It is still the same number. Check it.", ["w", "=(-4+1.4)÷2"]],
+ ["[pleased] Now everything divides. {=-2+0.7|Minus two, plus nought point seven}. {=2̅.7|Bar two point seven}.", ["w", "=-2+0.7"], ["w", "=2̅.7", "m"]],
+ ["[landing it, a hook] So keep the two people apart, and the one behind stays positive. Now you are ready. Next class, we put the calculator in the drawer, and do real sums with the old book."]
+]}
+]

@@ -1,0 +1,28 @@
+[
+{"t":"Mrs Okafor's answer","s":[
+ ["[warm, coming back] She has been very patient. So today, {#|Mrs Okafor's answer}. Her money is multiplied by one point one every year. When does it double? {1.1^n=2|One point one to the n is two}.", ["w", "1.1^n=2"]],
+ ["[confident, the door opens] On the first day, this door was locked. Now? Logs, and the power comes down. {n=(log(2))/(log(1.1))|n is log two over log of one point one}. {≈7.27|About seven point two seven}.", ["w", "n=(log(2))/(log(1.1))"], ["w", "≈7.27"]],
+ ["[explaining it to her] After seven years, just short. So, {8 years|eight years}. And did you see? I never asked her how much she put in. Any sum doubles in the same time.", ["t", "8 years", "m"]]
+]},
+{"t":"Know these by heart","s":[
+ ["[steady, like learning a song together] There are a few to {#|know by heart}. First, the meaning. {log_a(y)=k|Log base a of y is k} says {a^k=y|a to the k is y}. If you keep only one, keep that one.", ["w", "log_a(y)=k"], ["w", "a^k=y"]],
+ ["[steady, going on] Then the three laws. {log(xy)=log(x)+log(y)|Log of x y is log x plus log y}. {log(x/y)=log(x)-log(y)|Log of x over y is log x minus log y}. {log(x^n)=nlog(x)|Log of x to the n is n log x}.", ["w", "log(xy)=log(x)+log(y)"], ["w", "log(x/y)=log(x)-log(y)"], ["w", "log(x^n)=nlog(x)"]],
+ ["[and the last one] And to change the base, number on top. {log_a(b)=(log(b))/(log(a))|Log base a of b is log b over log a}.", ["w", "log_a(b)=(log(b))/(log(a))"]]
+]},
+{"t":"Two laws at once","s":[
+ ["[teasing, testing her friend] Let us see them work together. {#|Two laws at once.} Look at this one. {(log(8)+log(27))/(log(6))|Log eight plus log twenty seven, all over log six}. Not log thirty five on top, please.", ["w", "(log(8)+log(27))/(log(6))"]],
+ ["[clear, saying it as she writes it] Eight times twenty seven is two hundred and sixteen. {=(log(216))/(log(6))|Log two hundred and sixteen, over log six}. And that is six cubed! {=(3log(6))/(log(6))|Three log six over log six}. {=3|Three}.", ["w", "=(log(216))/(log(6))"], ["w", "=(3log(6))/(log(6))"], ["w", "=3", "m"]]
+]},
+{"t":"Which way?","s":[
+ ["[organised, a clever friend before an exam] And when you do not know where to begin, {#|which way}? Go down this list. {many logs: join them|Many logs? Join them into one.} {one log: index form|One log in an equation? Index form.}", ["t", "many logs: join them"], ["t", "one log: index form"]],
+ ["[clear, counting them off] {two bases: change one|Two different bases? Change one of them.} {unknown in the power: take logs|The unknown in the power? Take logs of both sides.} Stop at the first one that fits.", ["t", "two bases: change one"], ["t", "unknown in the power: take logs"]]
+]},
+{"t":"Where marks go missing","s":[
+ ["[honest, looking out for her friend] Let me tell you {#|where marks go missing}. Two of the oldest slips. {log(x+y)≠log(x)+log(y)|Log of x plus y is not log x plus log y}. {(log(x))/(log(y))≠log(x/y)|Log x over log y is not log of x over y}.", ["w", "log(x+y)≠log(x)+log(y)", "p"], ["w", "(log(x))/(log(y))≠log(x/y)", "p"]],
+ ["[serious but kind] And answers that nobody tested. {test in the first line|Put every answer back in the first line.} If it gives the log of nought, or of a negative number, it goes.", ["t", "test in the first line", "p"]]
+]},
+{"t":"One idea","s":[
+ ["[proud, warm] So look back. Tables, hats, liars, a missing key. And under it all, {#|one idea}. {a logarithm is an index|A logarithm is an index.} When you forget a law, write the powers out, and read it off again.", ["t", "a logarithm is an index", "m"]],
+ ["[proud, a real goodbye] On the first day, you met a door that would not open. Today you opened it for somebody else. I am proud of you, bestie. Go and do the test."]
+]}
+]

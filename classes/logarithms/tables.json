@@ -1,0 +1,24 @@
+[
+{"t":"The old book","s":[
+ ["[nostalgic, blowing off the dust] Your grandparents had no calculator in the exam hall. They had {#|the old book}, full of tiny numbers. The tables of logs, to the base ten. And one small book held the log of every number in the world. How?"],
+ ["[revealing the trick] Standard form! {345.6=3.456×10^2|Three hundred and forty five point six is three point four five six, times ten squared}. Now take the log. Ten squared gives two. {log(345.6)=2+log(3.456)|So log of three hundred and forty five point six is two, plus log of three point four five six}.", ["w", "345.6=3.456×10^2"], ["w", "log(345.6)=2+log(3.456)"]],
+ ["[admiring it] The two you find by yourself. So the book only needs the numbers from one to ten. That is why it is thin."]
+]},
+{"t":"Row, column, difference","s":[
+ ["[opening the page, careful] We want log of three point four five six. It goes {#|row, column, difference}. {|Here is a little corner of the page.}", ["f", {"w": 320, "h": 96, "parts": {"frame": {"l": [[4, 30], [316, 30]], "thin": true}, "side": {"l": [[48, 6], [48, 90]], "thin": true}, "cut": {"l": [[212, 6], [212, 90]], "dash": true}, "c4": {"t": "4", "at": [74, 22], "size": 15}, "c5": {"t": "5", "at": [127, 22], "size": 15}, "c6": {"t": "6", "at": [180, 22], "size": 15}, "d5": {"t": "5", "at": [228, 22], "size": 15}, "d6": {"t": "6", "at": [260, 22], "size": 15}, "d7": {"t": "7", "at": [292, 22], "size": 15}, "r": {"t": "3.4", "at": [10, 56], "size": 15}, "rr": {"t": "3.5", "at": [10, 82], "size": 15}, "a4": {"t": "5366", "at": [58, 56], "size": 15}, "a5": {"t": "5378", "at": [111, 56], "size": 15}, "a6": {"t": "5391", "at": [164, 56], "size": 15}, "b5": {"t": "6", "at": [228, 56], "size": 15}, "b6": {"t": "8", "at": [260, 56], "size": 15}, "b7": {"t": "9", "at": [292, 56], "size": 15}, "e4": {"t": "5490", "at": [58, 82], "size": 15}, "e5": {"t": "5502", "at": [111, 82], "size": 15}, "e6": {"t": "5514", "at": [164, 82], "size": 15}, "g5": {"t": "6", "at": [228, 82], "size": 15}, "g6": {"t": "7", "at": [260, 82], "size": 15}, "g7": {"t": "9", "at": [292, 82], "size": 15}, "hit": {"way": [[111, 60], [148, 60]]}, "dif": {"way": [[256, 60], [274, 60]]}}}], ["d", "#frame #side #cut #c4 #c5 #c6 #d5 #d6 #d7 #r #rr #a4 #a5 #a6 #b5 #b6 #b7 #e4 #e5 #e6 #g5 #g6 #g7"]],
+ ["[pointing as she reads] Three point four picks the row. The five picks the column. {|Five three seven eight.} And the last figure, the six, goes over to the small columns at the end. {|Eight.}", ["u", "#hit", "v"], ["u", "#dif", "v"]],
+ ["[clear, working] Add it on. {5378+8=5386|Five three seven eight, plus eight, is five three eight six}. The book leaves out the point, to save ink. {log(3.456)=0.5386|So log of three point four five six is nought point five three eight six}.", ["k", "5378+8=5386"], ["w", "log(3.456)=0.5386", "m"]],
+ ["[finishing the first one] And log of three hundred and forty five point six? Put the two in front. {log(345.6)=2.5386|Two point five three eight six}.", ["w", "log(345.6)=2.5386", "m"]]
+]},
+{"t":"Only the two is negative","s":[
+ ["[curious] Now a number below one. In its log, {#|only the two is negative}. I will show you why. {0.03456=3.456×10^(-2)|Nought point nought three four five six is three point four five six, times ten to the minus two}. The same figures, so the same page.", ["w", "0.03456=3.456×10^(-2)"]],
+ ["[careful, this is the tricky bit] The log is {-2+0.5386|minus two, plus nought point five three eight six}. If I write {-2.5386|minus two point five three eight six}, then the whole thing is negative. {|That is another number.}", ["w", "-2+0.5386"], ["w", "-2.5386", "p"], ["x", "-2.5386", "p"]],
+ ["[showing the clever sign] So people put the minus on top of the two, like a small hat. {2̅.5386|Bar two point five three eight six}. The hat covers the two, and nothing else.", ["w", "2̅.5386", "m"]]
+]},
+{"t":"The way back","s":[
+ ["[light] And {#|the way back}, from a log to its number, is the antilog. Say the log is {1.549|one point five four nine}. Look up only what is behind the point. The antilog table says three point five four.", ["w", "1.549"]],
+ ["[clear, finishing] The one in front says times ten. {10×3.54=35.4|Ten times three point five four is thirty five point four}.", ["w", "10×3.54=35.4", "m"]],
+ ["[one more, with a hat] And {2̅.549|bar two point five four nine}? The same page, the same figures. Bar two says ten to the minus two. {0.01×3.54=0.0354|Nought point nought one times three point five four is nought point nought three five four}.", ["w", "2̅.549"], ["w", "0.01×3.54=0.0354", "m"]],
+ ["[landing it, a hook] The front tells you how big. The back tells you which figures. And next class, we find out what happens when numbers with hats meet each other."]
+]}
+]

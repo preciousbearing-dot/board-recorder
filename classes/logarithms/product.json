@@ -1,0 +1,28 @@
+[
+{"t":"Multiply by adding","s":[
+ ["[like a street magician] Watch my hands. I am going to {#|multiply by adding}. Eight times thirty two. First, their logs to the base two. {log_2(8)=3|Log of eight is three}. {log_2(32)=5|Log of thirty two is five}.", ["w", "log_2(8)=3"], ["w", "log_2(32)=5"]],
+ ["[building up] Add the logs. {3+5=8|Three plus five is eight}. Now, which number has the log eight? {2^8=256|Two to the eight is two hundred and fifty six}.", ["k", "3+5=8"], ["w", "2^8=256"]],
+ ["[triumphant] And {8×32=256|eight times thirty two is two hundred and fifty six}. Check it yourself! For three hundred years, sailors and engineers multiplied like this. So, why does it work?", ["w", "8×32=256", "m"]]
+]},
+{"t":"Powers, seen backwards","s":[
+ ["[warm, there is no secret] You already know why. It is only {#|powers, seen backwards}. Let {x=a^m|x be a to the m}. And let {y=a^n|y be a to the n}.", ["w", "x=a^m"], ["w", "y=a^n"]],
+ ["[clear, saying it as she writes it] Multiply them. {xy|x y} {=a^(m+n)|is a to the m plus n}. Same base, so the powers add. You could prove that in your sleep.", ["w", "xy=a^(m+n)"]],
+ ["[slower, the important turn] Now ask for the log. What power of a gives x y? m plus n. But m is the log of x, and n is the log of y."],
+ ["[steady, this one matters] So {log_a(xy)|log base a of x y} {=log_a(x)|is log base a of x}, {+log_a(y)|plus log base a of y}. One base, all the way through.", ["w", "log_a(xy)=log_a(x)+log_a(y)", "m"]]
+]},
+{"t":"Two ugly logs","s":[
+ ["[teasing] Here are {#|two ugly logs}. You would not want either. {log_6(4)|Log base six of four}, {+log_6(9)|plus log base six of nine}. Each one alone is a decimal that never ends.", ["w", "log_6(4)+log_6(9)"]],
+ ["[bright, the trick] But read the law from right to left. Plus outside becomes times inside. Four times nine. {=log_6(36)|Log base six of thirty six}. And six squared is thirty six. {=2|Two}!", ["w", "=log_6(36)"], ["w", "=2", "m"]],
+ ["[inviting, your turn] You do this one. {log(25)+log(40)|Log twenty five plus log forty}. No base written, so it is ten. Twenty five times forty is a thousand. {=log(1000)|Log one thousand}. {=3|Three}.", ["w", "log(25)+log(40)"], ["w", "=log(1000)"], ["w", "=3", "m"]]
+]},
+{"t":"Open it up","s":[
+ ["[light, turning it round] From left to right, the law will {#|open it up}. {log_2(8x)|Log base two of eight x}. Eight times x is a product, so {=log_2(8)+log_2(x)|log base two of eight, plus log base two of x}.", ["w", "log_2(8x)"], ["w", "=log_2(8)+log_2(x)"]],
+ ["[quick, sure of it] Two cubed is eight. So {=3+log_2(x)|three, plus log base two of x}. The number has come out, and the x stays in its log.", ["w", "=3+log_2(x)", "m"]]
+]},
+{"t":"No law for a sum","s":[
+ ["[serious but kind] There is {#|no law for a sum}. And everybody makes this slip once. {log(2+8)|Log of two plus eight} {=log(2)+log(8)|is log two plus log eight}.", ["w", "log(2+8)=log(2)+log(8)", "p"]],
+ ["[testing it, quick] Look. Two plus eight is ten, and {log(10)=1|log ten is one}. But log two plus log eight is log sixteen, and that is more than one. {|So it goes.}", ["k", "log(10)=1"], ["x", "log(2+8)=log(2)+log(8)", "p"]],
+ ["[landing it, a rhyme to keep] {plus outside, times inside|Plus outside, times inside.} That is the whole class.", ["t", "plus outside, times inside", "m"]],
+ ["[teasing, a question for the road] So if times turns into plus, what does divide turn into? Guess, before the next class."]
+]}
+]

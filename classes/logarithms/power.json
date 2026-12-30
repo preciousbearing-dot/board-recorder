@@ -1,0 +1,28 @@
+[
+{"t":"Two to the hundred","s":[
+ ["[daring her friend] Here is my bet, for one plate of jollof. How many digits are there in {#|two to the hundred}? That is this number. {2^100|Two to the one hundred}. Written out in full.", ["w", "2^100"]],
+ ["[grinning] By hand, that is a whole afternoon. By the end of this class, it is ten seconds. Let us go and win your jollof."]
+]},
+{"t":"The power comes down","s":[
+ ["[light, starting small] Watch how {#|the power comes down}. We take three to begin. {log_a(x^3)|Log base a of x cubed}. x cubed is x times x times x. So we add. {=log_a(x)+log_a(x)+log_a(x)|Log x, and log x, and log x}.", ["w", "log_a(x^3)"], ["w", "=log_a(x)+log_a(x)+log_a(x)"]],
+ ["[seeing it] How many of them? Three. So {=3log_a(x)|three log base a of x}. The little three climbed down and stood in front.", ["w", "=3log_a(x)"]],
+ ["[steady, this one matters] And it is so for any power. {log_a(x^n)|Log base a of x to the n} {=nlog_a(x)|is n log base a of x}.", ["w", "log_a(x^n)=nlog_a(x)", "m"]]
+]},
+{"t":"Down, and up again","s":[
+ ["[quick and light] It goes {#|down, and up again}. First, let us go down. {log_2(8^5)|Log base two of eight to the five}. The five comes down. {=5log_2(8)|Five log base two of eight}. That log is three. {=5×3|Five times three}, fifteen.", ["w", "log_2(8^5)"], ["w", "=5log_2(8)"], ["w", "=5×3", "m"]],
+ ["[turning it round] And up. {3log(5)|Three log five}. Send the three back up. {=log(5^3)|Log of five cubed}. {=log(125)|Log one hundred and twenty five}. You will need that climb in the next class.", ["w", "3log(5)"], ["w", "=log(5^3)"], ["w", "=log(125)", "m"]],
+ ["[a small bonus] A root is a power too. So the log of a square root is half of the log. Nothing new to learn."]
+]},
+{"t":"Ten seconds","s":[
+ ["[excited, ready] Now start your watch. {#|Ten seconds.} {log(2^100)|Log of two to the one hundred}. The power comes down. {=100log(2)|One hundred log two}.", ["w", "log(2^100)"], ["w", "=100log(2)"]],
+ ["[clear, quick] The tables say that log two is about {log(2)≈0.301|nought point three nought one}. Times one hundred. {≈30.1|About thirty point one}.", ["k", "log(2)≈0.301"], ["w", "≈30.1"]],
+ ["[explaining the last step] So our number is a little more than ten to the thirty. And ten to the thirty is a one, with thirty noughts behind it. Count them all. {31 digits|Thirty one digits}.", ["t", "31 digits", "m"]],
+ ["[cheeky, holding out a plate] One plate of jollof, please. <laugh>"]
+]},
+{"t":"Where does the power stand?","s":[
+ ["[careful, looking closely] Before you eat, one question. {#|Where does the power stand?} Somebody wrote this. {(log(x))^2=2log(x)|Log x, all squared, is two log x}. Is that our law?", ["w", "(log(x))^2=2log(x)", "p"]],
+ ["[testing with a number] Let x be one thousand. Its log is three. On the left, {3^2=9|three squared is nine}. On the right, {2×3=6|two times three is six}. {|Not our law.}", ["k", "3^2=9"], ["k", "2×3=6"], ["x", "(log(x))^2=2log(x)", "p"]],
+ ["[landing it] The power must stand on the number inside. {log(x^2)=2log(x)|Log of x squared is two log x}. That one is true.", ["w", "log(x^2)=2log(x)", "m"]],
+ ["[a hook, warm] Three laws in your pocket now. In the next class, we use all three in one breath."]
+]}
+]

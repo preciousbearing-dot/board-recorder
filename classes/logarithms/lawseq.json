@@ -1,0 +1,26 @@
+[
+{"t":"One of them is lying","s":[
+ ["[like a detective, low voice] At the end of this, two answers will stand in front of us. And {#|one of them is lying}. Here is the case. {log(x)+log(x-3)=1|Log x, plus log of x minus three, is one}.", ["w", "log(x)+log(x-3)=1"]],
+ ["[clever, setting it up] So before we begin, we set a trap. Under every log there must be something positive. x is more than nought. And x minus three is more than nought. Together, {x>3|x is more than three}.", ["w", "x>3", "v"]],
+ ["[calm] Leave that standing there. Now we work, and we wait."]
+]},
+{"t":"Two answers walk in","s":[
+ ["[clear, step by step] Wait until {#|two answers walk in}. Plus multiplies. {log(x(x-3))=1|Log of x into x minus three is one}. In index form, {x(x-3)=10|x into x minus three is ten}.", ["w", "log(x(x-3))=1"], ["w", "x(x-3)=10"]],
+ ["[steady] Open it, and bring the ten over. {x^2-3x-10=0|x squared minus three x minus ten is nought}. If you have not met quadratic equations yet, just follow the story. It factorises. {(x-5)(x+2)=0|x minus five, times x plus two, is nought}.", ["w", "x^2-3x-10=0"], ["w", "(x-5)(x+2)=0"]],
+ ["[the moment] So {x=5|x is five}, {or x=-2|or x is minus two}. Which one is lying? Is minus two more than three? {|Caught.}", ["w", "x=5 or x=-2"], ["x", "x=-2", "p", "x=5 or x=-2"]]
+]},
+{"t":"How the liar got in","s":[
+ ["[puzzled, then clear] But {#|how the liar got in} is the interesting part. In the first line, there was {log(-2)|log of minus two}. That does not exist.", ["w", "log(-2)", "p"]],
+ ["[explaining, quietly pleased] Then we joined the logs. Minus two, times minus five. {-2×(-5)=10|Minus two times minus five is ten}. Positive! The joined log was happy. It never saw the minus signs.", ["k", "-2×(-5)=10"]],
+ ["[serious but kind] So a false answer fits every later line. Only the first line can catch it. {test in the first line|Always test in the first line.}", ["t", "test in the first line", "m"]]
+]},
+{"t":"A log on both sides","s":[
+ ["[lighter now] What if there is {#|a log on both sides}? Then it is even shorter. {log_2(x)+log_2(3)=log_2(12)|Log base two of x, plus log base two of three, is log base two of twelve}.", ["w", "log_2(x)+log_2(3)=log_2(12)"]],
+ ["[clear, saying it as she writes it] Join the left. {log_2(3x)=log_2(12)|Log base two of three x is log base two of twelve}. Same base, equal logs. So the numbers are equal. {3x=12|Three x is twelve}. {x=4|x is four}, and four is positive. It stays.", ["w", "log_2(3x)=log_2(12)"], ["w", "3x=12"], ["w", "x=4", "m"]]
+]},
+{"t":"Join, then open","s":[
+ ["[brisk] One more, with a minus. {#|Join, then open.} You know both moves. {log_3(x+4)-log_3(x)=1|Log base three of x plus four, minus log base three of x, is one}. Minus divides. {(x+4)/x=3|x plus four, over x, is three}.", ["w", "log_3(x+4)-log_3(x)=1"], ["w", "(x+4)/x=3"]],
+ ["[quick] I did two steps there. I joined, and I wrote it in index form, three to the one. Times x. {x+4=3x|x plus four is three x}. So two x is four, and {x=2|x is two}.", ["w", "x+4=3x"], ["w", "x=2", "m"]],
+ ["[landing it, then a hook] So set the trap first. Join the logs, take them off, solve, and test. Next class, we go looking for a key that your calculator does not have."]
+]}
+]

@@ -25,3 +25,17 @@ words: 167 s, 99.5% of the words heard, the pen at most 0.00 s behind: PASSED
    LOOK  143 s: "and it is sly the words lie about order" was heard as "and it is sly though whats lie about order"
    LOOK  board 3: the pen is 0.9 s before "four" at 94 s
 == ended with 1
+== subject twice roots
+subject: {'secs': 213, 'words': 454, 'boards': 5, 'tied': 32, 'lines': 19, 'laughs': 0}
+twice: {'secs': 197, 'words': 410, 'boards': 5, 'tied': 41, 'lines': 18, 'laughs': 0}
+   LOOK  board 4 step 2: she says "one sixth plus one twelfth" while "1/6+1/12" is written: is it the same?
+roots: {'secs': 177, 'words': 370, 'boards': 5, 'tied': 33, 'lines': 16, 'laughs': 0}
+subject+twice+roots 444 s of speech in 57 s, tokens 11093
+subject+twice+roots: 5 of 49 sentences must be said again
+   not heard: root  |  Why one long root? Because you must not break the root. Is the root of nine plus sixteen t
+   not heard: root root  |  We want l, and it is hiding under the root. Alone first. Two pi is multiplying the root, s
+   not heard: root  |  What undoes a root? Squaring. And square the whole side, the two pi as well. T squared ove
+   said twice, or not in the text: "uf now you can turn them over one over v is" at 257 s  |  So make the right side one fraction first. The bottom is u f. One over v, equals u minus f
+   said twice, or not in the text: "over uf so v is uf over u minus f thats it" at 262 s  |  Now both sides are one fraction each. Turn them over. v equals u f, over u minus f.
+The voice said no: 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 23h33m56s or upgrade your tier at https://aistudio.google.com/rate-limit.","code":"too_many_requests"}}
+== ended with 3

@@ -1,0 +1,26 @@
+== standard all
+standard: {'secs': 167, 'words': 359, 'boards': 4, 'tied': 39, 'lines': 16, 'laughs': 1}
+   LOOK  board 3: "0.00042=4.2×10^4" does not follow from "=3.5×10^(-7)" (The two sides of this line are not equal.). Right only when it begins something new or is a slip shown on purpose
+all: {'secs': 181, 'words': 374, 'boards': 6, 'tied': 50, 'lines': 24, 'laughs': 1}
+   LOOK  board 1: "2^30=(2^10)^3" does not follow from "100 km=10^8 mm" (This line has an answer that the line above does not have.). Right only when it begins something new or is a slip shown on purpose
+standard+all 290 s of speech in 46 s, tokens 7254
+standard+all: 3 of 28 sentences must be said again
+   not heard: far it  |  So count the jumps. Three hundred and seventy five million, three hundred thousand. Put th
+   not heard: of a  |  There are a few you must know these by heart. Multiply, add. Divide, take away. A power of
+   not heard: power  |  The unknown in the power? One base on both sides. One power the square of another? Call it
+fix97556538a 34 s of speech in 10 s, tokens 858
+said again: 3 sentences, 0 still not right
+standard: 141 s, 4 waits together 2.9 s, the longest 0.97; laughs heard 1; 533 KB
+standard: 141 s, 98.3% of the words heard, the pen at most 0.00 s behind: NOT YET
+   FIX   82 s: "small one zero point zero zero zero zero zero" was heard as "small one zero point zero zero zero"
+   LOOK  109 s: "six point zero two times ten to the" was heard as "six point zero two x ten to the"
+   LOOK  117 s: "thousand is forty five times ten cubed in" was heard as "thousand is forty five x ten cubed in"
+all: 166 s, 8 waits together 4.3 s, the longest 1.45; laughs heard 1; 617 KB
+all: 166 s, 97.9% of the words heard, the pen at most 0.00 s behind: PASSED
+fix36751422b 18 s of speech in 6 s, tokens 442
+said again: 1 sentences, 1 still not right
+   not heard: zero zero  |  Now a small one. Zero point zero zero zero zero zero zero three five. The point jumps seve
+fix36751422c 16 s of speech in 6 s, tokens 412
+said again: 1 sentences, 1 still not right
+   not heard: zero zero  |  Now a small one. Zero point zero zero zero zero zero zero three five. The point jumps seve
+== ended with 1

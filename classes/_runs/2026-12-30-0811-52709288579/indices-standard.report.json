@@ -1,0 +1,15 @@
+{
+ "sign": "n1srk5",
+ "bytes": 546220,
+ "secs": 141,
+ "heard": 0.983,
+ "marks": 22,
+ "late": 0,
+ "fix": [
+  "82 s: \"small one zero point zero zero zero zero zero\" was heard as \"small one zero point zero zero zero\""
+ ],
+ "look": [
+  "109 s: \"six point zero two times ten to the\" was heard as \"six point zero two x ten to the\"",
+  "117 s: \"thousand is forty five times ten cubed in\" was heard as \"thousand is forty five x ten cubed in\""
+ ]
+}

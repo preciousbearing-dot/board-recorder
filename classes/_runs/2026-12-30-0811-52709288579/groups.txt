@@ -1,0 +1,4 @@
+indices standard all
+linear-equations sides fractions words
+linear-equations subject twice roots
+linear-equations substitute all

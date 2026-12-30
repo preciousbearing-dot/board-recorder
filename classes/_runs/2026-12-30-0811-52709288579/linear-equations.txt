@@ -1,0 +1,27 @@
+== sides fractions words
+sides: {'secs': 185, 'words': 377, 'boards': 5, 'tied': 41, 'lines': 23, 'laughs': 0}
+   LOOK  true for some values only, so each must be an equation and never a law or a simplification: 4x+1=x+10   4-3x=2x-11   4=5x-11   15=5x   4-2(x+1)=3x-8   4-2x-2=3x-8   2-2x=3x-8   10=5x
+fractions: {'secs': 191, 'words': 390, 'boards': 5, 'tied': 38, 'lines': 21, 'laughs': 0}
+   LOOK  true for some values only, so each must be an equation and never a law or a simplification: 6=2(x-1)   6=2x-2   8=2x   0.3x+1.2=0.5x-0.4   3x+12=5x-4   16=2x
+words: {'secs': 208, 'words': 430, 'boards': 5, 'tied': 32, 'lines': 21, 'laughs': 0}
+   LOOK  board 5: "x-7=12" does not follow from "7-x=12" (This line does not follow from the line above.). Right only when it begins something new or is a slip shown on purpose
+   LOOK  true for some values only, so each must be an equation and never a law or a simplification: 4x+5=3(x+5)   4x+5=3x+15
+## sides (not recorded: times are guessed)
+board 1: i told you they were coming boxes on both sides four boxes and one weight here one box and ten weights there and it is level four x plus one equals x plus ten the trouble is that x is sitting in two places « 1 box taken off the left; 3x + 1 against x + 10 stands on it; it tips down on the right » so lift one box « 1 box taken off the right; 3x + 1 = 10 stands on it; it comes back level » from each side go on (silent 0.8 s) it comes back level because every box weighs the same three x plus one equals ten ah we know this one « 1 one taken off the left; 3x against 10 stands on it; it tips down on the right » one weight off both « 1 one taken off the right; 3x = 9 stands on it; it comes back level » sides then « both sides are shared by 3; x = 3 stands on it; it stays level » share both by three x is three
+
+sides+fractions+words 458 s of speech in 57 s, tokens 11452
+sides+fractions+words: 1 of 56 sentences must be said again
+   not heard: forty  |  Check with the story, not only the equation. Ten and forty now. Fifteen and forty five lat
+fix88042254a 12 s of speech in 5 s, tokens 306
+said again: 1 sentences, 0 still not right
+sides: 157 s, 13 waits together 4.5 s, the longest 0.80; laughs heard 0; 591 KB
+sides: 157 s, 100.0% of the words heard, the pen at most 0.00 s behind: PASSED
+   LOOK  board 4: the pen is 0.5 s before "seven" at 135 s
+fractions: 155 s, 12 waits together 5.3 s, the longest 1.29; laughs heard 0; 578 KB
+fractions: 155 s, 99.5% of the words heard, the pen at most 0.62 s behind: NOT YET
+   FIX   board 2: the pen is 0.6 s behind "three" at 41 s
+words: 167 s, 13 waits together 4.3 s, the longest 0.79; laughs heard 0; 629 KB
+words: 167 s, 99.5% of the words heard, the pen at most 0.00 s behind: PASSED
+   LOOK  143 s: "and it is sly the words lie about order" was heard as "and it is sly though whats lie about order"
+   LOOK  board 3: the pen is 0.9 s before "four" at 94 s
+== ended with 1

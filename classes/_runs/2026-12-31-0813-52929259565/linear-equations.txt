@@ -26,3 +26,27 @@ twice: 150 s, 15 waits together 9.0 s, the longest 1.83; laughs heard 0; 558 KB
 twice: 150 s, 99.3% of the words heard, the pen at most 0.00 s behind: PASSED
    LOOK  board 2: the pen is 0.5 s before "one" at 63 s
 == ended with 0
+== fractions substitute all
+fractions: {'secs': 193, 'words': 396, 'boards': 5, 'tied': 38, 'lines': 21, 'laughs': 0}
+   LOOK  true for some values only, so each must be an equation and never a law or a simplification: 6=2(x-1)   6=2x-2   8=2x   0.3x+1.2=0.5x-0.4   3x+12=5x-4   16=2x
+substitute: {'secs': 180, 'words': 377, 'boards': 5, 'tied': 33, 'lines': 19, 'laughs': 0}
+   LOOK  board 4 step 2: she says "is one quarter minus one twelfth" while "=1/4-1/12" is written: is it the same?
+   LOOK  true for some values only, so each must be an equation and never a law or a simplification: 10^2=6^2+2×4×s   100=36+8s   64=8s
+all: {'secs': 187, 'words': 387, 'boards': 5, 'tied': 43, 'lines': 21, 'laughs': 1}
+   LOOK  true for some values only, so each must be an equation and never a law or a simplification: x/3+x/4+50000=x   4x+3x+600000=12x   600000=5x
+fractions+substitute+all 466 s of speech in 61 s, tokens 11644
+fractions+substitute+all: 2 of 49 sentences must be said again
+   said twice, or not in the text: "so many decimal places but each number has one space like a tenth" at 154 s  |  Multiply every term by ten, and the points are gone. Three x plus twelve, equals five x mi
+   said twice, or not in the text: "so many decimal places but each number has one space like a tenth" at 154 s  |  And decimals too. Zero point three x, plus one point two, equals zero point five x, minus 
+fix34477810a 22 s of speech in 8 s, tokens 547
+said again: 2 sentences, 0 still not right
+fractions: 186 s, 13 waits together 3.2 s, the longest 0.91; laughs heard 0; 693 KB
+fractions: 186 s, 99.0% of the words heard, the pen at most 1.08 s behind: NOT YET
+   FIX   board 1: the pen is 1.1 s behind "five" at 37 s
+   LOOK  176 s: "two x x is eight you can solve" was heard as "two x x is it you can solve"
+substitute: 145 s, 13 waits together 6.2 s, the longest 2.57; laughs heard 0; 543 KB
+substitute: 145 s, 98.4% of the words heard, the pen at most 0.00 s behind: PASSED
+   LOOK  86 s: "eight s s is eight just an ordinary" was heard as "equals eights s is it just an ordinary"
+all: 154 s, 14 waits together 4.9 s, the longest 1.31; laughs heard 1; 576 KB
+all: 154 s, 99.0% of the words heard, the pen at most 0.00 s behind: PASSED
+== ended with 1

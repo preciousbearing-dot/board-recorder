@@ -1,0 +1,14 @@
+{
+ "sign": "8kxt6b",
+ "bytes": 709863,
+ "secs": 186,
+ "heard": 0.99,
+ "marks": 52,
+ "late": 1.08,
+ "fix": [
+  "board 1: the pen is 1.1 s behind \"five\" at 37 s"
+ ],
+ "look": [
+  "176 s: \"two x x is eight you can solve\" was heard as \"two x x is it you can solve\""
+ ]
+}

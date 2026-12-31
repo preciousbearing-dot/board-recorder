@@ -1,0 +1,28 @@
+== subject twice roots
+subject: {'secs': 213, 'words': 454, 'boards': 5, 'tied': 32, 'lines': 19, 'laughs': 0}
+twice: {'secs': 197, 'words': 410, 'boards': 5, 'tied': 41, 'lines': 18, 'laughs': 0}
+   LOOK  board 4 step 2: she says "one sixth plus one twelfth" while "1/6+1/12" is written: is it the same?
+roots: {'secs': 177, 'words': 370, 'boards': 5, 'tied': 33, 'lines': 16, 'laughs': 0}
+subject+twice+roots: 5 of 49 sentences must be said again
+   not heard: root (heard there: "not break the roots is the root")  |  Why one long root? Because you must not break the root. Is the root of nine plus sixteen t
+   not heard: root root (heard there: "hiding under the roots alone first two / is multiplying the roots so divide t")  |  We want l, and it is hiding under the root. Alone first. Two pi is multiplying the root, s
+   not heard: root (heard there: "l over g whats under the roots squaring and square")  |  What undoes a root? Squaring. And square the whole side, the two pi as well. T squared ove
+   said twice, or not in the text: "uf now you can turn them over one over v is" at 257 s  |  So make the right side one fraction first. The bottom is u f. One over v, equals u minus f
+   said twice, or not in the text: "over uf so v is uf over u minus f thats it" at 262 s  |  Now both sides are one fraction each. Turn them over. v equals u f, over u minus f.
+fix51240692a 48 s of speech in 15 s, tokens 1206
+said again: 5 sentences, 0 still not right
+subject: 164 s, 10 waits together 2.7 s, the longest 0.96; laughs heard 0; 627 KB
+subject: 164 s, 99.6% of the words heard, the pen at most 0.00 s behind: PASSED
+twice: 150 s, 15 waits together 9.3 s, the longest 1.83; laughs heard 0; 560 KB
+twice: 150 s, 99.3% of the words heard, the pen at most 0.00 s behind: NOT YET
+   FIX   137 s: "if it is" is said twice, or is not in the text
+   LOOK  board 2: the pen is 0.5 s before "one" at 63 s
+roots: 141 s, 7 waits together 1.6 s, the longest 0.52; laughs heard 0; 537 KB
+roots: 141 s, 99.2% of the words heard, the pen at most 0.00 s behind: PASSED
+   LOOK  67 s: "must not break the root is the root" was heard as "must not break the roots is the root"
+fix66881776b 10 s of speech in 5 s, tokens 258
+said again: 1 sentences, 0 still not right
+twice: 150 s, 15 waits together 9.0 s, the longest 1.83; laughs heard 0; 558 KB
+twice: 150 s, 99.3% of the words heard, the pen at most 0.00 s behind: PASSED
+   LOOK  board 2: the pen is 0.5 s before "one" at 63 s
+== ended with 0

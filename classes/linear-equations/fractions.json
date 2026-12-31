@@ -2,7 +2,7 @@
 {"t":"Make them disappear","s":[
  ["[showing off a trick] Watch my hands. I am going to {#|make them disappear}. {x/2|x over two}, {+x/3|plus x over three}, {=10|equals ten}.", ["w", "x/2+x/3=10"]],
  ["[curious, leading her friend] The bottoms are two and three. What number can both of them divide? Six. So multiply by six. Everything. This one, this one, and the ten too."],
- ["[clear, step by step] Six times x over two is {3x|three x}. Six times x over three, {+2x|plus two x}. And six tens, {=60|equals sixty}. Where are the fractions? Gone!", ["w", "3x+2x=60"], ["i", "basic.frac.1"]],
+ ["[clear, step by step] Six times x over two is {3x|three x}. Six times x over three, {+2x|plus two x}. And six tens, {=60|equals sixty}. Now look at that line. Where are the fractions? Gone! What is left, you can do in your sleep.", ["w", "3x+2x=60"], ["i", "basic.frac.1"]],
  ["[quick, sure of it] {5x|Five x} {=60|is sixty}. {x|x} {=12|is twelve}. And {6+4=10|six plus four is ten}, so it checks.", ["w", "5x=60"], ["w", "x=12", "m"], ["k", "6+4=10"]]
 ]},
 {"t":"The ten was forgotten","s":[

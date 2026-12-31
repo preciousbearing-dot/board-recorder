@@ -14,3 +14,23 @@ what: 171 s, 98.5% of the words heard, the pen at most 0.00 s behind: PASSED
 value: 148 s, 10 waits together 4.6 s, the longest 1.35; laughs heard 0; 559 KB
 value: 148 s, 98.6% of the words heard, the pen at most 0.00 s behind: PASSED
 == ended with 0
+== product quotient power
+product: {'secs': 195, 'words': 412, 'boards': 5, 'tied': 36, 'lines': 21, 'laughs': 0}
+   LOOK  board 1 step 1: she says "log of eight is three" while "log_2(8)=3" is written: is it the same?
+   LOOK  board 1 step 1: she says "log of thirty two is five" while "log_2(32)=5" is written: is it the same?
+   LOOK  true for some values only, so each must be an equation and never a law or a simplification: log(2+8)=log(2)+log(8)
+quotient: {'secs': 181, 'words': 373, 'boards': 5, 'tied': 30, 'lines': 19, 'laughs': 0}
+   LOOK  board 5: "=log(10)" does not follow from "(log(100))/(log(10))" (This is not equal to what is above it.). Right only when it begins something new or is a slip shown on purpose
+   LOOK  board 5: "=2/1" does not follow from "=log(10)" (This is not equal to what is above it.). Right only when it begins something new or is a slip shown on purpose
+power: {'secs': 186, 'words': 389, 'boards': 5, 'tied': 31, 'lines': 20, 'laughs': 1}
+   LOOK  board 4 step 2: she says "nought point three nought one" while "log(2)≈0.301" is written: is it the same?
+   LOOK  board 5: "log(x^2)=2log(x)" does not follow from "(log(x))^2=2log(x)" (This line has an answer that the line above does not have.). Right only when it begins something new or is a slip shown on purpose
+   LOOK  true for some values only, so each must be an equation and never a law or a simplification: (log(x))^2=2log(x)
+product+quotient+power 436 s of speech in 54 s, tokens 10910
+product+quotient+power: 4 of 48 sentences must be said again
+   not heard: two (heard there: "is thirty six so you do this")  |  But read the law from right to left. Plus outside becomes times inside. Four times nine. L
+   not heard: one (heard there: "a thousand log a thousand three from")  |  You do this one. Log twenty five plus log forty. No base written, so it is ten. Twenty fiv
+   not heard: say (heard there: "log ten they see walk it out cleanly")  |  Careful now, because over is not minus. Here is what I mean. Log one hundred over log ten.
+   not heard: work  |  Work it out plainly. The top is two. The bottom is one. Two over one. That is two, and log
+The voice said no: 429 {"error":{"message":"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 23h32m9s or upgrade your tier at https://aistudio.google.com/rate-limit.","code":"too_many_requests"}}
+== ended with 3

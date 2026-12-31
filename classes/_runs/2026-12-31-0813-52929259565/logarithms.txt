@@ -1,0 +1,16 @@
+== what value
+what: {'secs': 215, 'words': 458, 'boards': 5, 'tied': 24, 'lines': 14, 'laughs': 1}
+   LOOK  board 4: "2^3=9" does not follow from "log_3(9)=2" (The two sides of this line are not equal.). Right only when it begins something new or is a slip shown on purpose
+value: {'secs': 201, 'words': 421, 'boards': 5, 'tied': 30, 'lines': 18, 'laughs': 0}
+   LOOK  board 3 step 2: she says "two to the minus four" while "2^x=2^(-4)" is written: is it the same?
+   LOOK  true for some values only, so each must be an equation and never a law or a simplification: log_8(4)=x   log_2(1/16)=x   log_8(4)=4/8
+what+value 312 s of speech in 49 s, tokens 7788
+what+value: 1 of 34 sentences must be said again
+   not heard: two of (heard there: "doublings log base twelve one thousand twenty")  |  One hundred and twenty eight, two hundred and fifty six, five hundred and twelve, one thou
+fix60420481a 11 s of speech in 5 s, tokens 269
+said again: 1 sentences, 0 still not right
+what: 171 s, 4 waits together 0.8 s, the longest 0.57; laughs heard 1; 650 KB
+what: 171 s, 98.5% of the words heard, the pen at most 0.00 s behind: PASSED
+value: 148 s, 10 waits together 4.6 s, the longest 1.35; laughs heard 0; 559 KB
+value: 148 s, 98.6% of the words heard, the pen at most 0.00 s behind: PASSED
+== ended with 0

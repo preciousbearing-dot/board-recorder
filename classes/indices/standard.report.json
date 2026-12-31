@@ -1,0 +1,14 @@
+{
+ "sign": "ecahy6",
+ "bytes": 527095,
+ "secs": 136,
+ "heard": 0.992,
+ "marks": 22,
+ "late": 0,
+ "fix": [],
+ "look": [
+  "69 s: \"how far it jumps eight places so we\" was heard as \"how far it jumps it places so we\"",
+  "73 s: \"point seven five three times ten to the\" was heard as \"point seven five three x ten to the\"",
+  "board 3: the pen is 0.5 s before \"three\" at 62 s"
+ ]
+}

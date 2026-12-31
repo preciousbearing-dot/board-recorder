@@ -1,0 +1,12 @@
+== standard
+standard: {'secs': 169, 'words': 363, 'boards': 4, 'tied': 37, 'lines': 16, 'laughs': 1}
+   LOOK  board 3 step 3: she says "look at this one" while "0.00000035" is written: is it the same?
+   LOOK  board 3: "0.00042=4.2×10^4" does not follow from "=3.5×10^(-7)" (The two sides of this line are not equal.). Right only when it begins something new or is a slip shown on purpose
+standard 132 s of speech in 34 s, tokens 3292
+standard: 0 of 12 sentences must be said again
+standard: 136 s, 3 waits together 2.7 s, the longest 1.36; laughs heard 1; 514 KB
+standard: 136 s, 99.2% of the words heard, the pen at most 0.00 s behind: PASSED
+   LOOK  69 s: "how far it jumps eight places so we" was heard as "how far it jumps it places so we"
+   LOOK  73 s: "point seven five three times ten to the" was heard as "point seven five three x ten to the"
+   LOOK  board 3: the pen is 0.5 s before "three" at 62 s
+== ended with 0

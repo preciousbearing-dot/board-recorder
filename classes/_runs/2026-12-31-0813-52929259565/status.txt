@@ -1,0 +1,3 @@
+indices: power=finished zero=finished neg=finished roots=finished frac=finished bases=finished equations=finished sums=finished hidden=finished base=finished pairs=finished standard=finished calc=finished all=finished
+linear-equations: sides=finished words=finished subject=finished twice=finished roots=finished fractions=not yet substitute=finished all=finished
+logarithms: what=finished value=finished product=not yet quotient=not yet power=not yet together=not yet solve=not yet lawseq=not yet change=not yet unknown=not yet tables=not yet bars=not yet calcs=not yet all=not yet
